@@ -65,4 +65,4 @@ Está en `TEXTO` del archivo (1.464 caracteres): gancho, 4 puntos (especie a val
 
 ## Portada (`portadas.json`)
 
-«Tu cesta de Navidad es sueldo: 15 € para Hacienda» (destacado «15 € para Hacienda», ámbar), serie `pildora`, etiqueta «Tu nómina», fotograma a 2.600 ms (cesta con «100 € = SUELDO» y el ticket «HACIENDA 15 €» fuera).
+«Tu cesta de Navidad es sueldo» (destacado «es sueldo», ámbar; el titular más largo no cabía en 3 líneas), serie `pildora`, etiqueta «Tu nómina», fotograma a 2.600 ms (cesta con «100 € = SUELDO» y el ticket «HACIENDA 15 €» fuera).

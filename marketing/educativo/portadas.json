@@ -419,8 +419,8 @@
     "encuadre_y": 600
   },
   "es-cesta-navidad-irpf": {
-    "titulo": "Tu cesta de Navidad es sueldo: 15 € para Hacienda",
-    "destacado": "15 € para Hacienda",
+    "titulo": "Tu cesta de Navidad es sueldo",
+    "destacado": "es sueldo",
     "color": "ambar",
     "serie": "pildora",
     "etiqueta": "Tu nómina",

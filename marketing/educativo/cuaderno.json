@@ -295,6 +295,15 @@
           "estado": "listo",
           "slug": "es-participacion-loteria",
           "nota": "Programado en Instagram y Facebook · 43.77 s"
+        },
+        {
+          "fecha": "2026-12-11",
+          "hora": "11:29",
+          "tipo": "Reel",
+          "tema": "Esa cesta de Navidad de la empresa es sueldo para Hacienda",
+          "estado": "listo",
+          "slug": "es-cesta-navidad-irpf",
+          "nota": "Programado en Instagram y Facebook · 34.36 s"
         }
       ],
       "pendientes": [
