@@ -269,7 +269,7 @@ const X3 = (() => {
       c.b.scale.y = Math.max(yb, 0.001); c.b.position.y = yb / 2;
       c.md.visible = ym > 0.001; c.md.scale.y = Math.max(ym, 0.001); c.md.position.y = YEX + ym / 2;
       const sep = tuya ? (o.separa || 0) : 0;
-      c.l.visible = yl > 0.001; c.l.scale.y = Math.max(yl, 0.001); c.l.position.set(sep * 0.3, HC - LAM + yl / 2 + sep * 0.2, sep * 0.2); c.l.rotation.z = -sep * 0.2;
+      c.l.visible = yl > 0.001; c.l.scale.y = Math.max(yl, 0.001); c.l.position.set(sep * 0.12, HC - LAM + yl / 2 + sep * 0.14, sep * 0.1); c.l.rotation.z = -sep * 0.12;
       const at = tuya ? 0 : (o.atenua || 0), ex = tuya ? Math.max(o.exTodas || 0, o.exTuya || 0) : (o.exTodas || 0) * (1 - at), roj = tuya ? (o.roja || 0) : 0;
       c.mM.color.copy(GRIS_C).lerp(OSC_C, 0.75 * at); c.mM.emissive.set(0x000000);
       c.mB.color.copy(GRIS_C).lerp(OSC_C, 0.75 * at).lerp(W.color(AMBH), ex); c.mB.emissive.set(0x000000).lerp(W.color(AMBH), 0.5 * ex);
@@ -306,7 +306,7 @@ function manos(hx, hz, g, qp, esc, y) { const ly = (2.2 * (1 - qp) + 1.5 * qp) *
 
 // ——— el gancho: la papeleta de 5 € cae, se parte en el golpe (0,42 s) y el trozo rojo de 1 € sale volando; queda «JUEGAS 4 €».
 // tau = tiempo de la escena 0 (negativo en la cola del bucle: la papeleta viene de más arriba).
-const G0 = { TI: 0.42, YL: PAP.PD / 2, MC: [0, 0, 0.3], V: [2.0, 3.0, 0.9], GR: 6.0, TR0: 1.6, TR1: 2.35, YR: 1.25 };
+const G0 = { TI: 0.42, YL: PAP.PD / 2, MC: [0, 0, 0.3], V: [2.0, 3.0, 0.9], GR: 6.0, TR0: 1.15, TR1: 1.95, YR: 1.25 };
 G0.TV = 2 * G0.V[1] / (2 * G0.GR);   // tiempo de vuelo del trozo (sale y vuelve a la altura del suelo)
 // Pose del cuerpo de la papeleta (centro, giro).
 function poseCuerpo(tau, mPop) {
@@ -315,7 +315,7 @@ function poseCuerpo(tau, mPop) {
     return { x: MC[0] + 0.22 * d, y: G0.YL + 11 * d * d, z: MC[2] - 0.25 * d, rx: -PI / 2 + 1.22 * u, ry: 0.18 * Math.sin(3.1 * tau + 0.4), rz: 0.1 * Math.sin(2.3 * tau) * u }; }
   if (tau < G0.TR0) { const b = tramo(tau, G0.TI, G0.TI + 0.24); return { x: MC[0], y: G0.YL + 0.14 * Math.sin(b * PI), z: MC[2], rx: -PI / 2 + 0.12 * Math.sin(b * PI), ry: 0, rz: -0.06 * Math.sin(b * PI) }; }
   const u = suave(tramo(tau, G0.TR0, G0.TR1)), pop = 1 + 0.12 * Math.sin(tramo(tau, mPop, mPop + 0.35) * PI);
-  return { x: MC[0], y: lerp(G0.YL, G0.YR, u) + 0.04 * Math.sin(tau * 2.4) * u, z: MC[2], rx: lerp(-PI / 2, -0.06, u), ry: 2 * PI * u, rz: 0, esc: pop };
+  return { x: MC[0], y: lerp(G0.YL, G0.YR, u) + 0.05 * Math.sin(tau * 2.4) * u, z: MC[2], rx: lerp(-PI / 2, -0.06, u), ry: 2 * PI * u + 0.12 * Math.sin(tau * 1.9) * u, rz: 0.04 * Math.sin(tau * 1.5) * u, esc: pop };
 }
 // Trozo del recargo después del golpe: sale de su sitio con velocidad V, da dos vueltas y cae a la derecha.
 function poseTrozo(tau) {
@@ -332,7 +332,7 @@ function gancho(W, X, tau, mPop) {
   else {
     X.cuerpo(0, Object.assign({ cara: tau < G0.TI + 0.06 ? 'p5' : 'p4' }, pc));
     const pt = poseTrozo(tau); X.trozo(0, pt);
-    if (tau > G0.TI + G0.TV - 0.1) W.rotulo('rec0', '1 € RECARGO', pt.x - 0.2, 0.5, pt.z, sale(tramo(tau, G0.TI + G0.TV - 0.1, G0.TI + G0.TV + 0.2)) * (1 - tramo(tau, G0.TR0 + 0.2, G0.TR0 + 0.5)), '#f87171', 0.3);
+    if (tau > G0.TI + G0.TV - 0.1) W.rotulo('rec0', '1 € RECARGO', pt.x - 0.45, 0.5, pt.z, sale(tramo(tau, G0.TI + G0.TV - 0.1, G0.TI + G0.TV + 0.2)) * (1 - tramo(tau, G0.TR0 + 0.2, G0.TR0 + 0.5)), '#f87171', 0.3);
   }
   const fl = roto ? Math.exp(-(tau - G0.TI) * 7) : 0;
   X.halo(0, { x: G0.MC[0] + 0.5, y: 0.1, z: G0.MC[2], esc: 3.4, op: 0.95 * fl });
@@ -342,12 +342,12 @@ function gancho(W, X, tau, mPop) {
   if (tau < G0.TI) { const u = tramo(tau, 0, G0.TI); L = [pc.x, pc.y, pc.z]; const o = mezcla(O0, O1, u * u); P = [L[0] + o[0], L[1] + o[1], L[2] + o[2]]; }
   else if (tau < G0.TR0 + 0.05) {
     const u = sale(tramo(tau, G0.TI, G0.TI + G0.TV + 0.3)), pt = poseTrozo(tau), mc = [G0.MC[0], 0, G0.MC[2]];
-    L = mezcla(mc, [pt.x, 0, pt.z], 0.55 * u); L[1] = 0.15 + 0.2 * u; const o = mezcla(O1, [-0.5, 2.7, 4.4], u); P = [L[0] + o[0], L[1] + o[1], L[2] + o[2]];
+    L = mezcla(mc, [pt.x, 0, pt.z], 0.5 * u); L[1] = 0.15 + 0.2 * u; const o = mezcla(O1, [-0.5, 3.3, 5.4], u); P = [L[0] + o[0], L[1] + o[1], L[2] + o[2]];
     const sh = 0.1 * Math.exp(-(tau - G0.TI) * 9); P = [P[0] + sh * Math.sin(tau * 83), P[1] + sh * Math.cos(tau * 71), P[2]];
   } else {
     const u = suave(tramo(tau, G0.TR0, G0.TR1 + 0.1)), v = tramo(tau, G0.TR1 + 0.1, 4.6);
-    const LA = [G0.MC[0] + 0.55 * G0.SUELO.x, 0.35, G0.MC[2] + 0.55 * (G0.SUELO.z - G0.MC[2])];
-    const PA = [LA[0] - 0.5, LA[1] + 2.7, LA[2] + 4.4], PB = [0.35 - 0.3 * v, 1.5, 4.1 - 0.55 * v], LB = [0.05, G0.YR - 0.05, G0.MC[2]];
+    const LA = [G0.MC[0] + 0.5 * G0.SUELO.x, 0.35, G0.MC[2] + 0.5 * (G0.SUELO.z - G0.MC[2])];
+    const a = 0.42 - 0.9 * v, PA = [LA[0] - 0.5, LA[1] + 3.3, LA[2] + 5.4], PB = [0.05 + 3.9 * Math.sin(a), 1.5 + 0.15 * Math.sin(v * PI), G0.MC[2] + 3.9 * Math.cos(a) - 0.4 * v], LB = [0.05, G0.YR - 0.05, G0.MC[2]];
     P = mezcla(PA, PB, u); L = mezcla(LA, LB, u);
   }
   cam(P, L);
@@ -484,7 +484,7 @@ const TRES = function (t, k, s, e, W) {
     W.rotulo('d400', 'UN DÉCIMO: 400.000 €', 0, 1.05, 0.4, q(0.25, 0.3) * (1 - tramo(s, m0 - 0.1, m0 + 0.2)), BLANCO, 0.26);
     rotuloLado(W, 'ex40', '40.000 € EXENTOS', -0.95 - 0.6 * abre, c.YEX / 2, 0.25, -1, q(m1 + 0.15, 0.3) * (1 - tramo(s, t8 - 0.1, t8 + 0.15)), AMB, 0.24);
     rotuloLado(W, 'ex8', '8.000 €', 0.22, c.YEX + 0.25, 1.0 * tuya + 0.2, 1, q(t8 + 0.05, 0.3) * (1 - tramo(s, m3 - 0.1, m3 + 0.2)), AMB, 0.24);
-    W.rotulo('m144', '−14.400 €', 0.45 * suave(tramo(s, m3 + 0.2, m3 + 1.0)) - 0.05, c.HC - c.LAM / 2 + 0.25, 1.0 * tuya + 0.35, q(m3 + 0.25, 0.3), ROJO, 0.28);
+    // «−14.400 €» va solo en el rótulo 2D (el 3D se salía por la derecha).
     let P, L;
     if (s < m0 + 0.3) { const u = sale(tramo(s, 0, m0 + 0.3)); P = [-0.8 + 1.1 * u, 1.3 + 0.15 * u, 7.0 - 0.2 * u]; L = [0, 0.9, 0]; }
     else if (s < m3) { const u = suave(tramo(s, m0 + 0.3, m1 + 0.6)), v = tramo(s, m1 + 0.6, m3); P = mezcla([0.3, 1.45, 6.8], [-0.6 + 0.35 * v, 1.35, 6.9 - 0.4 * v], u); L = mezcla([0, 0.9, 0], [0.05, 0.84, 0.6], u); }
