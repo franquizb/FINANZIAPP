@@ -272,7 +272,8 @@ const TRES = function (t, k, s, e, W) {
     cam([C[0] + sh * Math.sin(s * 83), C[1] + sh * Math.cos(s * 71), C[2], C[3], C[4], C[5]]);
   } else if (k === 1) {
     // ——— totals: three real trees land on the marks; red strip grows 80/160/240; turquoise strip 120 ———
-    const T0 = [Math.min(mk(0, 2.2), 0.45), mk(1, 2.9), mk(2, 3.6)]   // the first tree lands right after the cut (no empty shot), m3 = mk(3, 4.4), m4 = mk(4, 5.8);
+    // the first tree lands right after the cut (no empty shot)
+    const T0 = [Math.min(mk(0, 2.2), 0.45), mk(1, 2.9), mk(2, 3.6)], m3 = mk(3, 4.4), m4 = mk(4, 5.8);
     const XS = [-2.1, -1.2, -0.3];
     T0.forEach((t0, i) => { const c = caida(t0 + 0.05, s, 3.8); if (c) X.real({ x: XS[i], z: -0.4, y: c.y, rz: c.rz, ap: c.ap, ry: i }); });
     const nR = T0.filter(t0 => s >= t0 + 0.05).length;
