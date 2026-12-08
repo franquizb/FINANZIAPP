@@ -427,6 +427,15 @@
     "fotograma_ms": 3600,
     "encuadre_y": 600
   },
+  "en-twelve-days-cost": {
+    "titulo": "All 12 days of gifts: $52,983",
+    "destacado": "$52,983",
+    "color": "rojo",
+    "serie": "money-explained",
+    "etiqueta": "Christmas",
+    "fotograma_ms": 2400,
+    "encuadre_y": 600
+  },
   "en-christmas-tree-cost": {
     "titulo": "This $120 tree is cheaper than the $80 one",
     "destacado": "$120",
@@ -443,6 +452,15 @@
     "serie": "money-explained",
     "etiqueta": "Your rights",
     "fotograma_ms": 2400,
+    "encuadre_y": 600
+  },
+  "en-tip-screen": {
+    "titulo": "A $6 coffee, $7.80 at the screen",
+    "destacado": "$7.80",
+    "color": "ambar",
+    "serie": "money-explained",
+    "etiqueta": "Tipflation",
+    "fotograma_ms": 1100,
     "encuadre_y": 600
   },
   "es-revolving-cuota": {
