@@ -112,7 +112,7 @@ const CSS = `
   .chip b { display: block; font-size: 56px; line-height: 1.02; font-weight: 900; color: #fff; letter-spacing: -.01em; }
   .chip.izq { left: 66px; } .chip.der { right: 66px; text-align: right; }
   .chip.amb { border-color: #f5b94a; } .chip.amb b { color: #f5b94a; } .chip.turq { border-color: #5eead4; } .chip.turq b { color: #5eead4; }
-  .regla { position: absolute; left: 50%; top: 520px; transform: translateX(-50%); width: 640px; background: rgba(9,14,27,.92); border: 3px solid #5eead4;
+  .regla { position: absolute; left: 50%; top: 1210px; transform: translateX(-50%); width: 640px; background: rgba(9,14,27,.92); border: 3px solid #5eead4;
     border-radius: 24px; padding: 14px 30px 20px; opacity: 0; }
   .regla small { display: block; font: 700 24px/1.4 ${MONO}; letter-spacing: .16em; color: #5eead4; margin-bottom: 4px; }
   .regla div { display: flex; justify-content: space-between; align-items: baseline; font-size: 48px; font-weight: 850; color: #fff; line-height: 1.25; }
@@ -329,7 +329,7 @@ const ESCENAS = [
   { html: () => `<div class="regla" data-t="translateX(-50%)"><small>MY RULE · DECIDED BEFORE</small><div>TABLE <i>___</i></div><div>COUNTER <i>___</i></div></div>
       ${rt('turq g2', 'TAP <span class="t">CUSTOM</span>')}`,
     anim: function (s, e, el) { const M = e.seg[0].marcas, m2 = M[2] != null ? M[2] : 3.4, r = el.querySelectorAll('.rt');
-      ver(el.querySelector('.regla'), s, 0.2); ver(r[0], s, m2 + 0.15); } },
+      ver(el.querySelector('.regla'), s, 0.2, m2 + 0.1); ver(r[0], s, m2 + 0.15); } },
   // 6 · Close: the screen faces you again and a turquoise line sweeps across the buttons. Hard cut on the question.
   { html: () => `${rt('turq g2', 'WHERE DO <span class="t">YOU</span> DRAW THE LINE?', 1300)}`,
     anim: function (s, e, el) { const M = e.seg[0].marcas, m0 = M[0] != null ? M[0] : 1.2, r = el.querySelectorAll('.rt');
@@ -424,9 +424,9 @@ const TRES = function (t, k, s, e, W) {
     X.brillo({ x: -1.2 + 1.3 * lp, y: 20 * EH, z: 0.32, w: 2.8 * lp, h: 0.025, d: 0.02, color: AMB, op: lp });
     if (s > m0 && s < m0 + 0.45) X.halo({ x: -1.2, y: 0.9, z: 0.3, esc: 2.6, op: 0.5 * Math.sin(PI * tramo(s, m0, m0 + 0.45)), color: TQ });
     cam(plano(s, [
-      [0, (u) => dol([1.4, 1.5, 7.8, 0.1, 1.15, 0], [0.9, 1.6, 7.3, 0.1, 1.15, 0], 1.4, u)],
-      [Math.min(m0 - 0.1, 1.6), (u) => orb(0.05, 0, 7.2 - 0.4 * u, 1.35, -0.2, 0.18, 1.15, u)],
-      [m1, (u) => dol([-1.6, 1.9, 6.6, 0.1, 1.2, 0], [-1.2, 2.0, 6.9, 0.15, 1.2, 0], 2.0, u)]
+      [0, (u) => dol([0.8, 1.5, 9.4, 0.05, 1.15, 0], [0.4, 1.6, 8.9, 0.05, 1.15, 0], 1.4, u)],
+      [Math.min(m0 - 0.1, 1.6), (u) => orb(0.05, 0, 8.8 - 0.4 * u, 1.35, -0.15, 0.15, 1.15, u)],
+      [m1, (u) => dol([-1.3, 1.9, 8.4, 0.1, 1.2, 0], [-1.0, 2.0, 8.7, 0.15, 1.2, 0], 2.0, u)]
     ]));
   } else if (k === 4) {
     // ——— taxis from above (13 million rides); the taxi screen flips $2/$3/$4 → 20/25/30%; tips +10%; then the receipt with tax ———
@@ -463,7 +463,7 @@ const TRES = function (t, k, s, e, W) {
     // ——— action: the turquoise mannequin at the counter; the screen; on «custom» the CUSTOM button lights up ———
     const m0 = mk(0, 1.3), m1 = mk(1, 2.2), m2 = mk(2, 3.4);
     X.mostrador({});
-    W.heroe({ x: -1.05, z: 0.85, gira: 0.45 + 0.1 * Math.sin(s), luz: 0.9, senala: q(m2 - 0.1, 0.35) });
+    W.heroe({ x: -0.8, z: 0.85, gira: PI - 0.5 + 0.08 * Math.sin(s), luz: 0.9, senala: q(m2 - 0.1, 0.35) });
     const TP = { x: 0.35, z: -0.05, ry: -0.35 };
     const cu = q(m2 + 0.05, 0.2);
     X.terminal({ ...TP, p: { total: '$6.00', bot: BOT_CAFE, sel: -1, crece: 0, custom: cu > 0.5 ? 1 : 0 }, luz: 0.6 });
@@ -471,7 +471,7 @@ const TRES = function (t, k, s, e, W) {
     const c = X.centro(TP, -0.25);
     if (s > m2 + 0.05 && s < m2 + 0.5) X.halo({ x: c.x - 0.08, y: c.y - 0.05, z: c.z + 0.05, esc: 0.9, op: 0.7 * Math.sin(PI * tramo(s, m2 + 0.05, m2 + 0.5)), color: TQ });
     cam(plano(s, [
-      [0, (u) => dol([-0.5, 1.6, 4.6, -0.3, 1.2, 0.3], [-0.2, 1.6, 4.3, -0.2, 1.2, 0.3], 2.0, u)],
+      [0, (u) => dol([-0.6, 1.6, 5.2, -0.35, 1.15, 0.3], [-0.3, 1.6, 4.9, -0.3, 1.15, 0.3], 2.0, u)],
       [Math.max(m1 - 0.1, 1.4), (u) => orb(-0.3, 0.3, 4.0 - 0.15 * u, 1.65, 0.5, -0.25, 1.15, u)],
       [m2 - 0.1, (u) => dol([1.1, 1.7, 1.6, 0.3, 1.5, -0.05], [0.85, 1.66, 1.45, 0.32, 1.5, -0.05], 2.0, u)]
     ]));

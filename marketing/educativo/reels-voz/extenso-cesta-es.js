@@ -358,11 +358,11 @@ function esc3(W, X, s, Dv, mk) {
   X.gente = { x: 1.45, z: 0.35, rot: -0.8, amp: 0, color: 0xf5b94a, cq: 0, brillo: 0.3 };
   const ET = [0.1 * Math.cos(0.25) + 0.24 * Math.sin(0.25), CY - 0.01, CZ + 0.24];
   for (let i = 0; i < 3; i++) {
-    const A = [1.2 - 0.2 * i, 1.7, 0.45], B = [ET[0], ET[1] + 0.05, ET[2] + 0.05];
+    const A = [0.85 - 0.2 * i, 1.65, 0.45], B = [ET[0], ET[1] + 0.05, ET[2] + 0.05];
     if (s > m0 && s < m1) { const q = rebote(tramo(s, m0 + 0.08 * i, m0 + 0.35 + 0.08 * i)); X.moneda(i, { x: A[0], y: A[1] + 0.04 * Math.sin(s * 3 + i), z: A[2], rx: PI / 2 - 0.3, esc: 0.5 * q, color: 'amb' }); }
     else if (s >= m1 && s < m1 + 0.7 + 0.1 * i) { const p = arco(s, m1 + 0.1 * i, 0.6, A, B, 0.45); X.moneda(i, { x: p[0], y: p[1], z: p[2], rx: PI / 2 - 0.3, rz: s * 7, esc: 0.5 * (1 - 0.6 * tramo(s, m1 + 0.4 + 0.1 * i, m1 + 0.6 + 0.1 * i)), color: 'amb' }); }
   }
-  W.rotulo('mas', '+ 15 €', 1.0, 2.05, 0.45, qq(s, m0 + 0.2, 0.3) * (1 - tramo(s, m1 + 0.4, m1 + 0.6)), '#f5b94a', 0.24);
+  W.rotulo('mas', '+ 15 €', 0.65, 2.0, 0.45, qq(s, m0 + 0.2, 0.3) * (1 - tramo(s, m1 + 0.4, m1 + 0.6)), '#f5b94a', 0.24);
   destello(X, 0, s, m1 + 0.6, 0.5, ET[0], ET[1], ET[2] + 0.2, 0xffc35a, 0.5, 0.9);
   destello(X, 1, s, m2, 0.7, ET[0], ET[1], ET[2] + 0.25, 0xffc35a, 0.7, 0.95);
   const K = [[0, [-1.2, TOP + 1.0, MZ + 2.6, 0.1, TOP + 0.5, MZ]], [m0, [0.1, TOP + 0.95, MZ + 3.4, 0.6, TOP + 0.6, MZ + 0.4]], [m1, [0.3, TOP + 0.9, MZ + 3.1, 0.55, TOP + 0.5, MZ + 0.35]],

@@ -59,7 +59,11 @@ Está en `TEXTO` del Reel (≈1.200 caracteres, 4 hashtags, primera línea = gan
 
 ## Portada
 
-portadas.json: «All 12 days of gifts: $52,983», destacado «$52,983», rojo, fotograma 2,4 s (los 12 regalos con etiquetas y el contador lleno).
+portadas.json: «All 12 days of gifts: $52,983», destacado «$52,983», rojo, fotograma 3,3 s (los 12 regalos con etiquetas, el peral delante y «ALL 12 GIFTS: $52,983»).
+
+## Producción (8-dic-2026)
+
+Voz VOZ_NARRADOR (Iapetus): con tempo 1,17 salió a 2,50 palabras/s (44,0 s); con 1,24 (mismas tomas, solo atempo) 2,65 palabras/s y 41,7 s. revisar-voz: las 6 tomas correctas a la primera; tomas viejas 0. Volumen −14,7 LUFS (sin normalizar). arranque.py: quieto3 0,00 · mov3 12,88 · mov total 17,30 · 5,0 cortes/10 s.
 
 ## Lo que no se ha podido comprobar
 

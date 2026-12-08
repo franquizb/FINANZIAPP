@@ -21,8 +21,8 @@
 //   tasación; el ITP lo fija cada comunidad); entrada y gastos (60.000 €) al 3,8 % del bono a 10 años.
 const { pildora3d } = require('./tres');
 const { VOZ_NARRADOR } = require('./_comun');
-// Misma voz de narrador (Charon, peninsular) con tempo 1,08, como es-devolucion-tienda-internet y es-regalo-cambio.
-const VOZ = { ...VOZ_NARRADOR, es: { ...VOZ_NARRADOR.es, tempo: 1.08 } };
+// Voz de narrador (Charon, peninsular) a su tempo de serie (1,2): a 1,08 este guion salía a 56 s, por encima de los 45.
+const VOZ = VOZ_NARRADOR;
 const { cuadra } = require('../reels/_comun');
 
 // ——— cuentas (las del guion) ———
@@ -81,12 +81,12 @@ cuadra('texto de la publicación ≤ 1.900 caracteres', TEXTO.length <= 1900, tr
 
 const GUION = [
   [0, '«Alquilar es tirar el dinero»: §10.800 euros al año, a la papelera. §{pop}Pero quien compra ese mismo piso *tira 9.590*.'],
-  [1, 'Ejemplo en España: §piso de 200.000 euros §e hipoteca al *3,05 %*, el tipo medio de las nuevas. §El primer año pagas *4.820 euros de intereses*.'],
-  [2, 'Súmale el IBI, §la comunidad, §el seguro, §el mantenimiento §y lo que dejan de rendir *los 60.000 euros* de la entrada y los gastos.'],
+  [1, 'Ejemplo en España: §piso de 200.000 euros §e hipoteca al *3,05 %*, la media de las nuevas. §El primer año, *4.820 euros de intereses*.'],
+  [2, 'Súmale el IBI, §la comunidad, §el seguro, §el mantenimiento §y lo que no rinden *los 60.000 euros* de entrada y gastos.'],
   [3, '¿Y la cuota? §763 euros al mes, menos que el alquiler. §{caja}Pero *361 son capital*: §eso no lo tiras, lo ahorras.'],
-  [4, 'Una regla orientativa: §si un año de alquiler pasa del *5 % del precio*, §comprar suele compensar. §{tic}Aquí, *10.800 frente a 10.000*.'],
-  [5, 'Lo que casi nadie suma: §comprar cuesta *unos 20.000 euros* en impuestos y notaría. §{caja}Si vendes en pocos años, §*no vuelven*.'],
-  [6, 'Así que hoy suma tu coste perdido real, §no la cuota. §¿Alquilar es tirar el dinero? §{pop}*Haz la cuenta*.']
+  [4, 'Regla orientativa: §si un año de alquiler pasa del *5 % del precio*, §comprar suele compensar. §{tic}Aquí, *10.800 frente a 10.000*.'],
+  [5, 'Lo que casi nadie suma: §comprar cuesta *unos 20.000 euros* en impuestos y notaría. §{caja}Si vendes pronto, §*no vuelven*.'],
+  [6, 'Hoy, suma tu coste perdido real, §no la cuota. §¿Alquilar es tirar el dinero? §{pop}*Haz la cuenta*.']
 ];
 
 const MONO = `'DejaVu Sans Mono', 'Liberation Mono', monospace`;
@@ -244,7 +244,7 @@ function gancho(W, X, tau, mP, Dv) {
   if (tau > TA + 0.1) W.rotulo('cA', D.ALQ, PA[0], 1.42, PA[1] + 0.1, tramo(tau, TA + 0.05, TA + 0.25), '#f87171', 0.24 * (1 + 0.15 * Math.max(0, 1 - (tau - TA - 0.1) / 0.3)));
   if (tau > mP && tau < mP + 0.6) { const u = tramo(tau, mP, mP + 0.6); X.halo(1, { x: PB[0], y: 1.4, z: PB[1] + 0.3, esc: 0.8 + 3 * sale(u), op: 0.85 * (1 - u), color: 0xf87171 }); }
   // Cámara: encima del recibo que cae → baja con él a la papelera A → latigazo a la B (sigue la lluvia de recibos) → atrás a las dos.
-  const K1 = [[-0.8, [PA[0] + 0.6, 1.6, 4.0, PA[0] + 0.15, 1.45, 0]], [0.0, [PA[0] + 0.4, 1.45, 3.9, PA[0] + 0.1, 1.31, 0]],
+  const K1 = [[-0.8, [PA[0] + 0.55, 1.6, 3.5, PA[0] + 0.15, 1.45, 0]], [0.0, [PA[0] + 0.4, 1.45, 3.35, PA[0] + 0.1, 1.3, 0]],
     [TA, [PA[0] + 0.25, 1.35, 3.7, PA[0] + 0.05, 1.15, 0]], [1.3, [PA[0] - 0.25, 1.45, 4.0, PA[0] + 0.05, 1.15, 0]]];
   const K2 = [[1.3, [PA[0] - 0.25, 1.45, 4.0, PA[0] + 0.05, 1.15, 0]], [1.55, [PB[0] - 0.35, 1.5, 4.0, PB[0], 1.25, 0]], [2.9, [PB[0] + 0.3, 1.45, 3.9, PB[0], 1.2, 0]],
     [Math.max(mP - 0.1, 3.0), [PB[0] + 0.15, 1.45, 3.95, PB[0], 1.2, 0]]];
@@ -293,8 +293,8 @@ function esc2(W, X, s, Dv, mk) {
     const u = tramo(s, t0 - 0.3, t0), y = 0.04 + 0.075 * i;
     X.moneda(i, { x: MX, y: y + 2 * (1 - u * u), z: MZ, rx: 1.5 * (1 - u), ry: i * 0.5 }); }
   if (s > m[4] + 0.5) W.rotulo('60k', D.ENTGAS, MX, 1.15, MZ + 0.1, qq(s, m[4] + 0.5, 0.25), '#f5b94a', 0.26);
-  const K = [[0, [PB[0] + 0.7, 1.6, 3.6, PB[0], 1.0, 0]], [m[2], [PB[0] + 0.1, 1.65, 3.5, PB[0], 1.0, 0]], [m[4], [PB[0] - 0.2, 1.6, 4.2, PB[0] - 0.45, 0.95, 0]],
-    [Math.max(Dv, m[4] + 1.5), [PB[0] - 0.6, 1.7, 4.4, PB[0] - 0.45, 0.95, 0]]];
+  const K = [[0, [PB[0] + 0.7, 1.6, 3.6, PB[0], 1.0, 0]], [m[2], [PB[0] + 0.1, 1.65, 3.5, PB[0], 1.0, 0]], [m[4], [PB[0] - 0.1, 1.6, 4.3, PB[0] - 0.3, 0.95, 0]],
+    [Math.max(Dv, m[4] + 1.5), [PB[0] - 0.5, 1.7, 4.5, PB[0] - 0.3, 0.95, 0]]];
   camR(W, ruta(K, s));
 }
 
@@ -327,12 +327,12 @@ const CINCO = [45, 46, 47, 48, 49];
 function esc4(W, X, s, Dv, mk) {
   const m0 = mk(0, 1.1) + 0.25, m1 = mk(0, 1.1) + 1.0, m2 = mk(1, 3.2), m3 = mk(2, 4.6);
   W.casa({ x: -0.6, z: -0.4, esc: CASA.esc, rot: 0.1, bloque: (i) => CINCO.includes(i) && s > m1 + 0.4 ? { color: 0xf5b94a, q: suave(tramo(s, m1 + 0.4, m1 + 0.7)), brillo: 0.7, dz: 0.9 * sale(tramo(s, m1 + 0.5 + 0.05 * (i - 45), m1 + 0.9 + 0.05 * (i - 45))) } : {} });
-  if (s > m1 + 0.7) W.rotulo('5p', '5 % = ' + D.CINCO, -0.35, 0.6, 0.6, qq(s, m1 + 0.7, 0.25), '#f5b94a', 0.26);
+  if (s > m1 + 0.7) W.rotulo('5p', '5 % = ' + D.CINCO, -0.3, 0.6, 0.6, qq(s, m1 + 0.7, 0.25), '#f5b94a', 0.26);
   // Recibo del alquiler (10.800 €) a la derecha: entra en m0 y en m3 se pone delante y destella.
   const p = rebote(tramo(s, m0, m0 + 0.35)), fr = m3 > 0 && s > m3 ? sale(tramo(s, m3, m3 + 0.4)) : 0;
   if (s > m0 - 0.1) X.recibo(0, { x: 0.72 - 0.2 * fr, y: 1.35 + 0.03 * Math.sin(s * 3), z: 0.2 + 0.4 * fr, ry: -0.25 + 0.15 * fr, esc: 1.25 * p * (1 + 0.15 * fr), con: 'ALQUILER', imp: D.ALQ, col: 'roja' });
   if (s > m3 && s < m3 + 0.5) { const u = tramo(s, m3, m3 + 0.5); X.halo(0, { x: 0.55, y: 1.35, z: 0.7, esc: 0.6 + 2.6 * sale(u), op: 0.85 * (1 - u), color: 0xffc35a }); }
-  const K = [[0, [-0.1, 1.5, 4.8, 0.1, 1.0, -0.2]], [m1, [0.3, 1.45, 4.5, 0.1, 1.0, -0.1]], [m2, [-0.2, 1.35, 4.3, 0.1, 0.95, 0]], [Math.max(Dv, m3 + 1.0), [0.5, 1.45, 4.1, 0.25, 1.0, 0.1]]];
+  const K = [[0, [-0.4, 1.5, 5.6, -0.15, 1.0, -0.2]], [m1, [0.1, 1.45, 5.3, -0.15, 1.0, -0.1]], [m2, [-0.35, 1.35, 5.2, -0.15, 0.95, 0]], [Math.max(Dv, m3 + 1.0), [0.2, 1.45, 5.0, -0.1, 1.0, 0.1]]];
   camR(W, ruta(K, s));
 }
 
@@ -364,7 +364,7 @@ function esc6(W, X, s, Dv, mk) {
   for (let j = 0; j < 6; j++) X.recibo(1 + j, Object.assign(caida(99, 0, 1, [0, 0, 0], PB, j, 0.15), { con: D.RB[j][0], imp: D.RB[j][1], col: j === 5 ? 'amb' : 'roja', esc: 0.85 }));
   W.rotulo('nA', 'ALQUILAR', PA[0], 1.12, PA[1] + 0.15, 1, '#94a3b8', 0.2); W.rotulo('nB', 'COMPRAR', PB[0], 1.12, PB[1] + 0.15, 1, '#94a3b8', 0.2);
   W.rotulo('cA', D.ALQ, PA[0], 1.45, PA[1] + 0.1, 1, '#f87171', 0.22);
-  W.rotulo('cB', D.SB[5], PB[0], 1.45, PB[1] + 0.1, 1, '#f87171', 0.22); W.rotulo('cB2', '+ ' + D.GASTOS + ' AL COMPRAR', PB[0], 1.75, PB[1] + 0.1, 1, '#f87171', 0.16);
+  W.rotulo('cB', D.SB[5], PB[0], 1.45, PB[1] + 0.1, 1, '#f87171', 0.22); W.rotulo('cB2', '+ ' + D.GASTOS, PB[0], 1.75, PB[1] + 0.1, 1, '#f87171', 0.16);
   // En «no la cuota», el recibo de la cuota cae entre las dos y se tacha (no cuenta).
   if (s > m0 - 0.2) { const u = sale(tramo(s, m0 - 0.2, m0 + 0.2)), sal = tramo(s, m1 + 0.2, m1 + 0.6);
     X.recibo(7, { x: 0, y: 2.6 - 1.0 * u, z: 0.5, rz: 0.2 * (1 - u), esc: 1.1 * (1 - sal), con: 'CUOTA', imp: D.CUOTA, col: 'amb', pie: 'AL MES' });

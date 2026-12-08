@@ -442,7 +442,7 @@
     "color": "rojo",
     "serie": "money-explained",
     "etiqueta": "Christmas",
-    "fotograma_ms": 2400,
+    "fotograma_ms": 3300,
     "encuadre_y": 600
   },
   "en-christmas-tree-cost": {
@@ -470,6 +470,14 @@
     "serie": "money-explained",
     "etiqueta": "Tipflation",
     "fotograma_ms": 1100,
+    "encuadre_y": 600
+  },
+  "es-alquilar-tirar-dinero": {
+    "titulo": "Alquilar: 10.800 €. Comprar: 9.590 €",
+    "destacado": "9.590 €",
+    "color": "rojo",
+    "serie": "hacemos-la-cuenta",
+    "fotograma_ms": 4800,
     "encuadre_y": 600
   },
   "es-revolving-cuota": {
