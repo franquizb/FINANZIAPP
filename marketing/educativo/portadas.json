@@ -323,6 +323,14 @@
     "fotograma_ms": 37900,
     "encuadre_y": 545
   },
+  "es-participacion-loteria": {
+    "titulo": "Pagas 5 €. Juegas 4",
+    "destacado": "Juegas 4",
+    "color": "ambar",
+    "serie": "hacemos-la-cuenta",
+    "fotograma_ms": 2600,
+    "encuadre_y": 560
+  },
   "es-loteria-navidad": {
     "titulo": "Pagas 20 €. Vale 14 de media",
     "destacado": "14 de media",

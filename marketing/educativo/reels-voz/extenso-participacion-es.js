@@ -448,8 +448,8 @@ const TRES = function (t, k, s, e, W) {
     X.trozo(0, { x: 0, y: 1.05 + 0.05 * Math.sin(s * 3), z: 0, rx: 0, ry: s * 2.2, esc: 1.9 });
     X.halo(1, { x: 0, y: 1.05, z: -0.3, esc: 3.2, op: 0.35, color: 0xf87171 });
     W.heroe({ x: -1.15, z: -0.55, gira: 1.0 });
-    const u = suave(tramo(s, 0, D)), a = -0.75 + 1.1 * u, r = 3.3 - 0.4 * u;
-    cam([r * Math.sin(a), 1.45 + 0.2 * u, r * Math.cos(a)], [-0.15, 1.05, 0]);
+    const u = suave(tramo(s, 0, D)), a = -0.75 + 1.1 * u, r = 4.3 - 0.5 * u;
+    cam([-0.3 + r * Math.sin(a), 1.4 + 0.2 * u, r * Math.cos(a)], [-0.45, 1.0, 0]);
   } else if (k === 3) {
     // La papeleta entera de pie; el sello «AUTORIZADA» la golpea; en m2 el trozo se separa y se apaga (no juega) y el cuerpo brilla;
     // en m3 un billete de 4 € vuela a las manos del maniquí.
