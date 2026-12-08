@@ -354,8 +354,9 @@ function jerseyGancho(tau) {
   const u = tramo(tau, G0.TL + 0.02, G0.TL + 0.34), r = rebote(u);
   return { x: G0.GX, y: REG_Y + 0.12 + 0.6 * r, z: REG_Z + 0.04, ry: 0.25 + 0.35 * Math.sin(Math.max(0, tau - G0.TX) * 1.6), rz: 0.1 * Math.sin(tau * 3.2), esc: 0.3 + 0.7 * r };
 }
-function ticketVuelo(s, t0, P) {
-  const u = tramo(s, t0, t0 + 0.5), e_ = sale(u), A = [P[0] + 1.5, P[1] + 1.4, P[2] + 1.2], p = mezcla(A, P, e_);
+function ticketVuelo(s, t0, P, A) {
+  A = A || [P[0] + 1.5, P[1] + 1.4, P[2] + 1.2];
+  const u = tramo(s, t0, t0 + 0.5), e_ = sale(u), p = mezcla(A, P, e_);
   return { x: p[0], y: p[1], z: p[2], rx: -0.35 - 0.6 * (1 - e_), ry: -0.25 + 9 * (1 - e_), rz: 0.15 + 2 * (1 - e_), esc: 1 + 0.35 * (1 - u) };
 }
 function gancho(W, X, tau, m1, Dv) {
@@ -517,15 +518,15 @@ function esc5(W, X, s, Dv, mk) {
     W.heroe({ x: hx, z: hz, gira: g, amp: 1 - tramo(s, m1 + 0.3, m1 + 0.5), fase: s * 8, luz: 0.15 + 0.85 * lit, senala: s > m2 ? sale(tramo(s, m2, m2 + 0.3)) * (s > m3 + 0.6 ? 1 - 0.3 * tramo(s, m3 + 0.6, m3 + 1) : 1) : 0 });
     const pc = rebote(tramo(s, m1, m1 + 0.35));
     X.cartel({ x: -0.55, y: TOP, z: MZ - 0.05, ry: 0.35, esc: Math.max(0.001, pc), halo: s > m2 ? 0.8 * Math.exp(-(s - m2) * 1.2) + 0.2 : 0.25 });
-    W.rotulo('preg', '¿CAMBIOS?', hx + 0.1, 2.15, hz + 0.1, qq(s, m2 + 0.1, 0.3) * (1 - tramo(s, m3 - 0.1, m3 + 0.1)), '#f5b94a', 0.24);
+    W.rotulo('preg', '¿CAMBIOS?', hx + 0.45, 2.15, hz + 0.1, qq(s, m2 + 0.1, 0.3) * (1 - tramo(s, m3 - 0.1, m3 + 0.1)), '#f5b94a', 0.24);
     const MANO = local(hx, hz, g, -0.27, 1.52, 0.66);
-    if (s > m3 - 0.02) { const t = ticketVuelo(s, m3 - 0.02, [MANO[0], MANO[1] + 0.05, MANO[2]]); X.ticket(Object.assign(t, { ry: t.ry + 0.55, rx: -0.1 * (1 - tramo(s, m3, m3 + 0.5)) })); }
+    if (s > m3 - 0.02) { const t = ticketVuelo(s, m3 - 0.02, [MANO[0], MANO[1] + 0.05, MANO[2]], [MANO[0] + 1.3, MANO[1] + 0.5, MANO[2] - 1.0]); X.ticket(Object.assign(t, { ry: t.ry + 0.55, rx: -0.1 * (1 - tramo(s, m3, m3 + 0.5)) })); }
     destello(X, 2, s, m3 + 0.45, 0.55, MANO[0], MANO[1], MANO[2], 0x5eead4, 0.6, 0.9);
   }
   destello(X, 3, s, m4, 0.6, 0.05, 0.6, MZ + 0.55, 0xef4444, 0.8, 0.9);
   const K = [[0, [1.15, 2.05, 2.55, 0.45, 1.8, MZ]], [m0, [0.75, 1.9, 2.2, 0.45, 1.75, MZ]], [m1 - 0.1, [0.95, 1.95, 2.45, 0.4, 1.7, MZ]],
     [m1 + 0.4, [1.1, 2.0, 4.2, -0.75, 1.35, 0.0]], [m2 + 0.2, [0.9, 1.9, 3.8, -0.8, 1.45, 0.1]], [m3 + 0.35, [0.7, 1.85, 3.4, -0.85, 1.5, 0.25]],
-    [m4 + 0.3, [0.9, 1.75, 3.7, -0.1, 0.95, -0.2]], [Math.max(Dv - 0.8, m4 + 1.0), [0.8, 2.0, 3.9, 0.0, 1.2, -0.3]]];
+    [m4 + 0.3, [0.9, 1.4, 3.9, -0.1, 0.72, -0.2]], [Math.max(Dv - 0.8, m4 + 1.0), [0.8, 1.6, 4.2, 0.0, 0.82, -0.3]]];
   camR(W, ruta(K, s));
 }
 `;

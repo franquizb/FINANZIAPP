@@ -67,4 +67,4 @@ Está en `TEXTO` del archivo (1.691 caracteres): gancho, 4 puntos (tienda físic
 
 ## Portada (`portadas.json`)
 
-«¿No te gusta el regalo? No están obligados» (destacado «No están obligados», rojo), serie `pildora`, etiqueta «Tus derechos», fotograma a 1.100 ms (jersey fuera de la caja y placa «NO OBLIGADOS»).
+«¿No te gusta el regalo? No están obligados» (destacado «No están obligados», rojo), serie `pildora`, etiqueta «Tus derechos», fotograma a 2.400 ms (jersey tachado sobre la caja y rótulo «NO OBLIGADOS»). Medidas del vídeo final: 38,7 s · −14,9 LUFS · 3,34 palabras/s · mov3 20,57 · quieto3 0,00 · mov total 16,46 · 10,6 cortes/10 s · tomas viejas 0. Voz: la frase 5 se repitió una vez (seseo en «diciembre»).

@@ -407,7 +407,7 @@
     "color": "rojo",
     "serie": "pildora",
     "etiqueta": "Tus derechos",
-    "fotograma_ms": 1100,
+    "fotograma_ms": 2400,
     "encuadre_y": 600
   },
   "en-credit-card-minimum": {
@@ -416,6 +416,15 @@
     "color": "rojo",
     "serie": "money-explained",
     "etiqueta": "Credit cards",
+    "fotograma_ms": 3600,
+    "encuadre_y": 600
+  },
+  "en-christmas-tree-cost": {
+    "titulo": "This $120 tree is cheaper than the $80 one",
+    "destacado": "$120",
+    "color": "turq",
+    "serie": "money-explained",
+    "etiqueta": "Christmas",
     "fotograma_ms": 3600,
     "encuadre_y": 600
   },
