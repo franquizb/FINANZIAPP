@@ -277,6 +277,15 @@
           "estado": "listo",
           "slug": "es-revolving-cuota",
           "nota": "Programado en Instagram y Facebook · 40.31 s"
+        },
+        {
+          "fecha": "2026-12-09",
+          "hora": "11:08",
+          "tipo": "Reel",
+          "tema": "Ese regalo que no te gusta: la tienda no está obligada a cambiártelo",
+          "estado": "listo",
+          "slug": "es-regalo-cambio",
+          "nota": "Programado en Instagram y Facebook · 38.73 s"
         }
       ],
       "pendientes": [

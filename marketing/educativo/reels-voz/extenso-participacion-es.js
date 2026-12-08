@@ -360,13 +360,13 @@ const ESCENAS = [
   { html: () => `<div class="rt" data-t="translateX(-50%)" style="top:1395px">PAGAS 5 €</div>
       <div class="rt amb" data-t="translateX(-50%)" style="top:1395px">JUEGAS <span class="a">4 €</span></div>`,
     anim: function (s, e, el) { const r = el.querySelectorAll('.rt'); ver(r[0], s, -1, 0.58); ver(r[1], s, 0.55); } },
-  // 1 · El recargo aparte; 4 fichas salen de la papeleta; en «70 %» 2,8 se encienden y 1,2 se van por el desagüe; contador 4 → 2,80.
+  // 1 · El recargo aparte; 4 fichas salen de la papeleta; en «70 %» 2,8 se encienden y 1,2 se van por el desagüe; contador 4 → 2,80
+  //     (en el suelo; sin rótulo 2D encima para que no lo tape).
   { html: () => `<div class="rt roja p" data-t="translateX(-50%)">1 € <span class="r">NO JUEGA</span></div>
       <div class="rt amb" data-t="translateX(-50%)"><span class="a">70 %</span> A PREMIOS</div>
-      <div class="rt amb" data-t="translateX(-50%)">DE MEDIA: <span class="a">2,80 €</span></div>
       ${nota('Sorteo de Navidad 2026 · SELAE: el 70 % de lo que<br>se vende va a premios')}`,
     anim: function (s, e, el) { const M = e.seg[0].marcas, m0 = M[0] != null ? M[0] : 2.0, m2 = M[2] != null ? M[2] : 4.6, g = e.seg[0], r = el.querySelectorAll('.rt');
-      const t70 = g.res[0] ? g.res[0].ini : m0 + 1.6; ver(r[0], s, 0.3, m0); ver(r[1], s, t70, m2); ver(r[2], s, m2 + 0.1); ver(el.querySelector('.nota'), s, t70); } },
+      const t70 = g.res[0] ? g.res[0].ini : m0 + 1.6; ver(r[0], s, 0.3, m0); ver(r[1], s, t70, m2); ver(el.querySelector('.nota'), s, t70, m2); } },
   // 2 · La pregunta: el trozo rojo gira bajo un foco.
   { html: () => `<div class="rt roja" data-t="translateX(-50%)">¿ES <span class="r">LEGAL</span>?</div>`,
     anim: function (s, e, el) { const g = e.seg[0], t = g.res[0] ? g.res[0].ini : 1.0; ver(el.querySelector('.rt'), s, Math.min(t, 0.9)); } },
@@ -436,7 +436,7 @@ const TRES = function (t, k, s, e, W) {
       X.ficha(i, { x, y, z, rx, esc: E, alto: al, color: BLANCOH, color2: roja ? ROJOH : AMBH, cq, brillo: 0.12 + 0.35 * cq, op });
     });
     X.desague({ x: DS[0], z: DS[2], esc: q(t70 + 0.2, 0.3) * (1 - tramo(s, t70 + 1.6, t70 + 1.9)) });
-    if (s > m2 - 0.05) { const u = tramo(s, m2 + 0.05, m2 + 0.6); X.contador({ x: 0.55, z: 2.55, v: 4 - 1.2 * (1 - (1 - u) * (1 - u)), tach: sale(tramo(s, m2 + 0.1, m2 + 0.35)), esc: 0.7 * rebote(tramo(s, m2 - 0.05, m2 + 0.2)) }); }
+    if (s > m2 - 0.05) { const u = tramo(s, m2 + 0.05, m2 + 0.6); X.contador({ x: 0.45, z: 2.3, v: 4 - 1.2 * (1 - (1 - u) * (1 - u)), tach: sale(tramo(s, m2 + 0.1, m2 + 0.35)), esc: 0.7 * rebote(tramo(s, m2 - 0.05, m2 + 0.2)) }); }
     let P, L;
     if (s < m0) { const u = sale(tramo(s, 0, m0)); P = [SU.x - 0.9 + 0.5 * u, 1.25 + 0.15 * u, SU.z + 3.6 - 0.4 * u]; L = [SU.x, 0.75, SU.z]; }
     else if (s < m2) { const u = suave(tramo(s, m0, m0 + 0.7)), v = tramo(s, m0 + 0.7, m2); P = mezcla([SU.x - 0.4, 1.4, SU.z + 3.2], [0.5 + 0.3 * v, 2.0, 6.6 - 0.3 * v], u); L = mezcla([SU.x, 0.75, SU.z], [0.35, 0.8, 1.0], u); }
@@ -472,7 +472,7 @@ const TRES = function (t, k, s, e, W) {
       X.billete({ x: p[0], y: p[1], z: p[2], rx: lerp(0, -0.5, ev), ry: lerp(0, gh, ev) + 2 * PI * ev, esc: 0.55 * pop }); }
     let P, L;
     if (s < m2) { const u = suave(tramo(s, 0, m2)), a = 0.35 - 0.55 * u; P = [0.15 + 4.2 * Math.sin(a), 1.55 - 0.1 * u, 4.2 * Math.cos(a)]; L = [0.05, 1.32, 0]; }
-    else { const u = suave(tramo(s, m2, m3 + 0.4)), v = tramo(s, m3 + 0.4, D); P = mezcla([0.15 + 4.2 * Math.sin(-0.2), 1.45, 4.2 * Math.cos(-0.2)], [-0.2 + 0.25 * v, 1.9, 6.7 - 0.4 * v], u); L = mezcla([0.05, 1.32, 0], [-0.2, 1.25, 0.4], u); }
+    else { const u = suave(tramo(s, m2, m3 + 0.4)), v = tramo(s, m3 + 0.4, D); P = mezcla([0.15 + 4.2 * Math.sin(-0.2), 1.45, 4.2 * Math.cos(-0.2)], [-0.45 + 0.2 * v, 1.9, 6.8 - 0.4 * v], u); L = mezcla([0.05, 1.32, 0], [-0.45, 1.25, 0.4], u); }
     cam(P, L);
   } else if (k === 4) {
     // Las cinco columnas del Gordo de un décimo: crecen; en m0 se abren y la del centro (tu papeleta) avanza y las otras se apagan;
