@@ -2,7 +2,7 @@
 
 Cuenta: @finanziapp.es (España, español de España, euros). Extenso **polémico pero honesto**: desmonta con números una frase que todo el mundo repite. La polémica está en la idea; sin personas, partidos, gobiernos ni leyes de vivienda; sin marcas; sin pedir que te sigan ni anunciar el siguiente vídeo.
 Slug: **`es-alquilar-tirar-dinero`** (comprobado con grep el 8/12/2026: no estaba en publicados.json, cuaderno.json, portadas.json ni reels-voz/) · `pildora3d` · archivo `reels-voz/extenso-alquiler-es.js`.
-HUD: «HACEMOS LA CUENTA» y el reloj. `cola: 0.8`, `corte2d: 'seco'`. Voz: VOZ_NARRADOR (Charon, peninsular) a su tempo de serie 1,2 (con 1,08 la primera toma salió a 56 s).
+HUD: «HACEMOS LA CUENTA» y el reloj. `cola: 0.8`, `corte2d: 'seco'`. Voz: VOZ_NARRADOR (Charon, peninsular) con tempo 1,3 (con 1,08 salía a 56 s; con 1,2, a 49 s y 3,1 palabras/s).
 Publicación prevista: **sábado 12/12/2026, hacia las 12:00 de Madrid**.
 
 ## Fuentes (consultadas el 8/12/2026)
@@ -39,8 +39,8 @@ Publicación prevista: **sábado 12/12/2026, hacia las 12:00 de Madrid**.
 
 0. «Alquilar es tirar el dinero»: 10.800 euros al año, a la papelera. Pero quien compra ese mismo piso tira 9.590. — gancho
 1. Ejemplo en España: piso de 200.000 euros e hipoteca al 3,05 %, la media de las nuevas. El primer año, 4.820 euros de intereses. — respuesta
-2. Súmale el IBI, la comunidad, el seguro, el mantenimiento y lo que no rinden los 60.000 euros de entrada y gastos. — dato
-3. ¿Y la cuota? 763 euros al mes, menos que el alquiler. Pero 361 son capital: eso no lo tiras, lo ahorras. — la pregunta del espectador / mito
+2. Súmale IBI, comunidad, seguro, mantenimiento y lo que no rinden los 60.000 euros de entrada y gastos. — dato
+3. ¿Y la cuota? 763 al mes, menos que el alquiler. Pero 361 son capital: eso no lo tiras, lo ahorras. — la pregunta del espectador / mito
 4. Regla orientativa: si un año de alquiler pasa del 5 % del precio, comprar suele compensar. Aquí, 10.800 frente a 10.000. — regla (marcada como orientativa)
 5. Lo que casi nadie suma: comprar cuesta unos 20.000 euros en impuestos y notaría. Si vendes pronto, no vuelven. — el dato del último tercio (giro)
 6. Hoy, suma tu coste perdido real, no la cuota. ¿Alquilar es tirar el dinero? Haz la cuenta. — acción + cierre repetible

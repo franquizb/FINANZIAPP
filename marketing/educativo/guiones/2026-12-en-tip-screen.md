@@ -3,6 +3,7 @@
 Cuenta: **@finanziapp (EE. UU., inglés de EE. UU., dólares)**. Formato extenso corto, **polémico pero honesto**: la pantalla de propinas que pide 20/25/30 % en un mostrador («tipflation»). La polémica está en el tema; no se ataca a trabajadores ni a negocios concretos; sin política (nada de salarios mínimos ni partidos). El vídeo **no dice cuánto dejar**: da la herramienta (decide tu regla antes de llegar a la pantalla y pulsa «custom» si hace falta).
 Slug: **`en-tip-screen`** (comprobado el 8-dic-2026: no existía en publicados.json, cuaderno.json, portadas.json ni reels-voz/) · `pildora3d` · HUD «MONEY, EXPLAINED».
 Archivo del Reel: **`reels-voz/extenso-propinas-en.js`**. Publicación prevista: **sábado 12-dic-2026, 11:00 NY (16:00 UTC)**.
+Medido (8-dic-2026): **43,6 s**, −14,4 LUFS, 3,03 palabras/s, mov3 6,01, quieto3 0,00, mov total 11,06, 4,8 cortes/10 s. Voz: 7 tomas; la 6 se repitió una vez («room» por «rule»).
 
 ## Fuentes (consultadas el 8-dic-2026)
 

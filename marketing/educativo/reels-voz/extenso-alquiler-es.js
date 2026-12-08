@@ -21,8 +21,8 @@
 //   tasación; el ITP lo fija cada comunidad); entrada y gastos (60.000 €) al 3,8 % del bono a 10 años.
 const { pildora3d } = require('./tres');
 const { VOZ_NARRADOR } = require('./_comun');
-// Voz de narrador (Charon, peninsular) a su tempo de serie (1,2): a 1,08 este guion salía a 56 s, por encima de los 45.
-const VOZ = VOZ_NARRADOR;
+// Voz de narrador (Charon, peninsular) con tempo 1,3: a 1,08 este guion salía a 56 s y a 1,2, a 49 s (3,1 palabras/s).
+const VOZ = { ...VOZ_NARRADOR, es: { ...VOZ_NARRADOR.es, tempo: 1.3 } };
 const { cuadra } = require('../reels/_comun');
 
 // ——— cuentas (las del guion) ———
@@ -82,8 +82,8 @@ cuadra('texto de la publicación ≤ 1.900 caracteres', TEXTO.length <= 1900, tr
 const GUION = [
   [0, '«Alquilar es tirar el dinero»: §10.800 euros al año, a la papelera. §{pop}Pero quien compra ese mismo piso *tira 9.590*.'],
   [1, 'Ejemplo en España: §piso de 200.000 euros §e hipoteca al *3,05 %*, la media de las nuevas. §El primer año, *4.820 euros de intereses*.'],
-  [2, 'Súmale el IBI, §la comunidad, §el seguro, §el mantenimiento §y lo que no rinden *los 60.000 euros* de entrada y gastos.'],
-  [3, '¿Y la cuota? §763 euros al mes, menos que el alquiler. §{caja}Pero *361 son capital*: §eso no lo tiras, lo ahorras.'],
+  [2, 'Súmale IBI, §comunidad, §seguro, §mantenimiento §y lo que no rinden *los 60.000 euros* de entrada y gastos.'],
+  [3, '¿Y la cuota? §763 al mes, menos que el alquiler. §{caja}Pero *361 son capital*: §eso no lo tiras, lo ahorras.'],
   [4, 'Regla orientativa: §si un año de alquiler pasa del *5 % del precio*, §comprar suele compensar. §{tic}Aquí, *10.800 frente a 10.000*.'],
   [5, 'Lo que casi nadie suma: §comprar cuesta *unos 20.000 euros* en impuestos y notaría. §{caja}Si vendes pronto, §*no vuelven*.'],
   [6, 'Hoy, suma tu coste perdido real, §no la cuota. §¿Alquilar es tirar el dinero? §{pop}*Haz la cuenta*.']
@@ -298,7 +298,7 @@ function esc2(W, X, s, Dv, mk) {
   camR(W, ruta(K, s));
 }
 
-// ——— escena 3 · «¿Y la cuota? §763 euros al mes, menos que el alquiler. §{caja}Pero 361 son capital: §eso no lo tiras, lo ahorras» ———
+// ——— escena 3 · «¿Y la cuota? §763 al mes, menos que el alquiler. §{caja}Pero 361 son capital: §eso no lo tiras, lo ahorras» ———
 function esc3(W, X, s, Dv, mk) {
   const m0 = mk(0, 0.9), m1 = mk(1, 2.6), m2 = mk(2, 3.6);
   const tc = m1 + 0.05;   // el recibo de la cuota se parte en dos
@@ -306,7 +306,7 @@ function esc3(W, X, s, Dv, mk) {
   W.casa({ x: CASA.x, z: CASA.z, esc: CASA.esc, rot: 0.15, bloque: (i) => i < 20 ? { color: 0x2dd4bf, q: 1 } : (extra(i) || {}) });
   X.papelera(1, { x: PB[0] + 0.15, z: PB[1] + 0.2, ry: -0.2, dx: temblor(s, [tc + 0.7]), brillo: 0.15 + 0.85 * flash(s, [tc + 0.7], 0.5) });
   const C0 = [0.15, 1.3, 0.9];
-  if (s < tc) { const p = rebote(tramo(s, 0, 0.35)); X.recibo(0, { x: C0[0], y: C0[1] + 0.03 * Math.sin(s * 3), z: C0[2], ry: 0.1 * Math.sin(s * 2), esc: 1.5 * p, con: 'CUOTA', imp: D.CUOTA, col: 'amb', pie: 'AL MES' }); }
+  if (s < tc) { const p = rebote(tramo(s, 0, 0.35)); X.recibo(0, { x: C0[0], y: C0[1] + 0.03 * Math.sin(s * 3), z: C0[2], ry: 0.1 * Math.sin(s * 2), esc: 1.15 * p, con: 'CUOTA', imp: D.CUOTA, col: 'amb', pie: 'AL MES' }); }
   else {
     const c1 = caida(s, tc, tc + 0.7, [C0[0] + 0.1, C0[1], C0[2]], [PB[0] + 0.15, PB[1] + 0.2], 1, -0.1);
     X.recibo(1, Object.assign(c1, { con: 'INTERESES', imp: D.INT_MES, col: 'roja', pie: 'AL MES', esc: 1.2 - 0.3 * c1.u }));
