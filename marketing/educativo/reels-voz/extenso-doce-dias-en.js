@@ -361,8 +361,8 @@ const TRES = function (t, k, s, e, W) {
     const m0 = mk(0, 0.8), m1 = mk(1, 2.4), m2 = mk(2, 3.6); baile = 1;
     LOTES.forEach((l, i) => { aro[i] = l.gente ? ROJ : '#64748b'; });
     const D_ = LOTES[11], P_ = LOTES[10], R_ = LOTES[4];
-    W.rotulo('d84', '+8.4%', D_.x, 1.75, D_.z, q(m0, 0.25) * (1 - q(m1, 0.2)), ROJ, 0.34 * (1 + 0.3 * (1 - bote(m0, 0.3))));
-    W.rotulo('p73', '+7.3%', P_.x, 1.75, P_.z, q(m1, 0.25) * (1 - q(m2, 0.2)), ROJ, 0.34 * (1 + 0.3 * (1 - bote(m1, 0.3))));
+    W.rotulo('d84', '+8.4%', D_.x, 1.2, D_.z, q(m0, 0.25) * (1 - q(m1, 0.2)), ROJ, 0.34 * (1 + 0.3 * (1 - bote(m0, 0.3))));
+    W.rotulo('p73', '+7.3%', P_.x, 1.2, P_.z, q(m1, 0.25) * (1 - q(m2, 0.2)), ROJ, 0.34 * (1 + 0.3 * (1 - bote(m1, 0.3))));
     W.rotulo('r00', '0.0%', R_.x, 0.95, R_.z, q(m2 + 0.05, 0.25), '#94a3b8', 0.3);
     if (s > m0 && s < m0 + 0.4) X.halo({ x: D_.x, y: 0.7, z: D_.z, esc: 3, op: 0.5 * Math.sin(PI * tramo(s, m0, m0 + 0.4)), color: '#fecaca' });
     if (s > m1 && s < m1 + 0.4) X.halo({ x: P_.x, y: 0.7, z: P_.z, esc: 3, op: 0.5 * Math.sin(PI * tramo(s, m1, m1 + 0.4)), color: '#fecaca' });
@@ -456,8 +456,9 @@ const pildoras = {
   'en-twelve-days-cost': pildora3d({
     slug: 'en-twelve-days-cost', cuenta: 'en',
     T: { en: { titulo: 'All 12 days of Christmas gifts cost $52,983 this year', guion: GUION } },
-    // Narrator voice of the extenso EN reels (never VOZ_SECA).
-    voz: { ...VOZ_NARRADOR, en: { ...VOZ_NARRADOR.en, tempo: 1.17, pausaMax: 0.26 } },
+    // Narrator voice of the extenso EN reels (never VOZ_SECA). 1.17 / 0.26 measured 2.50 words/s (ritmo.py), under the 2.6–3.2
+    // target; 1.24 re-times the same reviewed takes (atempo in voz.cjs, no new TTS).
+    voz: { ...VOZ_NARRADOR, en: { ...VOZ_NARRADOR.en, tempo: 1.24, pausaMax: 0.26 } },
     sub: { max: 4, largo: 20, sinSuelta: true },
     fijo: () => `<div class="hud i fmt">MONEY, EXPLAINED</div><div class="hud d"><i></i><span id="reloj">00:00</span></div>`,
     cssExtra: CSS, scriptExtra: SCRIPT + EXTRA,

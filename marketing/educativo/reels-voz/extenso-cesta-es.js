@@ -199,9 +199,9 @@ const X3 = (() => {
   // Ticket de Hacienda que sale de la cesta (0,3 × 0,56 m), detrás del jamón.
   const ticTx = lienzo(300, 560, (x, w, h) => { x.fillStyle = '#fafaf9'; x.fillRect(0, 0, w, h);
     x.fillStyle = '#dc2626'; x.fillRect(0, 0, w, 96); x.fillStyle = '#ffffff'; x.font = '900 50px Inter, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('HACIENDA', w / 2, 52);
-    x.fillStyle = '#334155'; x.font = '800 34px DejaVu Sans Mono, monospace'; x.fillText('IRPF  ' + D.PCT, w / 2, 150);
-    x.strokeStyle = '#94a3b8'; x.setLineDash([10, 8]); x.lineWidth = 4; x.beginPath(); x.moveTo(20, 190); x.lineTo(w - 20, 190); x.stroke(); x.setLineDash([]);
-    x.fillStyle = '#b91c1c'; x.font = '900 112px Inter, sans-serif'; x.fillText(D.TICKET, w / 2, 280);
+    x.fillStyle = '#b91c1c'; x.font = '900 116px Inter, sans-serif'; x.fillText(D.TICKET, w / 2, 168);
+    x.strokeStyle = '#94a3b8'; x.setLineDash([10, 8]); x.lineWidth = 4; x.beginPath(); x.moveTo(20, 240); x.lineTo(w - 20, 240); x.stroke(); x.setLineDash([]);
+    x.fillStyle = '#334155'; x.font = '800 38px DejaVu Sans Mono, monospace'; x.fillText('IRPF  ' + D.PCT, w / 2, 290);
     x.fillStyle = '#64748b'; for (let k = 0; k < 4; k++) x.fillRect(40, 370 + k * 34, w - 80 - (k % 2) * 60, 12);
     x.fillStyle = '#0f172a'; for (let k = 0; k < 22; k++) x.fillRect(46 + k * 10, 500, k % 3 ? 4 : 7, 44); }).tx;
   const ticM = new T.Mesh(new T.PlaneGeometry(0.3, 0.56), basico(ticTx, { side: T.DoubleSide, transparent: false })); ticM.castShadow = true; cesG.add(ticM);
@@ -215,7 +215,7 @@ const X3 = (() => {
     if (e) { const q = e.q; etiG.position.set(ETI_P[0] + 0.5 * (1 - q), ETI_P[1] + 0.35 * (1 - q), ETI_P[2] + 0.6 * (1 - q)); etiG.rotation.set(0, 0, (e.rz || 0) + 1.2 * (1 - q));
       etiG.scale.setScalar(Math.max(0.001, (e.esc || 1) * (0.6 + 0.4 * q))); const m = ETIS[e.tipo || '100']; if (etiM.material !== m) etiM.material = m; etiHalo.material.opacity = e.halo || 0; }
     const t = o.tic; ticM.visible = !!t && t.sube > 0.001;
-    if (t) { ticM.position.set(0.0, -0.2 + 0.62 * t.sube, -0.13); ticM.rotation.set(0, 0, t.rz || 0); ticHalo.position.set(-0.04, ticM.position.y + 0.1, -0.05); ticHalo.material.opacity = t.halo || 0; }
+    if (t) { ticM.position.set(0.04, -0.2 + 0.74 * t.sube, -0.13); ticM.rotation.set(0, 0, t.rz || 0); ticHalo.position.set(-0.04, ticM.position.y + 0.1, -0.05); ticHalo.material.opacity = t.halo || 0; }
     else ticHalo.material.opacity = 0;
   }
 
@@ -311,10 +311,8 @@ function esc1(W, X, s, Dv, mk) {
   const P = [c.x, c.y, c.z];
   destello(X, 0, s, m0 + 0.15, 0.5, P[0], P[1] + 0.6, P[2], 0xef4444, 0.6, 0.85);
   destello(X, 1, s, m1, 0.6, P[0] + 0.12, P[1], P[2] + 0.35, 0xffc35a, 0.6, 0.9);
-  W.rotulo('irpf', 'IRPF', P[0] - 0.55, P[1] + 0.5, P[2], qq(s, m0 + 0.2, 0.3), '#f87171', 0.26);
-  W.rotulo('merc', 'VALOR DE MERCADO', P[0] + 0.15, P[1] - 0.42, P[2] + 0.3, qq(s, m1 + 0.1, 0.3), '#f5b94a', 0.2);
   const K = [[0, [-2.4, 1.9, 4.4, -1.0, 1.2, 0.6]], [0.8, [-0.6, 1.75, 3.7, -0.4, 1.2, 0.9]], [m0, [0.2, 1.85, 3.5, -0.35, 1.3, 1.0]],
-    [m1 - 0.05, [0.4, 1.6, 3.2, -0.3, 1.2, 1.0]], [m1 + 0.4, [-0.1, 1.45, 2.95, -0.35, 1.15, 1.05]], [m2, [-0.9, 1.7, 3.4, -0.38, 1.25, 1.0]], [Math.max(Dv, m2 + 1.2), [-1.3, 2.0, 3.9, -0.4, 1.3, 0.9]]];
+    [m1 - 0.05, [0.4, 1.6, 3.2, -0.3, 1.2, 1.0]], [m1 + 0.4, [-0.1, 1.45, 3.25, -0.35, 1.15, 1.05]], [m2, [-0.9, 1.7, 3.4, -0.38, 1.25, 1.0]], [Math.max(Dv, m2 + 1.2), [-1.3, 2.0, 3.9, -0.4, 1.3, 0.9]]];
   camR(W, ruta(K, s));
 }
 
@@ -342,12 +340,11 @@ function esc2(W, X, s, Dv, mk) {
   destello(X, 0, s, m0 + 0.85, 0.6, PU[0], PU[1], PU[2] + 0.3, 0xef4444, 0.8, 0.9);
   destello(X, 1, s, m1, 0.5, TU[0], TU[1] - 0.2, TU[2] + 0.2, 0xef4444, 0.6, 0.9);
   destello(X, 2, s, m1 + 0.7, 0.5, E[0], E[1], E[2] + 0.2, 0xf5b94a, 0.6, 0.8);
-  W.rotulo('quien', '¿QUIÉN PAGA?', TU[0] - 0.05, TU[1] + 0.42, TU[2], qq(s, 0.2, 0.3) * (1 - tramo(s, m0 - 0.1, m0 + 0.1)), '#f87171', 0.22);
   W.rotulo('emp', 'EMPRESA', G2.EX, 2.12, G2.EZ + 0.1, qq(s, 0.3, 0.3), '#f5b94a', 0.22);
   W.rotulo('tu', 'TÚ', G2.TX + 0.05, 2.12, G2.TZ + 0.1, qq(s, 0.4, 0.3), '#5eead4', 0.22);
   W.rotulo('hac', 'HACIENDA', G2.PX, 3.05, G2.PZ + 0.1, qq(s, m0 - 0.1, 0.3), '#f87171', 0.3);
-  const K = [[0, [1.6, 1.85, 3.2, 0.75, 1.55, 0.3]], [m0 - 0.1, [1.25, 2.0, 3.9, 0.5, 1.55, 0.1]], [m0 + 0.6, [0.2, 2.2, 5.7, 0.0, 1.45, -0.7]],
-    [m1 - 0.05, [-0.4, 2.1, 5.6, 0.05, 1.45, -0.5]], [m1 + 0.5, [0.7, 1.9, 5.0, 0.1, 1.45, 0.0]], [Math.max(Dv, m1 + 1.5), [0.2, 2.0, 5.4, 0.0, 1.45, -0.2]]];
+  const K = [[0, [2.0, 1.9, 4.0, 0.7, 1.55, 0.4]], [m0 - 0.1, [1.4, 2.0, 4.6, 0.45, 1.55, 0.1]], [m0 + 0.6, [0.2, 2.2, 6.4, 0.0, 1.45, -0.7]],
+    [m1 - 0.05, [-0.4, 2.1, 6.3, 0.05, 1.45, -0.5]], [m1 + 0.5, [0.7, 1.9, 5.8, 0.1, 1.45, 0.0]], [Math.max(Dv, m1 + 1.5), [0.2, 2.0, 6.1, 0.0, 1.45, -0.2]]];
   camR(W, ruta(K, s));
 }
 
@@ -368,7 +365,7 @@ function esc3(W, X, s, Dv, mk) {
   W.rotulo('mas', '+ 15 €', 1.0, 2.05, 0.45, qq(s, m0 + 0.2, 0.3) * (1 - tramo(s, m1 + 0.4, m1 + 0.6)), '#f5b94a', 0.24);
   destello(X, 0, s, m1 + 0.6, 0.5, ET[0], ET[1], ET[2] + 0.2, 0xffc35a, 0.5, 0.9);
   destello(X, 1, s, m2, 0.7, ET[0], ET[1], ET[2] + 0.25, 0xffc35a, 0.7, 0.95);
-  const K = [[0, [-1.2, TOP + 1.0, MZ + 2.6, 0.1, TOP + 0.5, MZ]], [m0, [-0.4, TOP + 0.9, MZ + 2.9, 0.45, TOP + 0.6, MZ + 0.3]], [m1, [0.2, TOP + 0.85, MZ + 2.7, 0.45, TOP + 0.5, MZ + 0.3]],
+  const K = [[0, [-1.2, TOP + 1.0, MZ + 2.6, 0.1, TOP + 0.5, MZ]], [m0, [0.1, TOP + 0.95, MZ + 3.4, 0.6, TOP + 0.6, MZ + 0.4]], [m1, [0.3, TOP + 0.9, MZ + 3.1, 0.55, TOP + 0.5, MZ + 0.35]],
     [m1 + 0.7, [0.45, TOP + 0.5, MZ + 1.75, 0.12, TOP + 0.22, MZ]], [m2 + 0.1, [0.25, TOP + 0.4, MZ + 1.45, 0.1, TOP + 0.2, MZ]], [Math.max(Dv, m2 + 1.3), [-0.35, TOP + 0.55, MZ + 1.7, 0.08, TOP + 0.25, MZ]]];
   const C = ruta(K, s).slice(); if (s > m2 && s < m2 + 0.3) { const sh = 0.03 * Math.exp(-(s - m2) * 10); C[0] += sh * Math.sin(s * 83); C[1] += sh * Math.cos(s * 71); }
   camR(W, C);
@@ -429,13 +426,13 @@ const ESCENAS = [
       ver(r[0], s, 0.05, m0); ver(r[1], s, m0 + 0.05, m1); ver(r[2], s, m1 + 0.05); ver(el.querySelector('.nota'), s, m0 + 0.4); } },
   // 3 · LO QUE CASI NADIE SABE → ¿Y SI NO TE LO DESCUENTA? → 15 € TAMBIÉN SON SUELDO → EN TU RENTA: 115 €.
   { html: () => rt('amb', 'LO QUE <span class="a">CASI NADIE SABE</span>') + rt('roja', '¿Y SI <span class="r">NO</span> TE LO DESCUENTA?') + rt('amb p', 'ESOS 15 €<br><span class="a">TAMBIÉN SON SUELDO</span>') +
-      rt('g amb', '<small>EN TU RENTA, LA CESTA</small><span class="a">115 €</span>', 1300) + nota('Ley del IRPF, art. 43.2: se suma el ingreso a cuenta<br>no repercutido. En la renta, los 15 € se restan como ya pagados.'),
+      rt('g amb', '<small>EN TU RENTA, LA CESTA</small><span class="a">115 €</span>', 1300) + nota('Ley del IRPF, art. 43.2. En la renta, esos 15 €<br>se restan como ya pagados.'),
     anim: function (s, e, el) { const M = e.seg[0].marcas, m0 = M[0] != null ? M[0] : 1.4, m1 = M[1] != null ? M[1] : 2.7, m2 = M[2] != null ? M[2] : 4.6, r = el.querySelectorAll('.rt');
       ver(r[0], s, 0.05, m0); ver(r[1], s, m0 + 0.05, m1); ver(r[2], s, m1 + 0.05, m2); ver(r[3], s, m2 + 0.05); ver(el.querySelector('.nota'), s, m2 + 0.4); } },
   // 4 · CUANDO TE LLEGUE → MIRA LA NÓMINA DE DICIEMBRE → ¿APARECE EN ESPECIE? → GUÁRDALA PARA LA RENTA → LA CESTA TAMBIÉN ES SUELDO. Cola: el rótulo del fotograma 0.
   { html: () => rt('', 'CUANDO <span class="t">TE LLEGUE</span>') + rt('turq p', 'MIRA TU NÓMINA<br><span class="t">DE DICIEMBRE</span>') + rt('amb', '¿APARECE <span class="a">EN ESPECIE</span>?') +
       rt('turq', 'GUÁRDALA PARA <span class="t">LA RENTA</span>') + rt('amb p', 'LA CESTA<br><span class="a">TAMBIÉN ES SUELDO</span>') + R_CESTA +
-      nota('Nómina de ejemplo. La empresa tiene que comunicarte el ingreso<br>a cuenta y darte el certificado (Reglamento del IRPF, art. 108).'),
+      nota('Nómina de ejemplo. La empresa debe comunicarte<br>el ingreso a cuenta (Reglamento del IRPF, art. 108).'),
     anim: function (s, e, el) { const M = e.seg[0].marcas, d = (j, v) => M[j] != null ? M[j] : v, m0 = d(0, 1.0), m1 = d(1, 2.6), m2 = d(2, 3.6), m3 = d(3, 5.0), r = el.querySelectorAll('.rt');
       const cola = e.fin - e.ini - 0.8; ver(r[0], s, 0.05, m0); ver(r[1], s, m0 + 0.05, m1); ver(r[2], s, m1 + 0.05, m2); ver(r[3], s, m2 + 0.05, m3); ver(r[4], s, m3 + 0.05, cola);
       ver(el.querySelector('.nota'), s, m0 + 0.3, m2);

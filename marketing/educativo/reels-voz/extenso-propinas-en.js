@@ -320,7 +320,7 @@ const ESCENAS = [
   // 4 · Taxis from above (13 million rides); the taxi screen flips $2/$3/$4 → 20/25/30% and tips grow +10%; then the receipt with tax.
   { html: () => `<div class="chip izq amb"><small>NYC TAXI RIDES</small><b>13 MILLION</b></div>
       ${rt('amb g2', 'BIGGER BUTTONS: <span class="a">TIPS +10%</span>')}${rt('roja p', '% OF THE TOTAL <span class="r">WITH TAX</span>')}
-      <div class="nota n1">Haggag & Paci, AEJ: Applied Economics, 2014<br>fares near $15 · more riders also left no card tip</div>
+      <div class="nota n1">Haggag & Paci, AEJ: Applied Econ. 2014 · NYC 2009<br>fares near $15 · more riders also left no card tip</div>
       <div class="nota n2">EXAMPLE · 8% sales tax · some terminals let the business<br>choose before or after tax</div>`,
     anim: function (s, e, el) { const M = e.seg[0].marcas, m0 = M[0] != null ? M[0] : 1.4, m1 = M[1] != null ? M[1] : 3.2, m2 = M[2] != null ? M[2] : 5.2, r = el.querySelectorAll('.rt');
       ver(el.querySelector('.chip'), s, m0, m2 - 0.05); ver(r[0], s, m1 + 0.5, m2 - 0.05); ver(r[1], s, m2 + 0.6);
@@ -364,8 +364,8 @@ const TRES = function (t, k, s, e, W) {
     // camera: push-in on the swivelling screen → over-the-shoulder high angle → low sweep past the cup to the screen
     const C = plano(s, [
       [0, (u_) => dol([0.62, 1.72, 1.95, 0.06, 1.5, -0.08], [0.32, 1.68, 1.6, 0.06, 1.52, -0.08], 1.35, u_)],
-      [1.35, (u_) => [-0.8 + 0.25 * u_, 2.05 - 0.05 * u_, 1.3 + 0.1 * u_, 0.0, 1.42, -0.1]],
-      [Math.max(m1 + 0.2, 2.9), (u_) => dol([1.05, 1.25, 1.2, -0.1, 1.42, -0.05], [0.75, 1.3, 1.45, -0.05, 1.45, -0.05], 2.2, u_)]
+      [1.35, (u_) => [-0.8 + 0.25 * u_, 1.78 - 0.04 * u_, 1.6 + 0.1 * u_, 0.05, 1.6, -0.1]],
+      [Math.max(m1 + 0.2, 2.9), (u_) => dol([1.0, 1.35, 1.5, -0.05, 1.6, -0.05], [0.75, 1.4, 1.75, -0.02, 1.62, -0.05], 2.2, u_)]
     ]);
     const sh = 0.025 * golpe;
     cam([C[0] + sh * Math.sin(s * 83), C[1] + sh * Math.cos(s * 71), C[2], C[3], C[4], C[5]]);
@@ -401,13 +401,13 @@ const TRES = function (t, k, s, e, W) {
       const TP = { x: 0.9, z: -0.4, ry: -0.35, esc: 3.2, y: 0 };
       X.terminal({ ...TP, p: { total: '$7.80', totalCol: '#f5b94a', bot: BOT_CAFE, sel: 2, crece: 1 }, luz: 1.4 });
       cam(plano(s, [
-        [0, (u) => dol([-2.9, 1.4, 4.4, -0.1, 1.6, 0], [-2.3, 1.5, 4.0, 0, 1.7, 0], 1.6, u)]
+        [0, (u) => dol([-2.6, 1.4, 4.7, 0.1, 1.55, 0], [-2.0, 1.5, 4.3, 0.15, 1.6, 0], 1.6, u)]
       ]));
     } else {
       const ts = s - m1;
       X.tazas((i) => { const t0 = 0.1 + 0.0075 * i, p = bote(m1 + t0, 0.25); return { color: p > 0.4 ? AMB : '#475569', dy: 0.06 * p * (1 - tramo(ts, t0 + 0.25, t0 + 0.5)), esc: 1 }; });
       if (s > m2 && s < m2 + 0.5) X.halo({ x: 0, y: 0.6, z: 0, esc: 7, op: 0.4 * Math.sin(PI * tramo(s, m2, m2 + 0.5)), color: '#fde68a' });
-      W.rotulo('d300', '$300', 0, 1.25, 0, Math.min(1, 1.4 * bote(m2 + 0.02, 0.3)), AMB, 0.42);
+      W.rotulo('d300', '$300', 0, 0.6, 0.8, Math.min(1, 1.4 * bote(m2 + 0.02, 0.3)), AMB, 0.42);
       cam(orb(0, 0, 4.6 - 0.6 * tramo(ts, 0, D - m1), 3.2 - 0.6 * tramo(ts, 0, D - m1), -0.45, 0.3, 0.1, ts));
     }
   } else if (k === 3) {
@@ -424,9 +424,9 @@ const TRES = function (t, k, s, e, W) {
     X.brillo({ x: -1.2 + 1.3 * lp, y: 20 * EH, z: 0.32, w: 2.8 * lp, h: 0.025, d: 0.02, color: AMB, op: lp });
     if (s > m0 && s < m0 + 0.45) X.halo({ x: -1.2, y: 0.9, z: 0.3, esc: 2.6, op: 0.5 * Math.sin(PI * tramo(s, m0, m0 + 0.45)), color: TQ });
     cam(plano(s, [
-      [0, (u) => dol([2.8, 1.5, 6.4, 0.1, 1.3, 0], [2.0, 1.6, 6.0, 0.1, 1.3, 0], 1.4, u)],
-      [Math.min(m0 - 0.1, 1.6), (u) => orb(0.05, 0, 6.0 - 0.4 * u, 1.2, -0.4, 0.2, 1.25, u)],
-      [m1, (u) => dol([-2.6, 1.9, 5.2, 0.1, 1.35, 0], [-2.2, 2.0, 5.4, 0.2, 1.4, 0], 2.0, u)]
+      [0, (u) => dol([1.4, 1.5, 7.8, 0.1, 1.15, 0], [0.9, 1.6, 7.3, 0.1, 1.15, 0], 1.4, u)],
+      [Math.min(m0 - 0.1, 1.6), (u) => orb(0.05, 0, 7.2 - 0.4 * u, 1.35, -0.2, 0.18, 1.15, u)],
+      [m1, (u) => dol([-1.6, 1.9, 6.6, 0.1, 1.2, 0], [-1.2, 2.0, 6.9, 0.15, 1.2, 0], 2.0, u)]
     ]));
   } else if (k === 4) {
     // ——— taxis from above (13 million rides); the taxi screen flips $2/$3/$4 → 20/25/30%; tips +10%; then the receipt with tax ———
@@ -463,7 +463,7 @@ const TRES = function (t, k, s, e, W) {
     // ——— action: the turquoise mannequin at the counter; the screen; on «custom» the CUSTOM button lights up ———
     const m0 = mk(0, 1.3), m1 = mk(1, 2.2), m2 = mk(2, 3.4);
     X.mostrador({});
-    W.heroe({ x: -0.55, z: 0.95, gira: 0.45 + 0.1 * Math.sin(s), luz: 0.9, senala: q(m2 - 0.1, 0.35) });
+    W.heroe({ x: -1.05, z: 0.85, gira: 0.45 + 0.1 * Math.sin(s), luz: 0.9, senala: q(m2 - 0.1, 0.35) });
     const TP = { x: 0.35, z: -0.05, ry: -0.35 };
     const cu = q(m2 + 0.05, 0.2);
     X.terminal({ ...TP, p: { total: '$6.00', bot: BOT_CAFE, sel: -1, crece: 0, custom: cu > 0.5 ? 1 : 0 }, luz: 0.6 });
@@ -471,8 +471,8 @@ const TRES = function (t, k, s, e, W) {
     const c = X.centro(TP, -0.25);
     if (s > m2 + 0.05 && s < m2 + 0.5) X.halo({ x: c.x - 0.08, y: c.y - 0.05, z: c.z + 0.05, esc: 0.9, op: 0.7 * Math.sin(PI * tramo(s, m2 + 0.05, m2 + 0.5)), color: TQ });
     cam(plano(s, [
-      [0, (u) => dol([-1.6, 1.6, 3.6, -0.1, 1.05, 0.4], [-1.25, 1.6, 3.3, -0.05, 1.05, 0.4], 2.0, u)],
-      [Math.max(m1 - 0.1, 1.4), (u) => orb(0.0, 0.3, 3.2 - 0.15 * u, 1.6, 0.6, -0.25, 1.05, u)],
+      [0, (u) => dol([-0.5, 1.6, 4.6, -0.3, 1.2, 0.3], [-0.2, 1.6, 4.3, -0.2, 1.2, 0.3], 2.0, u)],
+      [Math.max(m1 - 0.1, 1.4), (u) => orb(-0.3, 0.3, 4.0 - 0.15 * u, 1.65, 0.5, -0.25, 1.15, u)],
       [m2 - 0.1, (u) => dol([1.1, 1.7, 1.6, 0.3, 1.5, -0.05], [0.85, 1.66, 1.45, 0.32, 1.5, -0.05], 2.0, u)]
     ]));
   } else {
