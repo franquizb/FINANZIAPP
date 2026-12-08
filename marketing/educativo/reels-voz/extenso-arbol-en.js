@@ -205,7 +205,7 @@ const ESCENAS = [
   { html: () => `<div class="chip izq roja"><small>REAL · TOTAL</small><b class="c">$0</b></div><div class="chip der turq"><small>FAKE · TOTAL</small><b>$120</b></div>
       ${rt('turq p', 'YEAR 2: <span class="r">$160</span> &gt; <span class="t">$120</span>')}`,
     anim: function (s, e, el) { const M = e.seg[0].marcas, mk = (j, d) => (M[j] != null ? M[j] : d);
-      const n = s >= mk(2, 3.6) ? 3 : s >= mk(1, 2.9) ? 2 : s >= mk(0, 2.2) ? 1 : 0, ch = el.querySelectorAll('.chip');
+      const n = s >= mk(2, 3.6) ? 3 : s >= mk(1, 2.9) ? 2 : s >= Math.min(mk(0, 2.2), 0.45) + 0.05 ? 1 : 0, ch = el.querySelectorAll('.chip');
       ch[0].querySelector('.c').textContent = '$' + 80 * n; ver(ch[0], s, 0.05); ver(ch[1], s, mk(3, 4.4)); ver(el.querySelector('.rt'), s, mk(4, 5.8) + 0.05); } },
   // 2 · The question: the fake tree alone, turning; the turquoise mannequin walks up to it.
   { html: () => `${rt('amb p', 'HOW MANY <span class="a">YEARS</span> WILL IT LAST?')}`,
@@ -264,7 +264,7 @@ const TRES = function (t, k, s, e, W) {
     const golpe = AT.reduce((a, t0) => Math.max(a, s > t0 ? Math.exp(-(s - t0) * 9) : 0), 0);
     const C = plano(s, [
       [0, (u) => dol([3.4, 2.5, 6.4, -0.1, 1.7, 0.2], [1.9, 2.2, 5.4, -0.2, 1.65, 0.1], 1.3, u)],         // the two trees falling, dolly in
-      [1.3, (u) => orb(-0.6, -1.4, 5.6, 2.5 + 0.4 * u, 0.55, -0.3, 1.6, u)],                                // orbit: the row of real trees grows
+      [1.3, (u) => orb(-0.2, -1.2, 5.6, 2.5 + 0.4 * u, 0.55, -0.3, 1.6, u)],                                // orbit: the row of real trees grows
       [2.6, (u) => dol([5.0, 5.4, 6.2, -1.9, 1.3, -2.6], [4.4, 6.2, 5.2, -1.8, 1.2, -2.5], 1.6, u)],       // crane up: ten trees vs one
       [Math.max(3.7, m0), (u) => orb(FX, FZ, 3.3 - 0.3 * u, 2.3, 0.25, 0.35, 2.0, u)]                      // close-up on the fake tree's $12
     ]);
@@ -272,7 +272,7 @@ const TRES = function (t, k, s, e, W) {
     cam([C[0] + sh * Math.sin(s * 83), C[1] + sh * Math.cos(s * 71), C[2], C[3], C[4], C[5]]);
   } else if (k === 1) {
     // ——— totals: three real trees land on the marks; red strip grows 80/160/240; turquoise strip 120 ———
-    const T0 = [mk(0, 2.2), mk(1, 2.9), mk(2, 3.6)], m3 = mk(3, 4.4), m4 = mk(4, 5.8);
+    const T0 = [Math.min(mk(0, 2.2), 0.45), mk(1, 2.9), mk(2, 3.6)]   // the first tree lands right after the cut (no empty shot), m3 = mk(3, 4.4), m4 = mk(4, 5.8);
     const XS = [-2.1, -1.2, -0.3];
     T0.forEach((t0, i) => { const c = caida(t0 + 0.05, s, 3.8); if (c) X.real({ x: XS[i], z: -0.4, y: c.y, rz: c.rz, ap: c.ap, ry: i }); });
     const nR = T0.filter(t0 => s >= t0 + 0.05).length;
@@ -285,7 +285,7 @@ const TRES = function (t, k, s, e, W) {
     const vF = 120 * sale(tramo(s, m3, m3 + 0.5));
     if (vF > 0) X.brillo({ x: -2.6 + L(vF) / 2, y: 0.04, z: 1.45, w: L(vF), h: 0.06, d: 0.22, color: TQ });
     if (s > m4 && s < m4 + 0.45) X.halo({ x: 1.7, y: 1.3, z: -0.2, esc: 4.5, op: 0.6 * Math.sin(PI * tramo(s, m4, m4 + 0.45)), color: TQ });
-    X.tinteReal(0, 0.3 * q(m4, 0.4));
+    X.tinteReal(0.35 * q(m4, 0.4), 0);
     cam(plano(s, [
       [0, (u) => dol([-0.4, 1.4, 4.6, -1.0, 1.2, -0.4], [-1.2, 1.6, 4.2, -1.2, 1.2, -0.4], 2.4, u)],            // low, on the empty spot
       [T0[1] - 0.1, (u) => orb(-0.3, 0.2, 5.6, 2.6, -0.35, 0.22, 0.9, u)],                                        // the row and the strips
@@ -328,7 +328,7 @@ const TRES = function (t, k, s, e, W) {
     // ——— the catch: big $400 tree (amber); five real trees land, the red total climbs to $400; on {caja} the study's ~5 years ———
     const m0 = mk(0, 0.8), m1 = mk(1, 4.2), paso = (m1 - 0.5 - m0 - 0.5) / 5;
     X.falso({ x: 1.4, z: -0.6, esc: 1.25, ry: 0.15 * s, color: AMB, q: 0.15 + 0.6 * q(m0, 0.4) });
-    etq('f400', '$400', 1.4, 3.15, -0.6, m0 + 0.05, AMB, 0.46);
+    if (s < m0 + 1.1) etq('f400', '$400', 1.4, 3.15, -0.6, m0 + 0.05, AMB, 0.46);   // then the chip «EXAMPLE $400» carries it
     for (let i = 0; i < 5; i++) {
       const t0 = m0 + 0.5 + paso * i, c = caida(t0, s, 3.6); if (!c) continue;
       const x = -2.5 + i * 0.75, z = 0.3 - 0.35 * i;
@@ -351,7 +351,7 @@ const TRES = function (t, k, s, e, W) {
     // ——— close: the fake tree in front, real tree behind with $80; on {pop} «$12» with a turquoise flash. Hard cut. ———
     const m0 = mk(0, 3.2);
     X.real({ x: -2.0, z: -1.8, ry: 0.4 }); X.tinteReal(0.3, 0);
-    W.rotulo('rc80', '$80', -2.0, 2.5, -1.8, q(0.2, 0.3), ROJ, 0.34);
+    W.rotulo('rc80', '$80', -2.0, 2.5, -1.8, q(0.2, 0.3) * (1 - q(m0 - 0.1, 0.2)), ROJ, 0.34);
     X.falso({ x: 0.6, z: 0.2, ry: 0.25 * s, color: TQ, q: 0.3 + 0.6 * q(m0, 0.35), esc: 1 + 0.06 * Math.sin(PI * tramo(s, m0, m0 + 0.35)) });
     if (s < m0) W.rotulo('c120', '$120', 0.6, 2.65, 0.2, q(0.1, 0.3), TQ, 0.42);
     else etq('c12', '$12', 0.6, 2.65, 0.2, m0, TQ, 0.6);

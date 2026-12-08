@@ -269,7 +269,7 @@ const X3 = (() => {
       c.b.scale.y = Math.max(yb, 0.001); c.b.position.y = yb / 2;
       c.md.visible = ym > 0.001; c.md.scale.y = Math.max(ym, 0.001); c.md.position.y = YEX + ym / 2;
       const sep = tuya ? (o.separa || 0) : 0;
-      c.l.visible = yl > 0.001; c.l.scale.y = Math.max(yl, 0.001); c.l.position.set(sep * 0.55, HC - LAM + yl / 2 + sep * 0.25, sep * 0.3); c.l.rotation.z = -sep * 0.25;
+      c.l.visible = yl > 0.001; c.l.scale.y = Math.max(yl, 0.001); c.l.position.set(sep * 0.3, HC - LAM + yl / 2 + sep * 0.2, sep * 0.2); c.l.rotation.z = -sep * 0.2;
       const at = tuya ? 0 : (o.atenua || 0), ex = tuya ? Math.max(o.exTodas || 0, o.exTuya || 0) : (o.exTodas || 0) * (1 - at), roj = tuya ? (o.roja || 0) : 0;
       c.mM.color.copy(GRIS_C).lerp(OSC_C, 0.75 * at); c.mM.emissive.set(0x000000);
       c.mB.color.copy(GRIS_C).lerp(OSC_C, 0.75 * at).lerp(W.color(AMBH), ex); c.mB.emissive.set(0x000000).lerp(W.color(AMBH), 0.5 * ex);
@@ -481,15 +481,14 @@ const TRES = function (t, k, s, e, W) {
     const cr = sale(tramo(s, 0, 0.8)), abre = suave(tramo(s, m0, m0 + 0.6)), tuya = suave(tramo(s, m0 + 0.25, m0 + 0.95));
     const c = X.columnas({ crece: cr, abre, tuya, atenua: q(m0 + 0.3, 0.5) * (1 - 0.7 * q(m1, 0.3)) + 0.7 * q(t8, 0.3) * q(m1, 0.3), exTodas: q(m1 + 0.1, 0.3), exTuya: q(t8, 0.3),
       roja: q(m3 - 0.05, 0.3), separa: suave(tramo(s, m3 + 0.2, m3 + 1.0)) });
-    W.rotulo('d400', 'UN DÉCIMO: 400.000 €', 0, c.HC * cr + 0.32, 0, q(0.25, 0.3) * (1 - tramo(s, m0 + 0.3, m0 + 0.6)), BLANCO, 0.3);
-    W.rotulo('p80', '80.000 €', 0, c.HC + 0.3, 1.0 * tuya, q(m0 + 0.5, 0.3) * (1 - tramo(s, m1 + 0.1, m1 + 0.4)), AMB, 0.3);
+    W.rotulo('d400', 'UN DÉCIMO: 400.000 €', 0, 1.05, 0.4, q(0.25, 0.3) * (1 - tramo(s, m0 - 0.1, m0 + 0.2)), BLANCO, 0.26);
     rotuloLado(W, 'ex40', '40.000 € EXENTOS', -0.95 - 0.6 * abre, c.YEX / 2, 0.25, -1, q(m1 + 0.15, 0.3) * (1 - tramo(s, t8 - 0.1, t8 + 0.15)), AMB, 0.24);
-    rotuloLado(W, 'ex8', '8.000 €', 0.28, c.YEX / 2, 1.0 * tuya + 0.2, 1, q(t8 + 0.05, 0.3), AMB, 0.26);
-    W.rotulo('m144', '−14.400 €', 0.75 * suave(tramo(s, m3 + 0.2, m3 + 1.0)) + 0.1, c.HC - c.LAM / 2 + 0.25, 1.0 * tuya + 0.35, q(m3 + 0.25, 0.3), ROJO, 0.28);
+    rotuloLado(W, 'ex8', '8.000 €', 0.22, c.YEX + 0.25, 1.0 * tuya + 0.2, 1, q(t8 + 0.05, 0.3) * (1 - tramo(s, m3 - 0.1, m3 + 0.2)), AMB, 0.24);
+    W.rotulo('m144', '−14.400 €', 0.45 * suave(tramo(s, m3 + 0.2, m3 + 1.0)) - 0.05, c.HC - c.LAM / 2 + 0.25, 1.0 * tuya + 0.35, q(m3 + 0.25, 0.3), ROJO, 0.28);
     let P, L;
-    if (s < m0 + 0.3) { const u = sale(tramo(s, 0, m0 + 0.3)); P = [-0.7 + 1.0 * u, 1.3 + 0.25 * u, 6.6 - 0.3 * u]; L = [0, 1.15, 0]; }
-    else if (s < m3) { const u = suave(tramo(s, m0 + 0.3, m1 + 0.6)), v = tramo(s, m1 + 0.6, m3); P = mezcla([0.3, 1.55, 6.3], [-0.5 + 0.3 * v, 1.35, 5.6 - 0.3 * v], u); L = mezcla([0, 1.15, 0], [0.05, 1.0, 0.6], u); }
-    else { const u = suave(tramo(s, m3, m3 + 1.0)), v = tramo(s, m3 + 1.0, D); P = mezcla([-0.2, 1.35, 5.3], [1.0 + 0.2 * v, 2.2, 4.6], u); L = mezcla([0.05, 1.0, 0.6], [0.15, 1.55, 0.9], u); }
+    if (s < m0 + 0.3) { const u = sale(tramo(s, 0, m0 + 0.3)); P = [-0.8 + 1.1 * u, 1.3 + 0.15 * u, 7.0 - 0.2 * u]; L = [0, 0.9, 0]; }
+    else if (s < m3) { const u = suave(tramo(s, m0 + 0.3, m1 + 0.6)), v = tramo(s, m1 + 0.6, m3); P = mezcla([0.3, 1.45, 6.8], [-0.6 + 0.35 * v, 1.35, 6.9 - 0.4 * v], u); L = mezcla([0, 0.9, 0], [0.05, 0.84, 0.6], u); }
+    else { const u = suave(tramo(s, m3, m3 + 1.0)), v = tramo(s, m3 + 1.0, D); P = mezcla([-0.25, 1.35, 6.5], [-0.1 + 0.2 * v, 1.65, 6.2 - 0.3 * v], u); L = mezcla([0.05, 0.84, 0.6], [0.1, 1.05, 0.7], u); }
     cam(P, L);
   } else {
     // Cierre. Hasta m2: el maniquí (se enciende turquesa) sostiene su papeleta; visor y dos fotos: la papeleta da la vuelta entre
