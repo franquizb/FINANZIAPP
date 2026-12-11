@@ -34,10 +34,13 @@ Listen to this line of a voice-over and answer ONLY with JSON:
   const solo = process.env.SOLO ? process.env.SOLO.split(',').map(Number) : null;
   let malas = 0;
   for (const lang of idiomas.length ? idiomas : Object.keys(reel.T)) {   // Reels de una sola cuenta: solo su idioma
-    for (const [i, [, frase]] of reel.T[lang].guion.entries()) {
+    // Todas las frases a la vez: con ElevenLabs cada una se pide con sus vecinas como contexto; las que ya están en la
+    // caché no se vuelven a pedir, así que al repetir una toma solo se genera esa (y con su contexto).
+    const frases = reel.T[lang].guion.map(([, x]) => x);
+    for (const [i, frase] of frases.entries()) {
       if (solo && !solo.includes(i + 1)) continue;
       for (let n = 1; n <= intentos; n++) {
-        const [v] = await sintetizar([frase], reel.voz[lang], { fbt, sa });
+        const v = (await sintetizar(frases, reel.voz[lang], { fbt, sa }))[i];
         const j = await juzgar(v.archivo, JUEZ[lang](limpiar(frase)));
         const ok = j.coincide && (lang !== 'es' || (j.acento === 'españa' && j.peninsular >= 8));
         console.log(`${ok ? '✓' : '✗'} ${lang} ${String(i + 1).padStart(2)} toma ${n} · ${v.dur.toFixed(1)} s${lang === 'es' ? ` · ${j.acento} ${j.peninsular}/10` : ''}${j.coincide ? '' : ' · NO COINCIDE: «' + j.transcripcion + '»'} · ${j.nota}`);

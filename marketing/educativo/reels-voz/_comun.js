@@ -56,6 +56,18 @@ const VOZ_NARRADOR = {
   es: { modelo: MODELO, nombre: 'Charon', idioma: 'es-ES', estilo: NARRADOR_ES, tempo: 1.2, pausaMax: 0.26 }
 };
 
+// Voz ElevenLabs (11 dic 2026), elegida de oído por el propietario: David Martin («Clear, Calm and Elegant», castellano
+// peninsular) en España y Jon («Warm & Grounded Storyteller», americano) en EE. UU. Voces de la biblioteca de ElevenLabs
+// (plan Starter del propietario; la clave la añade el proxy del entorno). multilingual v2, estilo 0 (sin «actuar»).
+// Ritmo calibrado con el gancho de un Reel real: David a velocidad 1,2 + tempo 1,08 → ≈3,2 palabras/s; Jon a 1,12 → ≈3,0.
+// Gasta créditos (≈1 por carácter): un Reel de ~120 palabras ≈ 700–800 con alguna repetición de revisar-voz.
+const VOZ_ELEVEN = {
+  en: { proveedor: 'elevenlabs', voiceId: 'MFZUKuGQUsGJPQjTS4wC', modelo: 'eleven_multilingual_v2',
+    ajustes: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true, speed: 1.12 }, tempo: 1, pausaMax: 0.3, idioma: 'en-US' },
+  es: { proveedor: 'elevenlabs', voiceId: 'y6WtESLj18d0diFRruBs', modelo: 'eleven_multilingual_v2',
+    ajustes: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true, speed: 1.2 }, tempo: 1.08, pausaMax: 0.3, idioma: 'es-ES' }
+};
+
 // Voz «seca» (15 nov 2026), SOLO para el experimento de clon de estructura (guiones/2026-11-clon-estructura.md): el propietario
 // aceptó la voz seca para esos dos vídeos. Mismas voces que VOZ_NARRADOR (Iapetus en EE. UU., Charon peninsular en España),
 // pero deadpan, sin entusiasmo y pausada, con un respiro entre frases: unas 2,6 palabras/s mientras habla. No sustituye a VOZ
@@ -248,4 +260,4 @@ const cierreCon = (variante = 'moneda') => ({
 });
 const cierre = cierreCon('moneda');
 
-module.exports = { C, icono, VOZ, VOZ_V1, VOZ_V2, VOZ_NARRADOR, VOZ_SECA, CIERRE, CSS, bucle, cierre, cierreCon, muneco, SCRIPT_MUNECO };
+module.exports = { C, icono, VOZ, VOZ_V1, VOZ_V2, VOZ_NARRADOR, VOZ_SECA, VOZ_ELEVEN, CIERRE, CSS, bucle, cierre, cierreCon, muneco, SCRIPT_MUNECO };
