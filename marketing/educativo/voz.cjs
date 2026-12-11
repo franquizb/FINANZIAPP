@@ -98,9 +98,19 @@ function elevenlabs(texto, voz, prev, next, archivo) {
     ...(prev ? { previous_text: prev } : {}), ...(next ? { next_text: next } : {}),
     voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true, speed: 1, ...(voz.ajustes || {}) }
   });
-  const codigo = execFileSync('curl', ['-sS', '-m', '120', '-o', mp3, '-w', '%{http_code}', '-X', 'POST',
-    `https://api.elevenlabs.io/v1/text-to-speech/${voz.voiceId}?output_format=mp3_44100_128`,
-    '-H', 'Content-Type: application/json', '-H', 'Accept: audio/mpeg', '--data-binary', '@-'], { input: cuerpo }).toString().trim();
+  // 429 (demasiadas peticiones a la vez: el plan Starter admite pocas simultáneas, y hay varios agentes) y 5xx no
+  // gastan créditos: se reintenta con espera creciente. 400/401/402 son definitivos y fallan a la primera.
+  let codigo = '000';
+  for (const espera of [0, 5, 10, 20, 30, 45, 60]) {
+    if (espera) execFileSync('sleep', [String(espera)]);
+    try {
+      codigo = execFileSync('curl', ['-sS', '-m', '120', '-o', mp3, '-w', '%{http_code}', '-X', 'POST',
+        `https://api.elevenlabs.io/v1/text-to-speech/${voz.voiceId}?output_format=mp3_44100_128`,
+        '-H', 'Content-Type: application/json', '-H', 'Accept: audio/mpeg', '--data-binary', '@-'], { input: cuerpo }).toString().trim();
+    } catch (e) { codigo = '000'; } // la conexión se cortó: también se reintenta
+    if (codigo === '200' || !(codigo === '000' || codigo === '429' || codigo >= '500')) break;
+    console.error(`  ElevenLabs ${codigo}: reintento en unos segundos («${texto.slice(0, 40)}…»)`);
+  }
   if (codigo !== '200') {
     const err = fs.existsSync(mp3) ? fs.readFileSync(mp3, 'utf8').slice(0, 300) : '';
     try { fs.unlinkSync(mp3); } catch (e) { /* nada que borrar */ }
