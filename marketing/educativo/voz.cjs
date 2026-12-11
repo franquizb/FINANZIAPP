@@ -86,21 +86,59 @@ function silencio(archivo, segundos) {
   fs.writeFileSync(archivo, Buffer.concat([cab, datos]));
 }
 
-// frases: textos del guion. voz: { nombre, idioma, modelo?, estilo?, ritmo?, tempo?, pausaMax? }.
-// cred: { fbt, sa } o null. Devuelve [{ archivo, dur, real }].
+// ElevenLabs (voz.proveedor === 'elevenlabs'): voz.voiceId, voz.modelo y voz.ajustes (voice_settings).
+// La clave NO está en el código: el proxy del entorno la añade a las peticiones a api.elevenlabs.io (por eso va con curl,
+// que usa HTTPS_PROXY). Cada frase se pide con la anterior y la siguiente como contexto (previous_text / next_text),
+// para que la entonación encadene entre frases. Gasta créditos: 1 por carácter con multilingual v2.
+function elevenlabs(texto, voz, prev, next, archivo) {
+  const { execFileSync } = require('child_process');
+  const mp3 = archivo.replace(/\.wav$/, '.eleven.mp3');
+  const cuerpo = JSON.stringify({
+    text: texto, model_id: voz.modelo || 'eleven_multilingual_v2',
+    ...(prev ? { previous_text: prev } : {}), ...(next ? { next_text: next } : {}),
+    voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true, speed: 1, ...(voz.ajustes || {}) }
+  });
+  const codigo = execFileSync('curl', ['-sS', '-m', '120', '-o', mp3, '-w', '%{http_code}', '-X', 'POST',
+    `https://api.elevenlabs.io/v1/text-to-speech/${voz.voiceId}?output_format=mp3_44100_128`,
+    '-H', 'Content-Type: application/json', '-H', 'Accept: audio/mpeg', '--data-binary', '@-'], { input: cuerpo }).toString().trim();
+  if (codigo !== '200') {
+    const err = fs.existsSync(mp3) ? fs.readFileSync(mp3, 'utf8').slice(0, 300) : '';
+    try { fs.unlinkSync(mp3); } catch (e) { /* nada que borrar */ }
+    throw new Error(`ElevenLabs ${codigo} «${texto}»: ${err}`);
+  }
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', mp3, '-ac', '1', '-ar', String(SR), '-c:a', 'pcm_s16le', archivo]);
+  fs.unlinkSync(mp3);
+}
+
+// frases: textos del guion. voz: { nombre, idioma, modelo?, estilo?, ritmo?, tempo?, pausaMax? }
+// o, con ElevenLabs, { proveedor: 'elevenlabs', voiceId, modelo?, ajustes?, tempo?, pausaMax? }.
+// cred: { fbt, sa } o null (sin credencial no se sintetiza nada). Devuelve [{ archivo, dur, real }].
 async function sintetizar(frases, voz, cred) {
   fs.mkdirSync(CACHE, { recursive: true });
+  const eleven = voz.proveedor === 'elevenlabs';
   let cliente = null;
-  if (cred) {
+  if (cred && !eleven) {
     const { GoogleAuth } = require(path.join(cred.fbt, 'node_modules/google-auth-library'));
     cliente = await new GoogleAuth({ keyFile: cred.sa, scopes: ['https://www.googleapis.com/auth/cloud-platform'] }).getClient();
   }
-  const out = [], intentos = {}, frasesPend = [...frases];
+  const out = [], intentos = {}, frasesPend = frases.map((f, i) => ({ f, i }));
   while (frasesPend.length) {
-    const f = frasesPend.shift();
-    const txt = limpiar(f, !!voz.modelo);
-    const clave = crypto.createHash('sha1').update([voz.modelo || '', voz.estilo || '', voz.nombre, voz.ritmo || 1, txt].join('|')).digest('hex').slice(0, 16);
+    const { f, i: idx } = frasesPend.shift();
+    const txt = limpiar(f, !!voz.modelo && !eleven);
+    const clave = crypto.createHash('sha1').update((eleven
+      ? ['elevenlabs', voz.voiceId, voz.modelo || 'eleven_multilingual_v2', JSON.stringify(voz.ajustes || {}), txt]
+      : [voz.modelo || '', voz.estilo || '', voz.nombre, voz.ritmo || 1, txt]).join('|')).digest('hex').slice(0, 16);
     const archivo = path.join(CACHE, `${clave}.wav`);
+    if (!fs.existsSync(archivo) && eleven && cred) {
+      elevenlabs(txt, voz, idx > 0 ? limpiar(frases[idx - 1]) : '', idx < frases.length - 1 ? limpiar(frases[idx + 1]) : '', archivo);
+      recortar(archivo);
+      const esperado = limpiar(f).length / 15;
+      if (durWav(archivo) > esperado * 1.9 + 1.5) {
+        fs.unlinkSync(archivo);
+        if ((intentos[clave] = (intentos[clave] || 0) + 1) < 3) { frasesPend.unshift({ f, i: idx }); continue; }
+        throw new Error(`voz «${txt}»: la toma sale demasiado larga tras 3 intentos`);
+      }
+    }
     if (!fs.existsSync(archivo) && cliente) {
       // El filtro de Gemini rechaza a veces frases inocentes; empezar con una etiqueta de tono lo evita.
       const pedir = (texto) => cliente.request({
@@ -126,7 +164,7 @@ async function sintetizar(frases, voz, cred) {
       const esperado = limpiar(f).length / 15;
       if (durWav(archivo) > esperado * 1.9 + 1.5) {
         fs.unlinkSync(archivo);
-        if ((intentos[clave] = (intentos[clave] || 0) + 1) < 3) { frasesPend.unshift(f); continue; }
+        if ((intentos[clave] = (intentos[clave] || 0) + 1) < 3) { frasesPend.unshift({ f, i: idx }); continue; }
         throw new Error(`voz «${txt}»: la toma sale demasiado larga tras 3 intentos`);
       }
     }
