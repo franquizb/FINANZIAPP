@@ -331,6 +331,14 @@
     "fotograma_ms": 2600,
     "encuadre_y": 560
   },
+  "es-decimo-compartido": {
+    "titulo": "Décimo compartido: sin papel, ¿donación?",
+    "destacado": "¿donación?",
+    "color": "rojo",
+    "serie": "hacemos-la-cuenta",
+    "fotograma_ms": 1500,
+    "encuadre_y": 600
+  },
   "es-loteria-navidad": {
     "titulo": "Pagas 20 €. Vale 14 de media",
     "destacado": "14 de media",
@@ -472,6 +480,15 @@
     "fotograma_ms": 1100,
     "encuadre_y": 600
   },
+  "en-christmas-lights-cost": {
+    "titulo": "$27 to light this house, or $3",
+    "destacado": "$27",
+    "color": "rojo",
+    "serie": "money-explained",
+    "etiqueta": "Christmas",
+    "fotograma_ms": 600,
+    "encuadre_y": 620
+  },
   "es-alquilar-tirar-dinero": {
     "titulo": "Alquilar: 10.800 €. Comprar: 9.590 €",
     "destacado": "9.590 €",
@@ -486,6 +503,23 @@
     "color": "rojo",
     "serie": "hacemos-la-cuenta",
     "fotograma_ms": 3700,
+    "encuadre_y": 600
+  },
+  "es-luces-navidad-factura": {
+    "titulo": "Luces LED toda la Navidad: 0,42 €",
+    "destacado": "0,42 €",
+    "color": "turq",
+    "serie": "hacemos-la-cuenta",
+    "fotograma_ms": 6600,
+    "encuadre_y": 680
+  },
+  "en-holiday-returns": {
+    "titulo": "Stores don't have to take your gift back",
+    "destacado": "don't have to",
+    "color": "rojo",
+    "serie": "money-explained",
+    "etiqueta": "Your rights",
+    "fotograma_ms": 4600,
     "encuadre_y": 600
   }
 }
