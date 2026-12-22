@@ -22,7 +22,7 @@ const { VOZ_ELEVEN } = require('./_comun');
 const { cuadra } = require('../reels/_comun');
 
 // ▼▼▼ LOS NÚMEROS DEL SORTEO (los pone la fase B; todo a ceros = sin rellenar) ▼▼▼
-const SORTEO = { gordo: '00000', segundo: '00000', tercero: '00000', cuartos: ['00000', '00000'] };
+const SORTEO = { gordo: '11076', segundo: '41078', tercero: '65539', cuartos: ['83256', '63042'] };
 // ▲▲▲
 
 // Para probar sin tocar la constante: SORTEO_PRUEBA=gordo,segundo,tercero,cuarto,cuarto (la capa fija avisa de que es una prueba).

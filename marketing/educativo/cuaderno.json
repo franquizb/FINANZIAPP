@@ -349,6 +349,15 @@
           "estado": "listo",
           "slug": "es-gordo-hacienda",
           "nota": "Programado en Instagram y Facebook · 31.83 s"
+        },
+        {
+          "fecha": "2026-12-22",
+          "hora": "12:01",
+          "tipo": "Reel",
+          "tema": "No tires tu décimo: si acaba en 6, te devuelven los 20 euros",
+          "estado": "listo",
+          "slug": "es-no-tires-decimo",
+          "nota": "Publicado en Instagram y Facebook · 36.7 s"
         }
       ],
       "pendientes": [
