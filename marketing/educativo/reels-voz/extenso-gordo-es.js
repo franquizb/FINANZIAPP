@@ -62,7 +62,7 @@ cuadra('mensajes del móvil: lunes 21/12/2026', new Date(Date.UTC(2026, 11, 21))
 cuadra('límite de cobro: lunes 22/03/2027', new Date(Date.UTC(2027, 2, 22)).getUTCDay(), 1);
 cuadra('tres meses desde el 23/12/2026 acaban el 22/03/2027', new Date(Date.UTC(2026, 11 + 3, 23) - 864e5).toISOString().slice(0, 10), '2027-03-22');
 
-const TEXTO = `El Gordo son 400.000 € al décimo, pero a tu cuenta llegan 328.000: Hacienda retiene 72.000 al cobrarlo. 🎄
+const TEXTO = `El Gordo de hoy, el 11076, son 400.000 € al décimo, pero a tu cuenta llegan 328.000: Hacienda retiene 72.000 al cobrarlo. 🎄
 
 Lo que no cabía en el vídeo:
 • Otros premios, por décimo: el segundo (125.000 €) se queda en 108.000; el tercero (50.000), en 48.000; los cuartos (20.000), los quintos (6.000) y la pedrea se cobran enteros.
