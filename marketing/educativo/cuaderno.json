@@ -322,6 +322,15 @@
           "estado": "listo",
           "slug": "es-luces-navidad-factura",
           "nota": "Programado en Instagram y Facebook · 34.1 s"
+        },
+        {
+          "fecha": "2026-12-13",
+          "hora": "11:32",
+          "tipo": "Reel",
+          "tema": "Compartes un décimo y toca el Gordo: sin nada por escrito, darles su parte puede ser una donación",
+          "estado": "listo",
+          "slug": "es-decimo-compartido",
+          "nota": "Programado en Instagram y Facebook · 34.9 s"
         }
       ],
       "pendientes": [
@@ -618,6 +627,15 @@
           "estado": "listo",
           "slug": "en-tip-screen",
           "nota": "Programado en Instagram y Facebook · 43.62 s"
+        },
+        {
+          "fecha": "2026-12-14",
+          "hora": "16:06",
+          "tipo": "Reel",
+          "tema": "No federal law makes a store take back your gift",
+          "estado": "listo",
+          "slug": "en-holiday-returns",
+          "nota": "Programado en Instagram y Facebook · 32.71 s"
         }
       ],
       "pendientes": [
