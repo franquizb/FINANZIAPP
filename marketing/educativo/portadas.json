@@ -521,5 +521,29 @@
     "etiqueta": "Your rights",
     "fotograma_ms": 4600,
     "encuadre_y": 680
+  },
+  "en-lottery-ticket-tip": {
+    "titulo": "$10 million ticket. Whose money is it?",
+    "destacado": "$10 million",
+    "color": "ambar",
+    "serie": "money-explained",
+    "fotograma_ms": 4300,
+    "encuadre_y": 500
+  },
+  "es-gordo-hacienda": {
+    "titulo": "Del Gordo te llegan 328.000 €",
+    "destacado": "328.000 €",
+    "color": "turq",
+    "serie": "hacemos-la-cuenta",
+    "fotograma_ms": 850,
+    "encuadre_y": 800
+  },
+  "es-no-tires-decimo": {
+    "titulo": "No tires tu décimo sin mirar esto",
+    "destacado": "No tires",
+    "color": "ambar",
+    "serie": "hacemos-la-cuenta",
+    "fotograma_ms": 1000,
+    "encuadre_y": 560
   }
 }
