@@ -554,5 +554,14 @@
     "etiqueta": "Tus derechos",
     "fotograma_ms": 270,
     "encuadre_y": 455
+  },
+  "en-package-delivered": {
+    "titulo": "“Delivered.” Except it wasn’t",
+    "destacado": "“Delivered.”",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Your rights",
+    "fotograma_ms": 270,
+    "encuadre_y": 455
   }
 }
