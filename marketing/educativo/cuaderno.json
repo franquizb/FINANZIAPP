@@ -340,6 +340,15 @@
           "estado": "listo",
           "slug": "es-gordo-hacienda",
           "nota": "Programado en Instagram y Facebook · 31.83 s"
+        },
+        {
+          "fecha": "2026-12-23",
+          "hora": "11:34",
+          "tipo": "Reel",
+          "tema": "Pone entregado y en tu puerta no hay nada: responde la tienda",
+          "estado": "listo",
+          "slug": "es-paquete-entregado",
+          "nota": "Programado en Instagram y Facebook · 34.22 s"
         }
       ],
       "pendientes": [

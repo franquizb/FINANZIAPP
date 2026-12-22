@@ -545,5 +545,14 @@
     "serie": "hacemos-la-cuenta",
     "fotograma_ms": 1000,
     "encuadre_y": 560
+  },
+  "es-paquete-entregado": {
+    "titulo": "Pone «entregado» y no está",
+    "destacado": "«entregado»",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Tus derechos",
+    "fotograma_ms": 270,
+    "encuadre_y": 455
   }
 }
