@@ -563,5 +563,41 @@
     "etiqueta": "Your rights",
     "fotograma_ms": 270,
     "encuadre_y": 455
+  },
+  "es-sobre-abuela": {
+    "titulo": "50 € de tu abuela: ¿se declaran?",
+    "destacado": "¿se declaran?",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Dinero, explicado",
+    "fotograma_ms": 1350,
+    "encuadre_y": 470
+  },
+  "es-trabajar-navidad": {
+    "titulo": "¿Trabajas en Navidad? Te deben algo",
+    "destacado": "Te deben algo",
+    "color": "turq",
+    "serie": "pildora",
+    "etiqueta": "Tus derechos",
+    "fotograma_ms": 480,
+    "encuadre_y": 640
+  },
+  "en-working-christmas": {
+    "titulo": "Working Christmas? $0 extra",
+    "destacado": "$0 extra",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Your rights",
+    "fotograma_ms": 2850,
+    "encuadre_y": 455
+  },
+  "es-hipoteca-2013": {
+    "titulo": "¿Casa de antes de 2013? Hasta 1.356 €",
+    "destacado": "Hasta 1.356 €",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Dinero, explicado",
+    "fotograma_ms": 37767,
+    "encuadre_y": 640
   }
 }

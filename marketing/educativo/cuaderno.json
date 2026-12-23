@@ -358,6 +358,33 @@
           "estado": "listo",
           "slug": "es-no-tires-decimo",
           "nota": "Publicado en Instagram y Facebook · 36.7 s"
+        },
+        {
+          "fecha": "2026-12-24",
+          "hora": "11:07",
+          "tipo": "Reel",
+          "tema": "¿Te toca trabajar en Navidad? Te deben un día libre o esas horas con un 75 % más",
+          "estado": "listo",
+          "slug": "es-trabajar-navidad",
+          "nota": "Programado en Instagram y Facebook · 28.8 s"
+        },
+        {
+          "fecha": "2026-12-26",
+          "hora": "11:11",
+          "tipo": "Reel",
+          "tema": "La hipoteca de antes de 2013: adelanta antes del 31 y ahorra en la renta",
+          "estado": "listo",
+          "slug": "es-hipoteca-2013",
+          "nota": "Programado en Instagram y Facebook · 37.9 s"
+        },
+        {
+          "fecha": "2026-12-25",
+          "hora": "11:16",
+          "tipo": "Reel",
+          "tema": "El sobre de tu abuela es una donación: qué pasa si no lo declaras",
+          "estado": "listo",
+          "slug": "es-sobre-abuela",
+          "nota": "Programado en Instagram y Facebook · 40.89 s"
         }
       ],
       "pendientes": [
@@ -690,6 +717,15 @@
           "estado": "listo",
           "slug": "en-package-delivered",
           "nota": "Programado en Instagram y Facebook · 30.8 s"
+        },
+        {
+          "fecha": "2026-12-25",
+          "hora": "14:27",
+          "tipo": "Reel",
+          "tema": "Working on Christmas? Your boss may owe you zero extra. Check these 4 places",
+          "estado": "listo",
+          "slug": "en-working-christmas",
+          "nota": "Programado en Instagram y Facebook · 30.06 s"
         }
       ],
       "pendientes": [
