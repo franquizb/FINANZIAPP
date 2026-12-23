@@ -1,0 +1,38 @@
+# Taller: el plan en marcha y las herramientas del supervisor
+
+Copia de seguridad de la carpeta temporal de la sesión, que se borra con el contenedor. Si la sesión se pierde, con esto se retoma el trabajo.
+
+- `encargos/CALENDARIO.md`: qué sale cada día, qué está programado y qué falta por hacer. **Empieza por aquí.**
+- `encargos/<n>-<tema>.md`: el encargo cerrado de cada Reel (protagonista, gancho, voz, escenas, datos con su fuente).
+- `encargos/datos-1-enero.md`: qué cambia en el bolsillo el 1-ene-2027 en España y EE. UU., con la frase y la web oficial.
+- `BRIEF.md`: el manual del productor. Se le da a leer entero a cada agente.
+- `herramientas/`: los guiones de apoyo.
+
+## Montar la carpeta temporal en una sesión nueva
+
+Los guiones buscan las cosas en `SP`, la carpeta temporal de la sesión: cambia la ruta en la primera línea de `drive.sh` y de `mi-qc.sh`.
+
+```bash
+SP=<carpeta temporal de la sesión>
+T=/home/user/finanziapp/marketing/educativo/taller
+mkdir -p $SP/datos $SP/supervisor $SP/fbt
+cp -r $T/encargos $T/BRIEF.md $T/herramientas/* $SP/
+cd $SP/fbt && npm init -y && npm install google-auth-library
+python3 -m venv $SP/venv-whisper && $SP/venv-whisper/bin/pip install faster-whisper numpy
+```
+
+`drive.sh` necesita el secreto del entorno `GOOGLE_APPLICATION_CREDENTIALS_JSON`: lo escribe en un archivo temporal que solo puede leer el propietario y lo borra al terminar. Aquí no hay ninguna clave.
+
+## Uso
+
+| Para | Orden |
+|---|---|
+| Ver la cola de publicación | `NODE_USE_ENV_PROXY=1 bash $SP/drive.sh $SP/ver-cola.cjs` |
+| Programar un Reel (desde `marketing/educativo`, de uno en uno) | `NODE_USE_ENV_PROXY=1 bash $SP/drive.sh reprogramar.cjs es <slug> 2026-12-27T11:15:00Z --al-azar` |
+| Cifras de Instagram | `NODE_USE_ENV_PROXY=1 node $SP/insights.cjs salida.json` |
+| Comentarios | `NODE_USE_ENV_PROXY=1 node $SP/comentarios.cjs salida.json` |
+| Control de calidad de un vídeo | `bash $SP/mi-qc.sh <slug> es` |
+| Transcribir | `$SP/venv-whisper/bin/python $SP/transcribir.py <archivo> es small` |
+| Probabilidades del sorteo del Niño | `python3 $SP/nino.py` |
+
+No están en git, por tamaño: los vídeos (`out-reels/`) y las tomas de voz (`cache-voz/`).

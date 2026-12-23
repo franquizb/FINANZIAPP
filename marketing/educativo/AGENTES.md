@@ -29,12 +29,11 @@ publica o programa**. Tú produces, compruebas y entregas un informe.
 
 ## Herramientas de esta sesión
 
-```bash
-SP=/tmp/claude-0/-home-user-finanziapp/ecbe874d-651f-5b1f-a876-9043b560763f/scratchpad
-```
+`SP` es la carpeta temporal de la sesión: te la dice el supervisor. Hay una copia de todo, con las instrucciones para
+montarla de nuevo, en `taller/` (`taller/LEEME.md`), junto al calendario y a los encargos.
 
-- `bash $SP/drive.sh $SP/con-credencial.cjs <script.sh>`: ejecuta un script de shell con la credencial de Google en las
-  variables `FBT` y `SA` (hace falta para la voz y para revisarla). Ejemplo de script: `$SP/voz-reto.sh`.
+- `bash $SP/drive.sh <script.sh>`: ejecuta un script de shell con la credencial de Google en las variables `FBT` y `SA`
+  (hace falta para la voz y para revisarla). Con un `.cjs`, se las pasa como los dos primeros argumentos.
 - `WHISPER_PY=$SP/venv-whisper/bin/python`: Python con Whisper, para que los subtítulos vayan palabra a palabra.
 - `$SP/venv-whisper/bin/python $SP/ritmo.py <reel.mp4>`: palabras por segundo de la voz (objetivo: 3,2–3,6).
 
