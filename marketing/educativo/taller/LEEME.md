@@ -34,6 +34,7 @@ python3 -m venv $SP/venv-whisper && $SP/venv-whisper/bin/pip install faster-whis
 | Comentarios | `NODE_USE_ENV_PROXY=1 node $SP/comentarios.cjs salida.json` |
 | Control de calidad de un vídeo | `bash $SP/mi-qc.sh <slug> es` |
 | Transcribir | `$SP/venv-whisper/bin/python $SP/transcribir.py <archivo> es small` |
+| Oír las tomas limpias y compararlas con el guion (1 minuto) | `node $SP/tomas.cjs <slug> es \| grep '^@@' \| cut -c3- > t.json` y `$SP/venv-whisper/bin/python $SP/oir-tomas.py t.json es` |
 | Probabilidades del sorteo del Niño | `python3 $SP/nino.py` |
 
 No están en git, por tamaño: los vídeos (`out-reels/`) y las tomas de voz (`cache-voz/`).

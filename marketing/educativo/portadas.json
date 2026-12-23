@@ -600,6 +600,16 @@
     "fotograma_ms": 3400,
     "encuadre_y": 720
   },
+  "en-fsa-deadline": {
+    "titulo": "Your FSA money could die Dec 31",
+    "destacado": "could die Dec 31",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Deadline: Dec 31",
+    "fotograma_ms": 1350,
+    "encuadre_y": 455,
+    "zoom": 0.9
+  },
   "es-ayuda-hijo": {
     "titulo": "¿Tienes hijos? Hasta 115 € al mes",
     "destacado": "Hasta 115 €",
@@ -625,7 +635,8 @@
     "serie": "pildora",
     "etiqueta": "Caso real",
     "fotograma_ms": 2000,
-    "encuadre_y": 455
+    "encuadre_y": 442,
+    "zoom": 1.06
   },
   "es-jersey-feo": {
     "titulo": "Vendes un regalo: ¿se entera Hacienda?",
