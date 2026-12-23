@@ -84,6 +84,26 @@ SP=/tmp/claude-0/-home-user-finanziapp/ecbe874d-651f-5b1f-a876-9043b560763f/scra
   los que no, 40–87 %). La primera frase es un caso concreto con una contradicción o una cifra que no cuadra («Ese capricho
   de 120 € no cuesta 120 €», «A car with 79,900 miles sells for $200 more»), nunca una pregunta de manual ni una definición,
   y el fotograma 0 ya enseña esa contradicción en grande.
+- **Lo que multiplica el alcance son los ENVÍOS** (medido el 23 dic 2026). Los dos únicos vídeos que han roto el techo de 1.900 vistas son
+  los dos únicos que la gente mandó en masa, y no por retener mejor el arranque:
+
+  | Vídeo | Vistas | Envíos | Guardados | Omisión |
+  |---|---|---|---|---|
+  | es-decimo-compartido (13 dic) | 51.786 | 223 | 260 | 53,8 % |
+  | es-no-tires-decimo (22 dic, en 19 horas) | 8.065 | 215 | 105 | 41,2 % |
+  | todos los demás | ≤ 1.888 | 0–11 | 0–10 | 20–87 % |
+  | es-gordo-hacienda (22 dic, 7 horas después) | 135 | 0 | 0 | 76,6 % |
+
+  - **Prueba antes de escribir una línea**: completa «se lo mandaría a ___ porque esta semana ___». Si no sale natural, cambia el enfoque.
+  - Los que se mandan tienen: el tema del que se habla ESA semana, algo que casi todos tienen en la mano (un décimo, un sobre, un paquete),
+    una consecuencia de dinero o legal que no sabían, con cifras, y qué hacer antes de qué fecha.
+  - La primera frase tiene que pasarle a la mayoría de quien la ve. «El Gordo son 400.000 €, pero llegan 328.000 €» solo le pasa a uno
+    de cada cien mil: se quedó en 135 vistas el mismo día que el otro volaba.
+  - Una sola invitación a mandarlo, a esa persona concreta («mándaselo a quien guarda vuestro décimo»), en la acción final.
+- **Protagonista con cara** (desde el 22 dic 2026): un objeto con ojos es un personaje; sin ellos, es decorado. `_familia3d.js` (abuela,
+  inspector, familia), `_casa3d.js` (casa y monedas vivas) y `_cena3d.js` tienen personajes para reutilizar.
+- **No pongas un golpe de sonido encima de la última sílaba de una palabra que importa** (género, cifra, plazo): en es-sobre-abuela
+  tapaba la vocal y se oía «tu abuelo». La toma limpia estaba bien.
 - **Cada vídeo lleva al menos un mito desmentido o un dato que casi nadie sabe**, y el más fuerte va en el último tercio. Nuestros
   datos lo confirman: retienen 41–49 % los de «lo que crees es falso» o «un derecho que no sabías» (garantía de 3 años, la
   milésima de la gasolinera, 14 días para devolver, 79.900 millas) y 15–24 % los de manual (fondo de emergencia, 50/30/20,
