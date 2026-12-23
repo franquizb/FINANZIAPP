@@ -29,7 +29,8 @@ python3 -m venv $SP/venv-whisper && $SP/venv-whisper/bin/pip install faster-whis
 |---|---|
 | Ver la cola de publicación | `NODE_USE_ENV_PROXY=1 bash $SP/drive.sh $SP/ver-cola.cjs` |
 | Programar un Reel (desde `marketing/educativo`, de uno en uno) | `NODE_USE_ENV_PROXY=1 bash $SP/drive.sh reprogramar.cjs es <slug> 2026-12-27T11:15:00Z --al-azar` |
-| Cifras de Instagram | `NODE_USE_ENV_PROXY=1 node $SP/insights.cjs salida.json` |
+| Cifras de Instagram (los 8 últimos de cada cuenta, en 4 segundos; sin `--ultimos`, todos) | `NODE_USE_ENV_PROXY=1 node $SP/insights.cjs salida.json --ultimos=8` |
+| Pasar las escenas 3D sin navegador: fallos y posición de cada objeto (desde `marketing/educativo`) | `node $SP/lint3d.cjs <slug> es --cajas=0.5,2` |
 | Comentarios | `NODE_USE_ENV_PROXY=1 node $SP/comentarios.cjs salida.json` |
 | Control de calidad de un vídeo | `bash $SP/mi-qc.sh <slug> es` |
 | Transcribir | `$SP/venv-whisper/bin/python $SP/transcribir.py <archivo> es small` |

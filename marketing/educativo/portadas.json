@@ -591,6 +591,24 @@
     "fotograma_ms": 2850,
     "encuadre_y": 455
   },
+  "en-unclaimed-money": {
+    "titulo": "Is a state holding your money?",
+    "destacado": "your money?",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Free money check",
+    "fotograma_ms": 3400,
+    "encuadre_y": 720
+  },
+  "es-ayuda-hijo": {
+    "titulo": "¿Tienes hijos? Hasta 115 € al mes",
+    "destacado": "Hasta 115 €",
+    "color": "turq",
+    "serie": "pildora",
+    "etiqueta": "Dinero, explicado",
+    "fotograma_ms": 42450,
+    "encuadre_y": 560
+  },
   "es-hipoteca-2013": {
     "titulo": "¿Casa de antes de 2013? Hasta 1.356 €",
     "destacado": "Hasta 1.356 €",
@@ -599,5 +617,23 @@
     "etiqueta": "Dinero, explicado",
     "fotograma_ms": 37767,
     "encuadre_y": 640
+  },
+  "es-firma-decimo": {
+    "titulo": "No repartió el décimo: condenado",
+    "destacado": "condenado",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Caso real",
+    "fotograma_ms": 2000,
+    "encuadre_y": 455
+  },
+  "es-jersey-feo": {
+    "titulo": "Vendes un regalo: ¿se entera Hacienda?",
+    "destacado": "¿se entera Hacienda?",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Dinero, explicado",
+    "fotograma_ms": 1700,
+    "encuadre_y": 470
   }
 }

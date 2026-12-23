@@ -19,6 +19,15 @@ un protagonista con cara y carácter, que aparece en el fotograma 0 y cierra el 
   mundos (`_paquete3d`, `_familia3d`, `_casa3d`, `_cena3d`): lo nuevo va en un archivo tuyo.
 - Los mundos nuevos se guardan en su propio archivo `reels-voz/_<tema>3d.js` si otro Reel los puede usar.
 
+**Trabajar rápido y sin agotar el límite de uso** (el 23-dic, seis productores a la vez lo gastaron en dos horas y el trabajo estuvo siete horas parado)
+- `node $SP/lint3d.cjs <slug> <es|en>` (desde ED) pasa todas las escenas en 4 segundos, sin navegador ni cerrojo: excepciones, NaN y, con `--cajas=t1,t2`, dónde
+  cae cada objeto en pantalla. Pásalo SIEMPRE antes de pedir fotogramas.
+- Dos cerrojos: tiras de prueba con `flock $SP/tira.lock node reel-rapido.cjs … --tiempos=… --salida=…`; montaje final con `flock $SP/render.lock node
+  reel-rapido.cjs … --partes=3`. La portada (`node portada.js <slug> <es|en>`) va con `tira.lock`. Así una prueba no espera a un montaje.
+- Mira los fotogramas juntos en una hoja, no releas archivos enteros que ya conoces y junta órdenes. Primero el vídeo terminado y publicable; los adornos, después.
+- Mundos nuevos con cara para inspirarte: `_caja3d` (caja de objetos perdidos), `_jersey3d` (jersey, buzón de Hacienda, hucha, zapatillas), `_ayuda3d` (fajo de
+  billetes en el aeropuerto). Hojas en `SP/supervisor/en-unclaimed-money`, `es-jersey-feo` y `es-ayuda-hijo`.
+
 **Voz**
 - Tras grabar, transcribe la TOMA LIMPIA de cada frase (el .wav de `cache-voz/`), no la mezcla. En `es-sobre-abuela` la mezcla sonaba a «tu abuelo» y la toma
   decía «tu abuela» sin duda: un efecto de sonido tapaba la última vocal. **No pongas golpes ni efectos fuertes encima de la última sílaba de una palabra que
