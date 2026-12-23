@@ -403,6 +403,15 @@
           "estado": "listo",
           "slug": "es-firma-decimo",
           "nota": "Programado en Instagram y Facebook · 36.16 s"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hora": "11:14",
+          "tipo": "Reel",
+          "tema": "Tres cosas de dinero que parecen inocentadas y son verdad",
+          "estado": "listo",
+          "slug": "es-inocentadas",
+          "nota": "Programado en Instagram y Facebook · 31.23 s"
         }
       ],
       "pendientes": [

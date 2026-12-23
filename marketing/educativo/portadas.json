@@ -600,6 +600,15 @@
     "fotograma_ms": 3000,
     "encuadre_y": 480
   },
+  "en-car-red-bow": {
+    "titulo": "New car = tax break?",
+    "destacado": "tax break?",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Your taxes",
+    "fotograma_ms": 28530,
+    "encuadre_y": 560
+  },
   "en-unclaimed-money": {
     "titulo": "Is a state holding your money?",
     "destacado": "your money?",
