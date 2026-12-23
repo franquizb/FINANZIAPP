@@ -591,6 +591,15 @@
     "fotograma_ms": 2850,
     "encuadre_y": 455
   },
+  "en-overtime-tt": {
+    "titulo": "Worked overtime? Look for TT",
+    "destacado": "Look for TT",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Your taxes",
+    "fotograma_ms": 3000,
+    "encuadre_y": 480
+  },
   "en-unclaimed-money": {
     "titulo": "Is a state holding your money?",
     "destacado": "your money?",
@@ -646,5 +655,14 @@
     "etiqueta": "Dinero, explicado",
     "fotograma_ms": 1700,
     "encuadre_y": 470
+  },
+  "es-inocentadas": {
+    "titulo": "3 inocentadas de dinero que son verdad",
+    "destacado": "son verdad",
+    "color": "turq",
+    "serie": "pildora",
+    "etiqueta": "28 de diciembre",
+    "fotograma_ms": 300,
+    "encuadre_y": 440
   }
 }

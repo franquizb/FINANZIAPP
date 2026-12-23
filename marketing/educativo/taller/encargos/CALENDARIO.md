@@ -10,7 +10,7 @@ Créditos de ElevenLabs: ≈12.000 (estimación, ≈650 por Reel): dan para todo
 | vie 25 | es-sobre-abuela ✅ 11:16 | en-working-christmas ✅ 14:27 |
 | sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ 16:01 |
 | dom 27 | es-jersey-feo ✅ 11:28 | en-fsa-deadline (C, en marcha) |
-| lun 28 | es-inocentadas (D, en marcha; solo vale ese día) | en-overtime-tt (I, en marcha, encargo 8) |
+| lun 28 | es-inocentadas (D, en marcha; solo vale ese día) | en-overtime-tt ✅ |
 | mar 29 | **es-firma-decimo** ✅ 11:09 | en-car-red-bow (I, encargo 9) |
 | mié 30 | es-gasolina-31 (H, a medias y en pausa, encargo 14; solo ese día) | en-charity-1000 (encargo 16, por lanzar) |
 | jue 31 | es-uvas-dinero (G, a medias y en pausa, encargo 13; solo ese día) | en-min-wage-jan (encargo 15, por lanzar) |
