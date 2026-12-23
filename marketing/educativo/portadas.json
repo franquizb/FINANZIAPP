@@ -681,5 +681,14 @@
     "etiqueta": "28 de diciembre",
     "fotograma_ms": 300,
     "encuadre_y": 440
+  },
+  "es-gasolina-31": {
+    "titulo": "Gasolina: llénalo antes del 31",
+    "destacado": "antes del 31",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Último día: 31",
+    "fotograma_ms": 200,
+    "encuadre_y": 455
   }
 }

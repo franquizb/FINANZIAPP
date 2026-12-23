@@ -1,7 +1,7 @@
-# Calendario 23-dic a 8-ene (actualizado el 23-dic, 17:45 UTC)
+# Calendario 23-dic a 8-ene (actualizado el 23-dic, 17:55 UTC)
 
 Horas UTC: ES 11:15 · EN 16:00, con --al-azar. ✅ = en la cola o publicado. 🎬 = terminado y revisado, falta programarlo (la cola admite unos 6 días y medio).
-Créditos de ElevenLabs: ≈9.500 (estimación, ≈560 por Reel): dan para todo lo de esta tabla y poco más.
+Créditos de ElevenLabs: ≈9.000 (estimación, ≈560 por Reel): dan para todo lo de esta tabla y poco más.
 
 | Día | España | EE. UU. |
 |---|---|---|
@@ -11,9 +11,9 @@ Créditos de ElevenLabs: ≈9.500 (estimación, ≈560 por Reel): dan para todo 
 | sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ 16:01 |
 | dom 27 | es-jersey-feo ✅ 11:28 | en-fsa-deadline ✅ |
 | lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) | en-overtime-tt ✅ |
-| mar 29 | **es-firma-decimo** ✅ 11:09 | en-car-red-bow (I, encargo 9) |
+| mar 29 | **es-firma-decimo** ✅ 11:09 | en-car-red-bow ✅ |
 | mié 30 | es-gasolina-31 (H, en marcha, encargo 14; solo ese día) | en-charity-1000 (J, en marcha, encargo 16) |
-| jue 31 | es-uvas-dinero (G, a medias y en pausa, encargo 13; solo ese día) | en-min-wage-jan (J, encargo 15) |
+| jue 31 | es-uvas-dinero (G, en marcha, encargo 13; solo ese día) | en-min-wage-jan (J, encargo 15) |
 | vie 1 | **es-ayuda-hijo** 🎬 (programar a partir del 26-dic) | **en-new-year-baby** (encargo 19, por lanzar) |
 | sáb 2 | **es-patinete-enero** (H, encargo 21) | en-ss-letter (encargo 23, por lanzar) |
 | dom 3 | es-nino-uno-de-tres (F) | en-bonus-22 (encargo 17, por lanzar) |
@@ -23,9 +23,9 @@ Créditos de ElevenLabs: ≈9.500 (estimación, ≈560 por Reel): dan para todo 
 | jue 7 | es-una-persona (encargo 25, si quedan créditos) | libre |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez, porque seis agotaron el límite de uso en dos horas el 23-dic). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- En marcha: F aaef93adc5f7286f8 (es-nino) · H a85499bdc7227ae13 (gasolina, patinete) · I a39b97deb64fd68e7 (coche del lazo) · J a818ed2a8a023949e (donaciones, salario mínimo).
-- En pausa: G a00eb0ee0a6e7e71c (uvas; empezado, `_uvas3d.js`). Terminados: C, D.
-- Por lanzar, en este orden: G → K (19 y 23) → M (17 y 24) → L (18 y 22) → N (12 y 25).
+- En marcha: F aaef93adc5f7286f8 (es-nino) · H a85499bdc7227ae13 (gasolina, patinete) · G a00eb0ee0a6e7e71c (uvas) · J a818ed2a8a023949e (donaciones, salario mínimo).
+- Terminados: C, D, I.
+- Por lanzar, en este orden: K (19 y 23) → M (17 y 24) → L (18 y 22) → N (12 y 25).
 
 Antes de publicar, volver a mirar:
 - 29 y 30-dic: BOE, por si cambia el decreto de carburantes (es-gasolina-31).
