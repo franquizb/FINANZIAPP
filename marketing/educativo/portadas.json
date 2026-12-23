@@ -616,8 +616,7 @@
     "serie": "pildora",
     "etiqueta": "Deadline: Dec 31",
     "fotograma_ms": 1350,
-    "encuadre_y": 455,
-    "zoom": 0.9
+    "encuadre_y": 480
   },
   "es-ayuda-hijo": {
     "titulo": "¿Tienes hijos? Hasta 115 € al mes",
@@ -635,6 +634,15 @@
     "serie": "pildora",
     "etiqueta": "Dinero, explicado",
     "fotograma_ms": 37767,
+    "encuadre_y": 640
+  },
+  "es-nino-uno-de-tres": {
+    "titulo": "¿Este año, al Niño?",
+    "destacado": "al Niño?",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "6 de enero",
+    "fotograma_ms": 2560,
     "encuadre_y": 640
   },
   "es-firma-decimo": {
