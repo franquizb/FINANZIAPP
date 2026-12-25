@@ -645,6 +645,15 @@
     "fotograma_ms": 1330,
     "encuadre_y": 670
   },
+  "en-new-year-baby": {
+    "titulo": "$1,000 for your baby. If you ask",
+    "destacado": "$1,000",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "New parents",
+    "fotograma_ms": 2230,
+    "encuadre_y": 660
+  },
   "es-ayuda-hijo": {
     "titulo": "¿Tienes hijos? Hasta 115 € al mes",
     "destacado": "Hasta 115 €",
@@ -727,6 +736,36 @@
     "etiqueta": "22 de enero",
     "fotograma_ms": 1900,
     "encuadre_y": 450,
+    "zoom": 1
+  },
+  "en-gold-dog": {
+    "titulo": "They found $10 million walking the dog",
+    "destacado": "$10 million",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 100,
+    "encuadre_y": 440,
+    "zoom": 1
+  },
+  "es-no-tires-nino": {
+    "titulo": "No tires tu décimo del Niño",
+    "destacado": "No tires",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "6 de enero",
+    "fotograma_ms": 100,
+    "encuadre_y": 480,
+    "zoom": 1
+  },
+  "es-rey-baltasar": {
+    "titulo": "Denunciaron al Rey Baltasar",
+    "destacado": "Baltasar",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Caso real",
+    "fotograma_ms": 2350,
+    "encuadre_y": 470,
     "zoom": 1
   }
 }

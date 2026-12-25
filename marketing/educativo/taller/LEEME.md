@@ -38,6 +38,8 @@ python3 -m venv $SP/venv-whisper && $SP/venv-whisper/bin/pip install faster-whis
 | Oír las tomas limpias y compararlas con el guion (1 minuto) | `node $SP/tomas.cjs <slug> es \| grep '^@@' \| cut -c3- > t.json` y `$SP/venv-whisper/bin/python $SP/oir-tomas.py t.json es` |
 | Buscar carteles que parpadean en un vídeo final (5 segundos por vídeo) | `$SP/venv-whisper/bin/python $SP/parpadeo.py out-reels/<slug>/es/reel.mp4` y, para verlos, `python3 -I $SP/parpadeo-hoja.py hoja.jpg <slug>@<segundo>` |
 | Rehacer solo el sonido de un vídeo ya montado (13 segundos) | `node $SP/solo-audio.cjs <slug> es`; `tapa.py` dice dónde los efectos tapan la voz |
+| Saber cuánto bajar cada efecto para que no tape la voz | `python3 -I $SP/ajusta-efectos.py out-reels/<slug>/es/.mezcla.json` da un factor por efecto |
+| Ver a qué segundo de su escena cae cada frase | `reel-rapido.cjs <slug> es --linea > linea.txt` y `python3 -I $SP/tiempos.py linea.txt` |
 | Probabilidades del sorteo del Niño | `python3 $SP/nino.py` |
 
 No están en git, por tamaño: los vídeos (`out-reels/`) y las tomas de voz (`cache-voz/`).
