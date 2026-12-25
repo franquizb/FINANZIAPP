@@ -56,6 +56,7 @@ python3 -m venv $SP/venv-whisper && $SP/venv-whisper/bin/pip install faster-whis
 | Transcribir el sonido de un vídeo | `$SP/venv-whisper/bin/python $SP/oye.py <vídeo> es` |
 | Rehacer solo el sonido de un vídeo ya montado (13 segundos) | `node $SP/solo-audio.cjs <slug> es`; `tapa.py` dice dónde los efectos tapan la voz |
 | Saber cuánto bajar cada efecto para que no tape la voz | `python3 -I $SP/ajusta-efectos.py out-reels/<slug>/es/.mezcla.json` da un factor por efecto |
+| Saber qué efecto marca el pico de la mezcla | `python3 $SP/picos.py <spec.json>` |
 | Ver a qué segundo de su escena cae cada frase | `reel-rapido.cjs <slug> es --linea > linea.txt` y `python3 -I $SP/tiempos.py linea.txt` |
 | Probabilidades del sorteo del Niño | `python3 $SP/nino.py` |
 
