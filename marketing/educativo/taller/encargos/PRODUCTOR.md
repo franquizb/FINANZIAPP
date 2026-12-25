@@ -16,12 +16,23 @@ Lo que tienen en común:
 
 **Cómo trabajar**
 - Los guiones vienen casi cerrados y con los hechos comprobados en la fuente oficial. Pule el ritmo para que suene natural; no cambies ninguna cifra, plazo ni condición. Haz las lecturas que pide cada encargo antes de grabar. Si un dato no cuadra, párate y dímelo con SendMessage a "main".
-- Voz de ElevenLabs (`VOZ_ELEVEN`): apunta a 550 caracteres por Reel, con 1.300 como tope contando repeticiones. No regeneres una toma buena por un detalle que se arregle en el montaje.
+- Voz de ElevenLabs (`VOZ_ELEVEN`): apunta a 550 caracteres por Reel, con **700 como tope** contando repeticiones: quedan unos 5.500 créditos para todo enero. No regeneres una toma buena por un detalle que se arregle en el montaje.
 - Antes de pedir fotogramas, `node $SP/lint3d.cjs <slug> <es|en>` (desde ED): pasa todas las escenas en 4 segundos, sin navegador, y avisa de excepciones y NaN; con `--cajas=t1,t2` dice dónde cae cada objeto en pantalla.
 - Dos cerrojos: tiras de fotogramas y portadas con `flock $SP/tira.lock …`; montaje final con `flock $SP/render.lock node reel-rapido.cjs <slug> <es|en> --partes=3`. Mientras esperas, escribe el texto, el guion o la siguiente escena.
 - Reutiliza los mundos compartidos de `reels-voz/_*3d.js` (lee la cabecera de cada uno), pero no edites ninguno ni los archivos de otros productores: lo nuevo va en `reels-voz/_<tema>3d.js`.
 - Gasta poco uso (es lo que cortó a todos el 23-dic): mira los fotogramas juntos en una hoja, no releas archivos enteros que ya conoces y junta órdenes. Primero el vídeo terminado y publicable; los adornos, después.
 - Entrega de cada Reel: `reel.mp4`, `portada-diseno.jpg`, `texto.txt`, entrada en `portadas.json`, guion con fuentes en `guiones/<año-mes>-<slug>.md`, volumen normalizado y `bash $SP/mi-qc.sh <slug> <es|en>` pasado. La cuenta de EE. UU. es @finanziapp; la de España, @finanziapp.es.
+
+**Fallos que ya hemos tenido (25-dic): míralos antes de montar**
+- **Carteles que parpadean.** El motor funde la entrada de la capa 2D de cada escena, también con corte2d 'seco'. Si alargas un cartel, una tabla o un rótulo de una escena a la siguiente, se vuelve transparente 0,3 s justo cuando la gente hace la captura. Se arregla con `el.style.opacity = 1` al principio del `anim` de la escena que recibe. Compruébalo en el mp4 final: `$SP/venv-whisper/bin/python $SP/parpadeo.py <reel.mp4>` (5 s) da los segundos sospechosos y `python3 -I $SP/parpadeo-hoja.py <salida.jpg> slug@segundo …` te los enseña.
+- **La clase «a» está reservada:** el motor hace aparecer poco a poco todo lo que lleve `class="a"`. No la uses para dar color a una palabra; ponle otro nombre.
+- **Fechas en los rótulos:** «antes del 31» deja fuera el 31. Lee el titular grande junto a la etiqueta de arriba y comprueba que no se contradicen.
+- **Órdenes que piden permiso:** nada de `rm` con comodines ni `rm -r`. Se quedan esperando a que alguien conteste y paran a todo el mundo (el 23-dic nos costó día y medio). Usa carpetas nuevas en vez de limpiar las viejas.
+- Para rehacer solo el sonido de un Reel ya montado (13 s en vez de 5 min): `flock $SP/tira.lock node $SP/pat/solo-audio.cjs <slug> <es|en>`, con la misma duración. `$SP/pat/tapa.py` dice en qué segundos los efectos tapan la voz.
+
+**Qué está funcionando (cifras del 25-dic)**
+- España: los Reels con protagonista y cara pasan de 1.200 reproducciones en un día; los de antes se quedaban en 150-200.
+- EE. UU.: el techo era de unas 130. Lo ha roto una HISTORIA REAL con una cifra enorme y un giro («este décimo regalado ya había ganado 10 millones; luego llegaron la demanda y Hacienda»): 1.209, con un 38 % que pasa de largo. El consejo práctico contado como consejo («la app dice entregado») perdió al 62 % en los tres primeros segundos y se quedó en 107. O sea: abre con lo que le PASÓ a alguien, o con la cifra que nadie se cree, y deja el consejo para después.
 
 **Límites**
 - No publiques, no programes, no hagas commit, no despliegues nada y no contestes comentarios: de eso se encarga el supervisor.

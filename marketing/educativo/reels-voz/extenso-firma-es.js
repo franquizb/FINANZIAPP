@@ -70,7 +70,7 @@ const CSS = `
   .rt { position: absolute; left: 50%; top: 1392px; padding: 11px 32px 16px; border-radius: 22px; background: rgba(9,14,27,.93); border: 4px solid #e2e8f0;
     color: #fff; font-size: 72px; line-height: 1.1; font-weight: 900; letter-spacing: -.02em; white-space: nowrap; opacity: 0; font-variant-numeric: tabular-nums; box-shadow: 0 12px 44px rgba(0,0,0,.5); }
   .rt.p { font-size: 54px; } .rt.g { font-size: 92px; } .rt.amb { border-color: #f5b94a; } .rt.roja { border-color: #ef4444; background: rgba(52,7,10,.95); } .rt.turq { border-color: #5eead4; }
-  .rt small { font-size: .66em; } .rt .a { color: #ffcf5a; } .rt .r { color: #ff8379; } .rt .t { color: #5eead4; }
+  .rt small { font-size: .66em; } .rt .am { color: #ffcf5a; } .rt .r { color: #ff8379; } .rt .t { color: #5eead4; }
   .boc { position: absolute; left: 0; top: 0; padding: 14px 34px 20px; border-radius: 44px; background: #fff; color: #14110d; font-size: 76px; line-height: 1.04; font-weight: 900; letter-spacing: -.02em; white-space: nowrap; opacity: 0; box-shadow: 0 14px 40px rgba(0,0,0,.45); }
   .boc::after { content: ''; position: absolute; left: 74px; bottom: -40px; border: 22px solid transparent; border-top: 30px solid #fff; border-left: 14px solid #fff; }
   .flash { position: absolute; inset: 0; background: radial-gradient(circle at 50% 62%, rgba(255,246,214,.95) 0%, rgba(255,214,130,.55) 32%, rgba(255,190,90,0) 72%); opacity: 0; mix-blend-mode: screen; }
@@ -109,11 +109,11 @@ const ESCENAS = [
   { html: () => rt('roja', 'CONDENA DE <span class="r">CÁRCEL</span>', 'top:1392px;font-size:80px') + `<div class="flash"></div><div class="flash f2"></div>`,
     anim: function (s, e, el) { const { R } = MR(e); sellazo(el.querySelector('.rt'), s, R[1].ini + 0.1, null, -3); el.querySelector('.flash').style.opacity = 0.34 * imp(s, TI, 9); el.querySelector('.f2').style.opacity = 0.42 * imp(s, TESP, 9); } },
   // 1 · El décimo a medias
-  { html: () => rt('p', 'DICIEMBRE DE <span class="a">2013</span>', 'top:1420px') + rt('turq g', 'A <span class="t">MEDIAS</span>', 'top:1396px') + `<div class="velo"></div>`,
+  { html: () => rt('p', 'DICIEMBRE DE <span class="am">2013</span>', 'top:1420px') + rt('turq g', 'A <span class="t">MEDIAS</span>', 'top:1396px') + `<div class="velo"></div>`,
     anim: function (s, e, el) { const { M, R } = MR(e), r = el.querySelectorAll('.rt'); el.querySelector('.velo').style.opacity = s >= M[5] - 0.12 ? 1 : 0; ver(r[0], s, 0.12, R[0].ini - 0.02); ver(r[1], s, R[0].ini + 0.06, M[1] - 0.12); } },
   // 2 · Toca, cobra y no reparte
-  { html: () => rt('amb', 'COBRA <span class="a">100.500 €</span><br><small>DESPUÉS DE IMPUESTOS</small>', 'left:640px;top:1404px;font-size:66px;line-height:1;text-align:center') + `<div class="boc">¿Y mi mitad?</div><div class="flash"></div><div class="velo"></div>`,
-    anim: function (s, e, el) { const { M, R } = MR(e), b = el.querySelector('.boc'); el.querySelector('.velo').style.opacity = s < TFIR ? 1 : 0; ver(el.querySelector('.rt'), s, R[1].ini - 0.05, M[3] - 0.1); el.querySelector('.flash').style.opacity = 0.5 * imp(s, R[0].ini - 0.02, 5); const fu = R[3].ini + TEX + 0.12, u = rebote(tramo(s, M[3] + 0.02, M[3] + 0.24)) * (1 - tramo(s, fu, fu + 0.12)); b.style.opacity = s >= M[3] + 0.02 && s < fu + 0.12 ? 1 : 0; b.style.transform = 'translate(60px, 516px) scale(' + Math.max(0.01, u) + ') rotate(-4deg)'; b.style.transformOrigin = '20% 120%'; } },
+  { html: () => rt('amb', 'COBRA <span class="am">100.500 €</span><br><small>DESPUÉS DE IMPUESTOS</small>', 'left:640px;top:1404px;font-size:66px;line-height:1;text-align:center') + `<div class="boc">¿Y mi mitad?</div><div class="flash"></div><div class="velo"></div>`,
+    anim: function (s, e, el) { const { M, R } = MR(e), b = el.querySelector('.boc'); el.style.opacity = 1; el.querySelector('.velo').style.opacity = s < TFIR ? 1 : 0; ver(el.querySelector('.rt'), s, R[1].ini - 0.05, M[3] - 0.1); el.querySelector('.flash').style.opacity = 0.5 * imp(s, R[0].ini - 0.02, 5); const fu = R[3].ini + TEX + 0.12, u = rebote(tramo(s, M[3] + 0.02, M[3] + 0.24)) * (1 - tramo(s, fu, fu + 0.12)); b.style.opacity = s >= M[3] + 0.02 && s < fu + 0.12 ? 1 : 0; b.style.transform = 'translate(60px, 516px) scale(' + Math.max(0.01, u) + ') rotate(-4deg)'; b.style.transformOrigin = '20% 120%'; } },
   // 3 · El Supremo
   { html: () => rt('roja', 'CONDENA DE <span class="r">CÁRCEL</span>', 'top:1440px') + `<div class="flash"></div>`,
     anim: function (s, e, el) { const { M, R } = MR(e), r = el.querySelectorAll('.rt'); ver(r[0], s, M[4], M[5] - 0.1); el.querySelector('.flash').style.opacity = 0.3 * imp(s, R[1].fin + 0.02, 9) + 0.4 * imp(s, M[6] + 0.08, 8); } },
@@ -121,11 +121,11 @@ const ESCENAS = [
   { html: () => `<div class="flash"></div>`,
     anim: function (s, e, el) { const { R } = MR(e); el.querySelector('.flash').style.opacity = 0.34 * imp(s, R[0].ini + 0.04, 5); } },
   // 5 · El chat, para hacer captura
-  { html: () => CHAT() + rt('p', '📸 HAZ <span class="a">CAPTURA</span>', 'top:1504px') + `<div class="flash f3"></div>`,
+  { html: () => CHAT() + rt('p', '📸 HAZ <span class="am">CAPTURA</span>', 'top:1504px') + `<div class="flash f3"></div>`,
     anim: function (s, e, el) { const { M } = MR(e), tF = M[1] - 0.02; el.querySelector('.f3').style.opacity = 0.96 * imp(s, tF, 8); pintaChat(el, s, M); ver(el.querySelector('.rt'), s, PLIN(M)[2] + 0.3); } },
-  // 6 · Mándaselo: el chat aguanta en pantalla y sale volando; el boli señala
+  // 6 · Mándaselo: el chat aguanta en pantalla y sale volando; el boli señala. (el.style.opacity = 1: el motor funde la entrada de cada escena y el chat parpadearía)
   { html: () => CHAT(),
-    anim: function (s, e, el) { const { M } = MR(e), M5 = MR(ESC[5]).M, tZ = M[0] - 0.1, u = tramo(s, tZ, tZ + 0.26), v = u * u; pintaChat(el, s + (e.ini - ESC[5].ini), M5); const c = el.querySelector('.chat'), p = el.querySelector('.pan'); c.style.opacity = u < 1 ? 1 : 0; el.querySelector('.telon').style.opacity = u > 0 ? 0 : 1; el.querySelector('.hueco').style.opacity = u > 0 ? 1 : 0; p.style.transform = 'translate(' + 520 * v + 'px,' + -1250 * v + 'px) rotate(' + 26 * v + 'deg) scale(' + (1 - 0.72 * v) + ')'; } }
+    anim: function (s, e, el) { el.style.opacity = 1; const { M } = MR(e), M5 = MR(ESC[5]).M, tZ = M[0] - 0.1, u = tramo(s, tZ, tZ + 0.26), v = u * u; pintaChat(el, s + (e.ini - ESC[5].ini), M5); const c = el.querySelector('.chat'), p = el.querySelector('.pan'); c.style.opacity = u < 1 ? 1 : 0; el.querySelector('.telon').style.opacity = u > 0 ? 0 : 1; el.querySelector('.hueco').style.opacity = u > 0 ? 1 : 0; p.style.transform = 'translate(' + 520 * v + 'px,' + -1250 * v + 'px) rotate(' + 26 * v + 'deg) scale(' + (1 - 0.72 * v) + ')'; } }
 ];
 
 // ═════════ escenas (se ejecutan en el navegador) ═════════

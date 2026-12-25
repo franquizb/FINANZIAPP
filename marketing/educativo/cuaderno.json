@@ -396,15 +396,6 @@
           "nota": "Programado en Instagram y Facebook · 31.42 s"
         },
         {
-          "fecha": "2026-12-29",
-          "hora": "11:09",
-          "tipo": "Reel",
-          "tema": "Este boli vale 50.250 €: la firma en el décimo que acabó en condena",
-          "estado": "listo",
-          "slug": "es-firma-decimo",
-          "nota": "Programado en Instagram y Facebook · 36.16 s"
-        },
-        {
           "fecha": "2026-12-28",
           "hora": "11:14",
           "tipo": "Reel",
@@ -412,6 +403,33 @@
           "estado": "listo",
           "slug": "es-inocentadas",
           "nota": "Programado en Instagram y Facebook · 31.23 s"
+        },
+        {
+          "fecha": "2026-12-29",
+          "hora": "11:48",
+          "tipo": "Reel",
+          "tema": "Este boli vale 50.250 €: la firma en el décimo que acabó en condena",
+          "estado": "listo",
+          "slug": "es-firma-decimo",
+          "nota": "Programado en Instagram y Facebook · 36.16 s"
+        },
+        {
+          "fecha": "2026-12-30",
+          "hora": "11:52",
+          "tipo": "Reel",
+          "tema": "Gasolina: llena antes del 31 de diciembre. Diésel: te toca en enero",
+          "estado": "listo",
+          "slug": "es-gasolina-31",
+          "nota": "Programado en Instagram y Facebook · 34.25 s"
+        },
+        {
+          "fecha": "2026-12-31",
+          "hora": "11:16",
+          "tipo": "Reel",
+          "tema": "Doce uvas para tu dinero: una al mes",
+          "estado": "listo",
+          "slug": "es-uvas-dinero",
+          "nota": "Programado en Instagram y Facebook · 39.27 s"
         }
       ],
       "pendientes": [
@@ -789,6 +807,24 @@
           "estado": "listo",
           "slug": "en-car-red-bow",
           "nota": "Programado en Instagram y Facebook · 30.17 s"
+        },
+        {
+          "fecha": "2026-12-30",
+          "hora": "16:14",
+          "tipo": "Reel",
+          "tema": "Gave to charity in 2026? You can deduct up to $1,000 without itemizing",
+          "estado": "listo",
+          "slug": "en-charity-1000",
+          "nota": "Programado en Instagram y Facebook · 30.96 s"
+        },
+        {
+          "fecha": "2026-12-31",
+          "hora": "16:12",
+          "tipo": "Reel",
+          "tema": "Minimum wage goes up in 16 states on January 1, 2027: the full list",
+          "estado": "listo",
+          "slug": "en-min-wage-jan",
+          "nota": "Programado en Instagram y Facebook · 34.77 s"
         }
       ],
       "pendientes": [

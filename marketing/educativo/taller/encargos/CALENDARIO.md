@@ -1,34 +1,41 @@
-# Calendario 23-dic a 8-ene (actualizado el 23-dic, 17:55 UTC)
+# Calendario 25-dic a 8-ene (actualizado el 25-dic, 07:50 UTC)
 
-Horas UTC: ES 11:15 · EN 16:00, con --al-azar. ✅ = en la cola o publicado. 🎬 = terminado y revisado, falta programarlo (la cola admite unos 6 días y medio).
-Créditos de ElevenLabs: ≈9.000 (estimación, ≈560 por Reel): dan para todo lo de esta tabla y poco más.
+Horas UTC: ES 11:15 · EN 16:00, con --al-azar. ✅ = en la cola o publicado. 🎬 = terminado y revisado, falta programarlo.
+La cola de Instagram admite como mucho 6 días y 19 horas por delante: cada mañana se puede programar lo del día +6.
+Créditos de ElevenLabs: ≈5.500 (estimación, ≈560 por Reel) el 25-dic, antes de grabar enero. Los nueve de enero gastan ≈5.000.
 
 | Día | España | EE. UU. |
 |---|---|---|
-| mié 23 | es-paquete-entregado ✅ publicado 11:30 | en-lottery-ticket-tip ✅ publicado 16:03 |
-| jue 24 | es-trabajar-navidad ✅ 11:07 | en-package-delivered ✅ 16:01 |
 | vie 25 | es-sobre-abuela ✅ 11:16 | en-working-christmas ✅ 14:27 |
 | sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ 16:01 |
-| dom 27 | es-jersey-feo ✅ 11:28 | en-fsa-deadline ✅ |
-| lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) | en-overtime-tt ✅ |
-| mar 29 | **es-firma-decimo** ✅ 11:09 | en-car-red-bow ✅ |
-| mié 30 | es-gasolina-31 (H, en marcha, encargo 14; solo ese día) | en-charity-1000 (J, en marcha, encargo 16) |
-| jue 31 | es-uvas-dinero (G, en marcha, encargo 13; solo ese día) | en-min-wage-jan (J, encargo 15) |
-| vie 1 | **es-ayuda-hijo** 🎬 (programar a partir del 26-dic) | **en-new-year-baby** (encargo 19, por lanzar) |
-| sáb 2 | **es-patinete-enero** (H, encargo 21) | en-ss-letter (encargo 23, por lanzar) |
-| dom 3 | es-nino-uno-de-tres (F) | en-bonus-22 (encargo 17, por lanzar) |
-| lun 4 | es-rey-baltasar (encargo 18, por lanzar) | en-savers-match (encargo 24, por lanzar) |
-| mar 5 | **es-alquiler-dos-anos** (encargo 22, por lanzar) | libre |
-| mié 6 | es-no-tires-nino (encargo 12; las frases fijas se graban antes, se publica ese día antes de las 13:00 UTC) | libre |
-| jue 7 | es-una-persona (encargo 25, si quedan créditos) | libre |
+| dom 27 | es-jersey-feo ✅ 11:28 | en-fsa-deadline ✅ 16:17 |
+| lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) | en-overtime-tt ✅ 16:16 |
+| mar 29 | es-firma-decimo ✅ 11:48 (versión corregida, sin parpadeo) | en-car-red-bow ✅ 16:33 |
+| mié 30 | es-gasolina-31 ✅ 11:52 (solo vale ese día) | en-charity-1000 ✅ 16:14 |
+| jue 31 | es-uvas-dinero ✅ 11:16 (solo vale ese día) | en-min-wage-jan ✅ 16:12 |
+| vie 1 | es-ayuda-hijo 🎬 (programar el 26-dic) | en-new-year-baby (K, encargo 19) |
+| sáb 2 | es-patinete-enero 🎬 (programar el 27-dic) | **en-gold-dog** (M, encargo 26, historia real) |
+| dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter (K, encargo 23) |
+| lun 4 | es-rey-baltasar (L, encargo 18) | **en-secretary-9m** (M, encargo 27, historia real) |
+| mar 5 | es-alquiler-dos-anos (L, encargo 22) | **en-bank-error** (encargo 28, por lanzar cuando quede hueco) |
+| mié 6 | es-no-tires-nino (N, encargo 12; números ese día, publicar antes de las 13:00 UTC; instrucciones en SP/nino6/DIA-6.md) | libre (si quedan créditos: en-savers-match, encargo 24) |
+| jue 7 | es-una-persona (N, encargo 25) | libre (si quedan créditos: en-bonus-22, encargo 17) |
 
-**Productores** (se retoman con SendMessage; nunca más de cuatro a la vez, porque seis agotaron el límite de uso en dos horas el 23-dic). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- En marcha: F aaef93adc5f7286f8 (es-nino) · H a85499bdc7227ae13 (gasolina, patinete) · G a00eb0ee0a6e7e71c (uvas) · J a818ed2a8a023949e (donaciones, salario mínimo).
-- Terminados: C, D, I.
-- Por lanzar, en este orden: K (19 y 23) → M (17 y 24) → L (18 y 22) → N (12 y 25).
+**Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
+- En marcha desde el 25-dic a las 07:30 UTC: K afcc7a23e0f722f53 · L a74058bb6d67db8da · N aae41370242afa902 · M a60b86f4cdaaa6f5a.
+- Terminados: C, D, F, G, H, I, J.
+- Por lanzar: encargo 28 (al primero que acabe).
+
+**Qué enseñan las cifras (25-dic, 07:23 UTC)**
+- es-decimo-compartido 51.863 · es-no-tires-decimo 8.739 (246 envíos) · es-trabajar-navidad 1.247 en 20 horas (6 envíos) · es-paquete-entregado 1.239 · es-gordo-hacienda 138.
+- en-lottery-ticket-tip **1.209** (la cuenta no pasaba de unas 130-300) · en-package-delivered 107, con un 62 % que pasa de largo.
+- España: con protagonista y cara, unas diez veces más que antes. EE. UU.: funciona la historia real con cifra enorme y giro; el consejo contado como consejo, no.
 
 Antes de publicar, volver a mirar:
 - 29 y 30-dic: BOE, por si cambia el decreto de carburantes (es-gasolina-31).
 - 31-dic: que siga en vigor la cifra de 10.045 € (es-ayuda-hijo) y si se anuncian importes de 2027.
+- 1-ene: nota de la DGT, por si amplían el plazo (es-patinete-enero).
 Antes del 9-10 de enero: avisar al dueño para que cancele ElevenLabs.
 Ideas descartadas: apuestas y el límite del 90 % (EE. UU.): el Congreso puede cambiarlo en días, y anima a hablar de juego. Medicaid y las 80 horas: depende del estado y asusta a quien no le toca.
+
+**Regla nueva (25-dic):** ninguna orden que pida permiso (`rm` con comodines, `rm -r`, borrar tareas). El 23-dic una se quedó esperando y la sesión estuvo parada día y medio.

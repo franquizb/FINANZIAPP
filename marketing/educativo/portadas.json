@@ -627,6 +627,24 @@
     "fotograma_ms": 1350,
     "encuadre_y": 480
   },
+  "en-charity-1000": {
+    "titulo": "Gave to charity? Deduct up to $1,000",
+    "destacado": "$1,000",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Deadline: Dec 31",
+    "fotograma_ms": 34,
+    "encuadre_y": 440
+  },
+  "en-min-wage-jan": {
+    "titulo": "Minimum wage goes up in 16 states",
+    "destacado": "16 states",
+    "color": "turq",
+    "serie": "pildora",
+    "etiqueta": "January 1",
+    "fotograma_ms": 1330,
+    "encuadre_y": 670
+  },
   "es-ayuda-hijo": {
     "titulo": "¿Tienes hijos? Hasta 115 € al mes",
     "destacado": "Hasta 115 €",
@@ -635,6 +653,15 @@
     "etiqueta": "Dinero, explicado",
     "fotograma_ms": 42450,
     "encuadre_y": 560
+  },
+  "es-uvas-dinero": {
+    "titulo": "12 uvas para tu dinero: una al mes",
+    "destacado": "12 uvas",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Nochevieja",
+    "fotograma_ms": 660,
+    "encuadre_y": 430
   },
   "es-hipoteca-2013": {
     "titulo": "¿Casa de antes de 2013? Hasta 1.356 €",
@@ -683,12 +710,23 @@
     "encuadre_y": 440
   },
   "es-gasolina-31": {
-    "titulo": "Gasolina: llénalo antes del 31",
-    "destacado": "antes del 31",
+    "titulo": "Gasolina: llénalo antes de enero",
+    "destacado": "antes de enero",
     "color": "rojo",
     "serie": "pildora",
     "etiqueta": "Último día: 31",
     "fotograma_ms": 200,
-    "encuadre_y": 455
+    "encuadre_y": 540,
+    "zoom": 1
+  },
+  "es-patinete-enero": {
+    "titulo": "¿Tu patinete, al desguace?",
+    "destacado": "al desguace?",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "22 de enero",
+    "fotograma_ms": 1900,
+    "encuadre_y": 450,
+    "zoom": 1
   }
 }
