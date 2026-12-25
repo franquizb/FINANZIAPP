@@ -777,6 +777,16 @@
     "encuadre_y": 700,
     "zoom": 1
   },
+  "en-oily-pennies": {
+    "titulo": "His last paycheck: 91,500 oily pennies",
+    "destacado": "91,500",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 3300,
+    "encuadre_y": 870,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -814,6 +824,16 @@
     "serie": "pildora",
     "etiqueta": "Alquiler",
     "fotograma_ms": 60,
+    "encuadre_y": 440,
+    "zoom": 1
+  },
+  "es-silla-vacia": {
+    "titulo": "Seis años sin ir y nadie se dio cuenta",
+    "destacado": "nadie se dio cuenta",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Caso real",
+    "fotograma_ms": 2300,
     "encuadre_y": 440,
     "zoom": 1
   }

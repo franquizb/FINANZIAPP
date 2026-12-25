@@ -17,7 +17,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | sáb 2 | es-patinete-enero 🎬 (programar el 27-dic) | **en-secretary-9m** 🎬 historia real (programar el 27-dic) |
 | dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter 🎬 (programar el 28-dic) |
 | lun 4 | es-rey-baltasar 🎬 (programar el 29-dic) | **en-bank-error** 🎬 historia real (programar el 29-dic) |
-| mar 5 | es-alquiler-dos-anos 🎬 (programar el 30-dic) | en-oily-pennies (30, lo monta M) |
+| mar 5 | es-alquiler-dos-anos 🎬 (programar el 30-dic) | **en-oily-pennies** 🎬 historia real (programar el 30-dic, o antes si el oro funciona) |
 | mié 6 | es-no-tires-nino: faltan los números de ese día (antes de las 13:00 UTC; despertador a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | en-minus-sign (31, lo monta M) |
 | jue 7 | es-una-persona 🎬 (programar el 1-ene; mirar antes en el BOE que no se haya aplazado el 28-dic) | en-rigged-contest (32) |
 | vie 8 | es-silla-vacia (40, lo monta L) | en-grandpas-footstool (33; vale cualquier día de enero) |
@@ -37,7 +37,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 - Terminados: C, D, F, G, H, I, J, K afcc7a23e0f722f53, L a74058bb6d67db8da, N aae41370242afa902.
 - M a60b86f4cdaaa6f5a también ha terminado (oro, secretaria y banco): es quien mejor hace las historias reales.
 
-**Créditos de ElevenLabs (25-dic, 13:00 UTC):** gastados 11.171 de los 30.000 del mes; quedan unos 18.800, que dan para unas 47.000 letras (unos 80 Reels). Grabación ABIERTA. Lo que no se grabe antes de que el dueño cancele (9-10 de enero) se pierde: hay que grabar por adelantado las voces de enero y febrero.
+**Créditos de ElevenLabs (25-dic, 14:00 UTC):** gastados 15.513 de los 30.000 del mes; quedan unos 14.500 (unas 36.000 letras, unos 64 Reels). Lo que no se grabe antes de que el dueño cancele (9-10 de enero) se pierde: hay que escribir y grabar otra tanda (del 15 de enero en adelante) antes de esa fecha.
 
 **Qué enseñan las cifras (25-dic, 07:23 UTC)**
 - **EE. UU., 25-dic 17:10:** en-working-christmas (consejo) 123, como siempre; en-lottery-ticket-tip (historia real) 1.209. Por eso las historias reales se adelantan: en-gold-dog sale el 26 a las 19:12 de Nueva York. Si pasa de 1.000, repetir la segunda sesión del día con más historias.
