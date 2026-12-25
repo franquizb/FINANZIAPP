@@ -80,10 +80,12 @@ Ese día, con las cifras: «¿Acaba en X, Y o Z? / No lo tires». Mientras tanto
 - Voz grabada: frases 3 a 6 (290 caracteres, todas a la primera). El día del sorteo faltan unos 250 más.
 - Los efectos quedan al menos 4 dB por debajo de la voz (medido cada décima, también en las tres frases sin grabar).
 - Montaje de 38 s con la máquina ocupada: 8 minutos. Pasos del día 6: `nino6/DIA-6.md`.
+- **Plan B, si ElevenLabs se queda sin créditos**: `fase-b.sh --voz-google` dice las siete frases con la voz de Google de antes del 11-dic (Charon, tempo 1,15). Ensayado entero, de los números a la portada: 36,7 s, −14,1 LUFS, las siete frases a la primera, 8 minutos y medio sin contar la cola.
+- Con esa voz, más rápida al empezar, la torre de cifras del segundo 1,2 solo se veía 0,4 s. Ahora dura 0,7 s o más, hable quien hable.
 
 ## Sin comprobar
 
-- La duración y el ritmo con las tres frases de verdad: dependen de los números. La portada y el control sí se han probado con el ensayo.
+- La duración y el ritmo con las tres frases de verdad: dependen de los números. La portada, el volumen y el control sí se han probado con los ensayos.
 - El programa de premios de 2027 no está en una fuente oficial que se pueda abrir (la web de Loterías rechaza la conexión): sale de cuatro medios que coinciden y de que la suma da 14.000.000 € exactos.
 - «6 de abril»: es la regla de los tres meses y la fecha del Niño de 2026. Confirmarlo en la prensa del 5 y el 6 de enero.
 - Los ficheros de efectos `cache-voz/sfx-rey-*` no están en git: los fabrica `nino6/sfx.py`.

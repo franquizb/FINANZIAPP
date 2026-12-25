@@ -1,5 +1,6 @@
 // Voz por frases sueltas (ElevenLabs) + revisión de Gemini, en paralelo. Solo gasta créditos en las frases que se le piden.
 // Uso (con drive.sh): node voz-fase.cjs <fbt> <sa> <slug> <índices 0,1,4> [intentos=2]
+// Códigos: 0 bien · 3 una frase no dice el texto · 6 ElevenLabs contesta 401 o 402 (sin créditos) · 1 otro fallo
 const fs = require('fs'), path = require('path'), Module = require('module');
 const ED = '/home/user/finanziapp/marketing/educativo';
 const [, , fbt, sa, slug, idx, nInt] = process.argv, SOLO = idx.split(',').map(Number), INTENTOS = +nInt || 2;
@@ -37,8 +38,8 @@ Escucha esta frase de una locución en español y responde SOLO con JSON:
     }
     pend = malas.map(x => x[0]);
   }
-  console.log(`créditos gastados: ≈${global.__CREDITOS || 0}`);
+  console.log(reel.voz.es.proveedor === 'elevenlabs' ? `créditos gastados: ≈${global.__CREDITOS || 0}` : 'voz de Google: no gasta créditos de ElevenLabs');
   const graves = malas.filter(x => !x[1]);
   if (graves.length) { console.log('✗ frases que NO dicen el texto: ' + graves.map(x => x[0]).join(',')); process.exit(3); }
   console.log(malas.length ? `⚠ ${malas.length} frase(s) solo fallan por acento; se dejan` : '✓ voz revisada');
-})().catch(e => { console.log('error', e.response?.status, e.response?.data?.error?.message || e.message); process.exit(1); });
+})().catch(e => { const x = e.response?.data?.error?.message || e.message; console.log('error', e.response?.status || '', x); process.exit(/ElevenLabs 40[12]/.test(x) ? 6 : 1); });

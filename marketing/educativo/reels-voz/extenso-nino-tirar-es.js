@@ -18,8 +18,8 @@ const { cuadra } = require('../reels/_comun');
 const PAQ = require('./_paquete3d'), FAM = require('./_familia3d'), CAR = require('./_cara3d'), REY = require('./_reyes3d');
 
 // Plan B, si ElevenLabs se queda sin créditos: VOZ_NINO=google (fase-b.sh --voz-google) dice las SIETE frases con la voz de Google de los Reels de antes del 11-dic
-// (Charon peninsular a tempo 1,08: la de es-devolucion-tienda-internet y es-regalo). Las siete, para que no se mezclen dos voces.
-const GOOGLE = process.env.VOZ_NINO === 'google', VOZ_GOOGLE = { es: { ...VOZ_NARRADOR.es, tempo: 1.08 } };
+// (VOZ_NARRADOR: Charon, español de España). Las siete, para que no se mezclen dos voces. Tempo 1,15 en vez de 1,2: así va a 3,3 palabras/s, como David Martin.
+const GOOGLE = process.env.VOZ_NINO === 'google', VOZ_GOOGLE = { es: { ...VOZ_NARRADOR.es, tempo: 1.15 } };
 
 // ▼▼▼ LOS NÚMEROS DEL SORTEO: se rellenan el 6-ene con fase-b.sh (a ceros = sin rellenar) ▼▼▼
 const SORTEO = {
@@ -98,8 +98,8 @@ const GUION = [
   [5, 'Tienes hasta el §*seis de abril* para cobrarlo.'],
   [6, 'Mándaselo a §*quien juega contigo*. §Y mira §*dos veces* la bolsa §del *papel de regalo*.']
 ];
-// Frases con números: su voz se graba el día 6. Las demás ya están grabadas (no cambies ni una coma).
-const DEPENDEN = [0, 1, 2];
+// Frases con números: su voz se graba el día 6. Las demás ya están grabadas (no cambies ni una coma). Con la voz de Google (plan B) se graban las siete.
+const DEPENDEN = GOOGLE ? GUION.map((_, i) => i) : [0, 1, 2];
 
 // ——— el ejemplo de «se suman»: la terminación del primer premio lleva siempre el reintegro. Si esa cifra está repetida entre los reintegros, se busca otro ejemplo sin dudas ———
 const vez = (d) => N.reintegros.filter(x => x === d).length;
@@ -178,7 +178,7 @@ const TABLA2D = `<div id="tabla"><div class="cap">📸 HAZ CAPTURA</div><h2>¿Ti
 const ROTSUMA = rt('amb p', SUMA ? `ACABA EN <span class="am">${SUMA.t}</span>: ${SUMA.L.map(x => x + ' €').join(' + ')}` : 'LOS PREMIOS <span class="am">SE SUMAN</span>', `top:1190px;font-size:${SUMA && SUMA.L.length > 2 ? 48 : 56}px`);
 const ESCENAS = [
   { html: () => rt('amb', '¿ACABA ASÍ? <span class="am">20 €</span>', 'top:1452px') + `<div class="flash"></div>`,
-    anim: function (s, e, el) { const M = e.seg[0].marcas; ver(el.querySelector('.rt'), s, 1.3, M[0] - 0.05); el.querySelector('.flash').style.opacity = 0.34 * imp(s, 0.46, 13) * (s >= 0.46 ? 1 : 0); } },
+    anim: function (s, e, el) { const M = e.seg[0].marcas; ver(el.querySelector('.rt'), s, 1.3, Math.min(Math.max(M[0] - 0.06, 1.92), M[1] - 0.3) + 0.01); el.querySelector('.flash').style.opacity = 0.34 * imp(s, 0.46, 13) * (s >= 0.46 ? 1 : 0); } },
   { html: () => `<div class="flash"></div>`, anim: function (s, e, el) { const M = e.seg[0].marcas; let f = 0; NUM.dos.forEach(d => { if (s >= M[d.m]) f = Math.max(f, 0.35 * imp(s, M[d.m], 12)); }); el.querySelector('.flash').style.opacity = f; } },
   { html: () => rt('amb p', 'PRIMER PREMIO: <span class="am">' + N.primero + '</span>', 'top:1440px') + `<div class="flash"></div>`,
     anim: function (s, e, el) { const M = e.seg[0].marcas; ver(el.querySelector('.rt'), s, M[1]); el.querySelector('.flash').style.opacity = 0.4 * imp(s, M[0], 11) * (s >= M[0] ? 1 : 0); } },
@@ -223,7 +223,7 @@ const TH = 0.75;
 
 // 0 · Gancho: 0,00 la bolsa traga y el décimo se agarra al labio · 0,46 ¡NO LO TIRES!, atravesado en la boca · 1,18 los tres décimos se dan la vuelta: sus tres últimas cifras, de oro, en la espalda · «si acaba en»: los tres zapatos
 const E0 = function (t, s, e, W, X, F, K, Y) {
-  const M = e.seg[0].marcas, nR = NUM.re.length, D = e.fin - e.ini - 0.3, TN = 0.46, tG = 1.18, tC = M[0] - 0.06, tD = M[nR + 1], tV = M[nR + 2]; borra(0, 0);
+  const M = e.seg[0].marcas, nR = NUM.re.length, D = e.fin - e.ini - 0.3, TN = 0.46, tG = 1.18, tC = Math.min(Math.max(M[0] - 0.06, 1.92), M[1] - 0.3), tD = M[nR + 1], tV = M[nR + 2]; borra(0, 0);
   if (s < tG) {   // ——— la bolsa y el rótulo
     const a = s - TN, ya = a >= 0, muerde = ya ? 0.13 * Math.exp(-Math.pow((a - 0.42) / 0.07, 2)) + 0.13 * Math.exp(-Math.pow((a - 0.62) / 0.06, 2)) : 0, ab = ya ? 0.86 + 0.2 * Math.exp(-a * 7) * Math.cos(a * 20) - muerde : 0.98 - 0.3 * suave(tramo(s, 0.14, TN - 0.04)) + 0.02 * Math.sin(s * 40);
     const C = via(s, [[0, ...CAMG], [TN, [0, 1.2, 4.0], [0, 1.02, 0], 'r'], [TN + 0.1, [0.05, 1.22, 4.5], [0, 1.04, 0], 'g'], [tG, [-0.05, 1.2, 4.2], [0, 1.0, 0], 'r']]);
@@ -345,7 +345,7 @@ const TRES = function (t, k, s, e, W) { const X = W.X; X.apagar(); W.F.empieza()
 const golpes = (L) => {
   const a = L.escenas.map(e => ({ i: e.ini, D: e.fin - e.ini - 0.3, F: e.fin - e.ini, M: e.seg.flatMap(g => g.marcas), V: e.seg[0].ini })), g = [], n = DATOS.re.length;
   const pon = (k, t, f, vol, fin) => { const x = { t: a[k].i + t, archivo: require('path').join(__dirname, '..', 'cache-voz', `sfx-${f}.wav`), vol }; if (fin != null) x.fin = a[k].i + fin; if (x.fin == null || x.fin > x.t + 0.03) g.push(x); };
-  { const { M } = a[0], tG = 1.18, tC = M[0] - 0.06, tE = M[n + 2] - 0.02;   // traga, ¡NO LO TIRES!, dos mordiscos, la torre, los zapatos, ¡achís!
+  { const { M } = a[0], tG = 1.18, tC = Math.min(Math.max(M[0] - 0.06, 1.92), M[1] - 0.3), tE = M[n + 2] - 0.02;   // traga, ¡NO LO TIRES!, dos mordiscos, la torre, los zapatos, ¡achís!
     pon(0, 0, 'rey-traga', 0.25, 0.45); pon(0, 0.46, 'dec-golpe', 0.8); pon(0, 0.46, 'nin-carton', 0.28); pon(0, 0.5, 'gas-susto', 0.13); [0.88, 1.08].forEach(x => pon(0, x, 'dec-clac', 0.23)); pon(0, tG - 0.08, 'whoosh', 0.2); pon(0, tG + 0.05, 'abu-gira', 0.14); DATOS.re.forEach((_, i) => pon(0, tG + 0.27 + 0.06 * i, 'fir-plin' + (i + 1), 0.13)); pon(0, tC - 0.1, 'whoosh', 0.22);
     DATOS.re.forEach((_, i) => { pon(0, M[1 + i] - 0.03, 'cena-resorte', 0.1); pon(0, M[1 + i], 'rey-nota' + (4 + 2 * i), 0.14); }); pon(0, M[n + 1], 'abu-olfa', 0.13, tE - 0.02); pon(0, tE - 0.12, 'caj-achis', 0.36); pon(0, tE + 0.1, 'dec-golpe', 0.55); pon(0, tE + 0.18, 'caja', 0.16); pon(0, tE + 0.06, 'abu-hojas', 0.15); }
   { const { M } = a[1], tw = M[DATOS.pagos[DATOS.pagos.length - 1].m];   // cinco ¡pum! que suben y el premio
@@ -372,4 +372,4 @@ const pildoras = {
     escenas: ESCENAS, tres: TRES, golpes, pausas: { 5: { dur: 1.0 }, 6: { dur: 2.55 } }, cola: 2.7, corte2d: 'seco', sonidos: { escena: null }, texto: { es: TEXTO }
   })
 };
-module.exports = { pildoras, GUION, DEPENDEN, DATOS, N, REV, RELLENO, CEROS, esPrueba, PORTADA, PALABRAS, CARACTERES, premio, suma, revisa, PRUEBAS };
+module.exports = { pildoras, GUION, DEPENDEN, DATOS, N, REV, RELLENO, CEROS, esPrueba, GOOGLE, PORTADA, PALABRAS, CARACTERES, premio, suma, revisa, PRUEBAS };

@@ -1,5 +1,5 @@
 # Hoja de fotogramas de un Reel: bash tira.sh <slug> <t1,t2,…|ini:fin:paso> <salida.jpg> [columnas=8] [ancho=270]   (con SORTEO_PRUEBA=… para el del Niño)
-SP=$(cd "$(dirname "$0")/.." && pwd); ED=/home/user/finanziapp/marketing/educativo; S=$1; T=$2; O=$(realpath -m "$3"); C=${4:-8}; A=${5:-270}; D=$(mktemp -d "$SP/nino6/f/t-XXXXXX")
+export SIN_GASTAR=1; SP=$(cd "$(dirname "$0")/.." && pwd); ED=/home/user/finanziapp/marketing/educativo; S=$1; T=$2; O=$(realpath -m "$3"); C=${4:-8}; A=${5:-270}; D=$(mktemp -d "$SP/nino6/f/t-XXXXXX")
 case "$T" in *:*) T=$(python3 -c "a,b,p=map(float,'$T'.split(':'));n=int(round((b-a)/p))+1;print(','.join(f'{a+i*p:.3f}' for i in range(n)))");; esac
 cd $ED; flock $SP/tira.lock node ${MOTOR:-reel-rapido.cjs} $S es ${VOZ:---sin-voz} --tiempos=$T --salida=$D 2>&1 | grep -v "^✓\|cuadra" | head -12
 python3 - "$O" "$C" "$A" "$T" $D/t-*.jpg <<'P'

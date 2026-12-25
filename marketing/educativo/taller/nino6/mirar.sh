@@ -1,5 +1,5 @@
 # Hoja de 10 fotogramas donde se lee cada número del vídeo ya montado: bash mirar.sh <reel.mp4> <salida.jpg>
-SP=$(cd "$(dirname "$0")/.." && pwd); cd /home/user/finanziapp/marketing/educativo; export WHISPER_PY=$SP/venv-whisper/bin/python; V=$1; O=$2; D=$(mktemp -d "$SP/nino6/f/m-XXXXXX")
+export SIN_GASTAR=1; SP=$(cd "$(dirname "$0")/.." && pwd); cd /home/user/finanziapp/marketing/educativo; export WHISPER_PY=$SP/venv-whisper/bin/python; V=$1; O=$2; D=$(mktemp -d "$SP/nino6/f/m-XXXXXX")
 flock $SP/tira.lock node ${MOTOR:-reel-rapido.cjs} es-no-tires-nino es --sin-voz --linea 2>&1 | python3 -c "
 import sys,json
 t=sys.stdin.read(); d=json.loads(t[t.find('{\n'):t.rfind('}')+1]); F=d['frases']; a,b,c,e,f=[F[i]['marcas'] for i in range(5)]

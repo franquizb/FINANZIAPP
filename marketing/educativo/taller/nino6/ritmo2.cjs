@@ -1,0 +1,3 @@
+// Palabras por segundo de las tomas ya grabadas, frase a frase (no graba nada). SIN_GASTAR=1 [VOZ_NINO=google] [SORTEO_PRUEBA=ejemplo] node ritmo2.cjs <slug>
+const { sintetizar, limpiar } = require('/home/user/finanziapp/marketing/educativo/voz.cjs'), r = require('/home/user/finanziapp/marketing/educativo/reels-voz/cargar.js')(process.argv[2]);
+(async () => { const F = r.T.es.guion.map(x => x[1]), v = await sintetizar(F, r.voz.es, null); let w = 0, d = 0; F.forEach((f, i) => { const n = limpiar(f).split(/\s+/).length; if (v[i].real) { w += n; d += v[i].dur; } console.log(i, v[i].real ? 'grabada' : 'FALTA', v[i].dur.toFixed(2) + ' s', (n / v[i].dur).toFixed(2) + ' palabras/s'); }); console.log('total', d.toFixed(1) + ' s', (w / d).toFixed(2) + ' palabras/s'); })();

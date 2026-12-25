@@ -1,5 +1,5 @@
 # Mira un caso de prueba en 16 fotogramas clave: bash casos.sh <nombre> <salida.jpg>
-SP=$(cd "$(dirname "$0")/.." && pwd); cd /home/user/finanziapp/marketing/educativo; export SORTEO_PRUEBA=$1 WHISPER_PY=$SP/venv-whisper/bin/python MOTOR=$SP/nino6/motor6.cjs
+export SIN_GASTAR=1; SP=$(cd "$(dirname "$0")/.." && pwd); cd /home/user/finanziapp/marketing/educativo; export SORTEO_PRUEBA=$1 WHISPER_PY=$SP/venv-whisper/bin/python MOTOR=$SP/nino6/motor6.cjs
 TS=$(flock $SP/tira.lock node $MOTOR es-no-tires-nino es --sin-voz --linea 2>&1 | python3 -c "
 import sys,json
 t=sys.stdin.read(); d=json.loads(t[t.find('{\n'):t.rfind('}')+1]); F=d['frases']; m0,m1,m2,m3,m4=[F[i]['marcas'] for i in range(5)]
