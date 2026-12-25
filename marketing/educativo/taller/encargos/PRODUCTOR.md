@@ -31,6 +31,7 @@ Lo que tienen en común:
 - **Subtítulos sobre papel blanco:** el subtítulo es claro. Si detrás hay un formulario, una carta o una pared clara, se pierde, sobre todo las palabras atenuadas que aún no se han dicho. Oscurece esa zona o baja el papel, y míralo en un fotograma grande.
 - **Tiempos de las palabras apelotonados:** después de grabar, mira que el subtítulo no se quede clavado ni una escena desaparezca. `alinear.py` avisa con «⚠ REVISAR» y `python3 -I $SP/tiempos-mal.py` repasa todas las tomas en un segundo.
 - **Suelo que parpadea:** si pones un suelo propio en y = 0, coincide con el del motor y los dos se pelean. Súbelo a 0,004.
+- **Destellos:** nunca más de dos por segundo en toda la pantalla (cámaras de fotos, explosiones, parpadeos de luz). Hay personas fotosensibles. Tampoco un día y una noche que se alternan deprisa. `$SP/venv-whisper/bin/python $SP/destellos.py <reel.mp4>` lo mira.
 - **Órdenes que piden permiso:** nada de `rm` con comodines ni `rm -r`. Se quedan esperando a que alguien conteste y paran a todo el mundo (el 23-dic nos costó día y medio). Usa carpetas nuevas en vez de limpiar las viejas.
 - Para rehacer solo el sonido de un Reel ya montado (13 s en vez de 5 min): `flock $SP/tira.lock node $SP/pat/solo-audio.cjs <slug> <es|en>`, con la misma duración. `$SP/pat/tapa.py` dice en qué segundos los efectos tapan la voz.
 

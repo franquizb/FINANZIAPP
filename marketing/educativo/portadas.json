@@ -787,6 +787,16 @@
     "encuadre_y": 870,
     "zoom": 1
   },
+  "en-minus-sign": {
+    "titulo": "He had $92 quadrillion. Almost.",
+    "destacado": "$92 quadrillion",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 1500,
+    "encuadre_y": 900,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -834,6 +844,16 @@
     "serie": "pildora",
     "etiqueta": "Caso real",
     "fotograma_ms": 2300,
+    "encuadre_y": 440,
+    "zoom": 1
+  },
+  "es-manana-te-los-doy": {
+    "titulo": "Aún te deben 50 €",
+    "destacado": "50 €",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Cenas de Navidad",
+    "fotograma_ms": 60,
     "encuadre_y": 440,
     "zoom": 1
   }

@@ -51,6 +51,7 @@ python3 -m venv $SP/venv-whisper && $SP/venv-whisper/bin/pip install faster-whis
 | Comprobar que las citas de un encargo existen en las copias de las fuentes | `python3 -I $SP/audita-citas.py encargos/30-*.md` |
 | Buscar carteles que parpadean en un vídeo final (5 segundos por vídeo) | `$SP/venv-whisper/bin/python $SP/parpadeo.py out-reels/<slug>/es/reel.mp4` y, para verlos, `python3 -I $SP/parpadeo-hoja.py hoja.jpg <slug>@<segundo>` |
 | Buscar un desenfoque que se queda encendido | `python3 $SP/borroso.py out-reels/<slug>/es/reel.mp4`: avisa si dura más de 0,2 s; míralo, porque un fondo desenfocado vacío también salta |
+| Buscar más de dos destellos por segundo (personas fotosensibles) | `$SP/venv-whisper/bin/python $SP/destellos.py out-reels/<slug>/es/reel.mp4` |
 | Buscar tomas con los tiempos de las palabras apelotonados (subtítulo clavado, escena perdida) | `python3 -I $SP/tiempos-mal.py`. Desde el 25-dic, `alinear.py` se comprueba solo y repite |
 | Comprobar si una toma cambia de acento | `$SP/venv-whisper/bin/python $SP/eses.py tomas.json` compara las eses y el tono de todas las frases; si la dudosa cae entre las demás, está bien |
 | Transcribir el sonido de un vídeo | `$SP/venv-whisper/bin/python $SP/oye.py <vídeo> es` |
