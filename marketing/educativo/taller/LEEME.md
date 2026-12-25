@@ -3,6 +3,7 @@
 Copia de seguridad de la carpeta temporal de la sesión, que se borra con el contenedor. Si la sesión se pierde, con esto se retoma el trabajo.
 
 - `encargos/CALENDARIO.md`: qué sale cada día, qué está programado y qué falta por hacer. **Empieza por aquí.**
+- `encargos/PRODUCTOR.md` y `encargos/GUIONISTA.md`: las instrucciones comunes de quien monta y de quien escribe.
 - `encargos/<n>-<tema>.md`: el encargo cerrado de cada Reel (protagonista, gancho, voz, escenas, datos con su fuente).
 - `encargos/datos-1-enero.md`: qué cambia en el bolsillo el 1-ene-2027 en España y EE. UU., con la frase y la web oficial.
 - `BRIEF.md`: el manual del productor. Se le da a leer entero a cada agente.
@@ -39,10 +40,12 @@ python3 -m venv $SP/venv-whisper && $SP/venv-whisper/bin/pip install faster-whis
 | Control de calidad de un vídeo | `bash $SP/mi-qc.sh <slug> es` |
 | Transcribir | `$SP/venv-whisper/bin/python $SP/transcribir.py <archivo> es small` |
 | Oír las tomas limpias y compararlas con el guion (1 minuto) | `node $SP/tomas.cjs <slug> es \| grep '^@@' \| cut -c3- > t.json` y `$SP/venv-whisper/bin/python $SP/oir-tomas.py t.json es` |
-| Contar los créditos de voz que lleva cada Reel (no graba) | `node $SP/creditos.cjs [slug …]`: es el mínimo gastado, no ve las tomas repetidas |
+| Saber cuántos créditos de voz se han gastado de verdad (gratis) | `bash $SP/saldo.sh`: cada letra cuesta 0,4 créditos, no 1 |
+| Contar las letras de voz que lleva cada Reel (no graba) | `node $SP/creditos.cjs [slug …]`: es el mínimo gastado, no ve las tomas repetidas |
 | Guardar o recuperar las voces ya pagadas | `node taller/herramientas/voces.cjs guarda <slug> …` o `restaura` |
 | Buscar carteles que parpadean en un vídeo final (5 segundos por vídeo) | `$SP/venv-whisper/bin/python $SP/parpadeo.py out-reels/<slug>/es/reel.mp4` y, para verlos, `python3 -I $SP/parpadeo-hoja.py hoja.jpg <slug>@<segundo>` |
 | Buscar un desenfoque que se queda encendido | `python3 $SP/borroso.py out-reels/<slug>/es/reel.mp4`: avisa si dura más de 0,2 s; míralo, porque un fondo desenfocado vacío también salta |
+| Buscar tomas con los tiempos de las palabras apelotonados (subtítulo clavado, escena perdida) | `python3 -I $SP/tiempos-mal.py`. Desde el 25-dic, `alinear.py` se comprueba solo y repite |
 | Comprobar si una toma cambia de acento | `$SP/venv-whisper/bin/python $SP/eses.py tomas.json` compara las eses y el tono de todas las frases; si la dudosa cae entre las demás, está bien |
 | Transcribir el sonido de un vídeo | `$SP/venv-whisper/bin/python $SP/oye.py <vídeo> es` |
 | Rehacer solo el sonido de un vídeo ya montado (13 segundos) | `node $SP/solo-audio.cjs <slug> es`; `tapa.py` dice dónde los efectos tapan la voz |

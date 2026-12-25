@@ -2,7 +2,7 @@
 
 Horas UTC: ES 11:15 · EN 16:00, con --al-azar. ✅ = en la cola o publicado. 🎬 = terminado y revisado, falta programarlo.
 La cola de Instagram admite como mucho 6 días y 19 horas por delante: cada mañana se puede programar lo del día +6.
-Créditos de ElevenLabs: ≈5.500 (estimación, ≈560 por Reel) el 25-dic, antes de grabar enero. Los nueve de enero gastan ≈5.000.
+Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las estadísticas de uso). Un Reel de 560 letras cuesta unos 225. `bash $SP/saldo.sh` dice lo gastado de verdad.
 
 | Día | España | EE. UU. |
 |---|---|---|
@@ -17,20 +17,22 @@ Créditos de ElevenLabs: ≈5.500 (estimación, ≈560 por Reel) el 25-dic, ante
 | sáb 2 | es-patinete-enero 🎬 (programar el 27-dic) | **en-gold-dog** 🎬 revisado, historia real (programar el 27-dic) |
 | dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter 🎬 revisado (programar el 28-dic) |
 | lun 4 | es-rey-baltasar 🎬 revisado (programar el 29-dic) | **en-secretary-9m** 🎬 revisado, historia real (programar el 29-dic) |
-| mar 5 | es-alquiler-dos-anos 🎬 revisado (programar el 30-dic) | **en-bank-error** (encargo 28, por lanzar cuando quede hueco) |
-| mié 6 | es-no-tires-nino: ensayado y aprobado; faltan los números de ese día (antes de las 13:00 UTC; despertador puesto a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | libre (si quedan créditos: en-savers-match, encargo 24) |
-| jue 7 | es-una-persona 🎬 revisado (programar el 1-ene) | libre (si quedan créditos: en-bonus-22, encargo 17) |
+| mar 5 | es-alquiler-dos-anos 🎬 revisado (programar el 30-dic) | **en-bank-error** 🎬 revisado, historia real (programar el 30-dic) |
+| mié 6 | es-no-tires-nino: ensayado y aprobado; faltan los números de ese día (antes de las 13:00 UTC; despertador puesto a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | por decidir |
+| jue 7 | es-una-persona 🎬 revisado (programar el 1-ene) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- En marcha: M a60b86f4cdaaa6f5a (en-bank-error, sin voz; lo cortó el límite de uso a las 09:55 y sigue desde las 12:42 UTC).
+- En marcha desde las 12:57 UTC del 25-dic: dos GUIONISTAS (`encargos/GUIONISTA.md`), ab3a9db067948068a (EE. UU., encargos 30 a 39) y aee5b295c0eddca3c (España, encargos 40 a 49). Después: revisar los veinte, grabar todas las voces de una vez y montar de dos en dos.
 - Terminados: C, D, F, G, H, I, J, K afcc7a23e0f722f53, L a74058bb6d67db8da, N aae41370242afa902.
-- En marcha: encargo 28 (en-bank-error) con M desde las 09:35 UTC, sin voz. La voz (420 caracteres como mucho) se graba cuando el dueño diga cuántos créditos quedan o, si no, el 6-ene después del Niño.
+- M a60b86f4cdaaa6f5a también ha terminado (oro, secretaria y banco): es quien mejor hace las historias reales.
 
-**Créditos de ElevenLabs (25-dic, 09:10 UTC):** grabación CONGELADA. Se partía de ≈5.500 estimados; enero lleva 4.655 (contados con `datos/creditos.cjs`). Quedan ≈800, sin confirmar: la clave no deja consultarlo. Reservados 250-500 para los números del Niño.
+**Créditos de ElevenLabs (25-dic, 13:00 UTC):** gastados 11.171 de los 30.000 del mes; quedan unos 18.800, que dan para unas 47.000 letras (unos 80 Reels). Grabación ABIERTA. Lo que no se grabe antes de que el dueño cancele (9-10 de enero) se pierde: hay que grabar por adelantado las voces de enero y febrero.
 
 **Qué enseñan las cifras (25-dic, 07:23 UTC)**
 - es-decimo-compartido 51.863 · es-no-tires-decimo 8.739 (246 envíos) · es-trabajar-navidad 1.247 en 20 horas (6 envíos) · es-paquete-entregado 1.239 · es-gordo-hacienda 138.
 - en-lottery-ticket-tip **1.209** (la cuenta no pasaba de unas 130-300) · en-package-delivered 107, con un 62 % que pasa de largo.
+- **es-sobre-abuela (25-dic, 12:50 UTC): 1.247 en hora y media**, solo un 28,8 % pasa de largo (el mejor arranque hasta hoy) y 24 «me gusta». Un sobre que todos tienen en la mano ese mismo día.
+- Casi todos los Reels de España se paran en 1.200-1.270 reproducciones y unas 1.050-1.150 cuentas: parece el lote de prueba de Instagram. Solo lo pasa el que se ENVÍA (es-decimo-compartido, 223 envíos; es-no-tires-decimo, 246). Los demás tienen de 0 a 6.
 - España: con protagonista y cara, unas diez veces más que antes. EE. UU.: funciona la historia real con cifra enorme y giro; el consejo contado como consejo, no.
 
 Antes de publicar, volver a mirar:

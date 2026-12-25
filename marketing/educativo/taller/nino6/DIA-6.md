@@ -11,7 +11,7 @@ SP=/tmp/claude-0/s/026694574786/scratchpad      # la carpeta donde está nino6/
 
 1. Comprobar que nada ha cambiado, en cualquier noticia de esa semana: **reintegro 20 €, dos cifras 40 €, tres cifras y dos últimas del primero 100 €, cuatro cifras 350 €**, premios de 200.000, 75.000 y 25.000 €, y que se cobra **hasta el 6 de abril**. Si algo no coincide, para y avisa: el plazo y los 100 y 350 € van en la voz ya grabada.
 2. `bash $SP/nino6/fase-b.sh --ver` tiene que contestar «no hay numeros.json». Si contesta otra cosa, ve a «Si algo falla».
-3. Créditos de ElevenLabs: hacen falta **unos 250** (el 25 de diciembre quedaban unos 800, por estimación). Hasta que salgan los números, pon `SIN_GASTAR=1` delante de cualquier orden: impide grabar. Si faltan créditos, plan B (abajo): no hay que esperar a nadie.
+3. Créditos de ElevenLabs: hacen falta **unas 250 letras, que son 100 créditos** (0,4 por letra). El 25 de diciembre quedaban unos 18.800: compruébalo con `bash $SP/saldo.sh`. Hasta que salgan los números, pon `SIN_GASTAR=1` delante de cualquier orden: impide grabar. Si faltaran créditos, el plan B está más abajo.
 
 ## 1 · A las 11:00, los números (espera solo)
 

@@ -767,6 +767,16 @@
     "encuadre_y": 755,
     "zoom": 1
   },
+  "en-bank-error": {
+    "titulo": "The bank gave them $120,000 by mistake",
+    "destacado": "$120,000",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 1250,
+    "encuadre_y": 700,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",

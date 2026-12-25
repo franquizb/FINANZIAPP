@@ -16,7 +16,7 @@ Lo que tienen en común:
 
 **Cómo trabajar**
 - Los guiones vienen casi cerrados y con los hechos comprobados en la fuente oficial. Pule el ritmo para que suene natural; no cambies ninguna cifra, plazo ni condición. Haz las lecturas que pide cada encargo antes de grabar. Si un dato no cuadra, párate y dímelo con SendMessage a "main".
-- Voz de ElevenLabs (`VOZ_ELEVEN`): **desde el 25-dic no se graba NADA sin permiso del supervisor.** Quedan unos 800 créditos por estimación y están reservados para el sorteo del Niño (día 6). Trabaja con `--sin-voz` y pide permiso cuando el guion esté cerrado y las escenas vistas.
+- Voz de ElevenLabs (`VOZ_ELEVEN`): apunta a 560 letras por Reel, con 700 como tope. Cada letra cuesta 0,4 créditos. No regeneres una toma buena por un detalle que se arregle en el montaje. Si el encargo dice que la voz ya está grabada, no cambies ni una coma del texto: volvería a grabarse.
 - Para mirar o medir sin riesgo de gastar, pon `SIN_GASTAR=1` delante de la orden. Poner `HTTPS_PROXY` a una dirección muerta NO sirve: curl mira antes `https_proxy`. Así se perdieron 197 créditos el 25-dic.
 - Antes de pedir fotogramas, `node $SP/lint3d.cjs <slug> <es|en>` (desde ED): pasa todas las escenas en 4 segundos, sin navegador, y avisa de excepciones y NaN; con `--cajas=t1,t2` dice dónde cae cada objeto en pantalla.
 - Dos cerrojos: tiras de fotogramas y portadas con `flock $SP/tira.lock …`; montaje final con `flock $SP/render.lock node reel-rapido.cjs <slug> <es|en> --partes=3`. Mientras esperas, escribe el texto, el guion o la siguiente escena.
@@ -29,6 +29,7 @@ Lo que tienen en común:
 - **La clase «a» está reservada:** el motor hace aparecer poco a poco todo lo que lleve `class="a"`. No la uses para dar color a una palabra; ponle otro nombre.
 - **Fechas en los rótulos:** «antes del 31» deja fuera el 31. Lee el titular grande junto a la etiqueta de arriba y comprueba que no se contradicen.
 - **Subtítulos sobre papel blanco:** el subtítulo es claro. Si detrás hay un formulario, una carta o una pared clara, se pierde, sobre todo las palabras atenuadas que aún no se han dicho. Oscurece esa zona o baja el papel, y míralo en un fotograma grande.
+- **Tiempos de las palabras apelotonados:** después de grabar, mira que el subtítulo no se quede clavado ni una escena desaparezca. `alinear.py` avisa con «⚠ REVISAR» y `python3 -I $SP/tiempos-mal.py` repasa todas las tomas en un segundo.
 - **Órdenes que piden permiso:** nada de `rm` con comodines ni `rm -r`. Se quedan esperando a que alguien conteste y paran a todo el mundo (el 23-dic nos costó día y medio). Usa carpetas nuevas en vez de limpiar las viejas.
 - Para rehacer solo el sonido de un Reel ya montado (13 s en vez de 5 min): `flock $SP/tira.lock node $SP/pat/solo-audio.cjs <slug> <es|en>`, con la misma duración. `$SP/pat/tapa.py` dice en qué segundos los efectos tapan la voz.
 

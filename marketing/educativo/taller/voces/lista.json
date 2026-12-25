@@ -420,5 +420,37 @@
    "final": "02dde110edbf838e-p30-t100.wav",
    "texto": "Send this to whoever says they’ll invest when they make more."
   }
+ ],
+ "en-bank-error": [
+  {
+   "clave": "11c56a2be0968f2f",
+   "final": "11c56a2be0968f2f-p30-t100.wav",
+   "texto": "The bank puts a hundred twenty thousand dollars in your account. By mistake. Can you keep it?"
+  },
+  {
+   "clave": "599cba4ba1141eab",
+   "final": "599cba4ba1141eab-p30-t100.wav",
+   "texto": "A couple in Pennsylvania had eleven hundred bucks. Then a teller typed the wrong account number."
+  },
+  {
+   "clave": "0f84e5568ba32e3f",
+   "final": "0f84e5568ba32e3f-p30-t100.wav",
+   "texto": "Did they call the bank? Nope. They bought an SUV, a camper… and a race car."
+  },
+  {
+   "clave": "8b3afc839bf73e1a",
+   "final": "8b3afc839bf73e1a-p30-t100.wav",
+   "texto": "They got seven years’ probation. And a hundred seven thousand dollars to pay back."
+  },
+  {
+   "clave": "a4e7af6ce0e53917",
+   "final": "a4e7af6ce0e53917-p30-t100.wav",
+   "texto": "If it happens to you: don’t touch it. Call the bank."
+  },
+  {
+   "clave": "91882794265e3b9b",
+   "final": "91882794265e3b9b-p30-t100.wav",
+   "texto": "Send this to whoever would’ve bought the race car."
+  }
  ]
 }
