@@ -17,13 +17,13 @@ Créditos de ElevenLabs: ≈5.500 (estimación, ≈560 por Reel) el 25-dic, ante
 | sáb 2 | es-patinete-enero 🎬 (programar el 27-dic) | **en-gold-dog** 🎬 revisado, historia real (programar el 27-dic) |
 | dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter 🎬 revisado (programar el 28-dic) |
 | lun 4 | es-rey-baltasar 🎬 revisado (programar el 29-dic) | **en-secretary-9m** 🎬 revisado, historia real (programar el 29-dic) |
-| mar 5 | es-alquiler-dos-anos (L, encargo 22) | **en-bank-error** (encargo 28, por lanzar cuando quede hueco) |
+| mar 5 | es-alquiler-dos-anos 🎬 revisado (programar el 30-dic) | **en-bank-error** (encargo 28, por lanzar cuando quede hueco) |
 | mié 6 | es-no-tires-nino: ensayado y aprobado; faltan los números de ese día (antes de las 13:00 UTC; despertador puesto a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | libre (si quedan créditos: en-savers-match, encargo 24) |
 | jue 7 | es-una-persona 🎬 revisado (programar el 1-ene) | libre (si quedan créditos: en-bonus-22, encargo 17) |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- En marcha: L a74058bb6d67db8da (es-alquiler-dos-anos) · M a60b86f4cdaaa6f5a (en-bank-error, sin voz).
-- Terminados: C, D, F, G, H, I, J, K afcc7a23e0f722f53, N aae41370242afa902.
+- En marcha: M a60b86f4cdaaa6f5a (en-bank-error, sin voz; lo cortó el límite de uso a las 09:55 y sigue desde las 12:42 UTC).
+- Terminados: C, D, F, G, H, I, J, K afcc7a23e0f722f53, L a74058bb6d67db8da, N aae41370242afa902.
 - En marcha: encargo 28 (en-bank-error) con M desde las 09:35 UTC, sin voz. La voz (420 caracteres como mucho) se graba cuando el dueño diga cuántos créditos quedan o, si no, el 6-ene después del Niño.
 
 **Créditos de ElevenLabs (25-dic, 09:10 UTC):** grabación CONGELADA. Se partía de ≈5.500 estimados; enero lleva 4.655 (contados con `datos/creditos.cjs`). Quedan ≈800, sin confirmar: la clave no deja consultarlo. Reservados 250-500 para los números del Niño.

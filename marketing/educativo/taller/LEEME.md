@@ -42,6 +42,9 @@ python3 -m venv $SP/venv-whisper && $SP/venv-whisper/bin/pip install faster-whis
 | Contar los créditos de voz que lleva cada Reel (no graba) | `node $SP/creditos.cjs [slug …]`: es el mínimo gastado, no ve las tomas repetidas |
 | Guardar o recuperar las voces ya pagadas | `node taller/herramientas/voces.cjs guarda <slug> …` o `restaura` |
 | Buscar carteles que parpadean en un vídeo final (5 segundos por vídeo) | `$SP/venv-whisper/bin/python $SP/parpadeo.py out-reels/<slug>/es/reel.mp4` y, para verlos, `python3 -I $SP/parpadeo-hoja.py hoja.jpg <slug>@<segundo>` |
+| Buscar un desenfoque que se queda encendido | `python3 $SP/borroso.py out-reels/<slug>/es/reel.mp4`: avisa si dura más de 0,2 s; míralo, porque un fondo desenfocado vacío también salta |
+| Comprobar si una toma cambia de acento | `$SP/venv-whisper/bin/python $SP/eses.py tomas.json` compara las eses y el tono de todas las frases; si la dudosa cae entre las demás, está bien |
+| Transcribir el sonido de un vídeo | `$SP/venv-whisper/bin/python $SP/oye.py <vídeo> es` |
 | Rehacer solo el sonido de un vídeo ya montado (13 segundos) | `node $SP/solo-audio.cjs <slug> es`; `tapa.py` dice dónde los efectos tapan la voz |
 | Saber cuánto bajar cada efecto para que no tape la voz | `python3 -I $SP/ajusta-efectos.py out-reels/<slug>/es/.mezcla.json` da un factor por efecto |
 | Ver a qué segundo de su escena cae cada frase | `reel-rapido.cjs <slug> es --linea > linea.txt` y `python3 -I $SP/tiempos.py linea.txt` |
