@@ -15,6 +15,8 @@ const limpiar = (txt, etiquetas = false) => {
   const t = txt.replace(/\{\{([^|{}]*)\|([^{}]*)\}\}/g, '$2').replace(/§(\{\w*\})?/g, '').replace(/\*/g, '');
   return (etiquetas ? t : t.replace(/\[[^\]]*\]\s*/g, '')).replace(/\s+/g, ' ').trim();
 };
+// Dos textos que se leen igual aunque cambien las comillas, los apóstrofos o los puntos suspensivos («don't» y «don’t»).
+const igual = (t) => t.replace(/[’‘]/g, "'").replace(/[“”«»]/g, '"').replace(/…/g, '...').replace(/\s+/g, ' ').trim();
 // Envuelve PCM de 16 bits sin cabecera en un WAV.
 function aWav(pcm, sr) {
   const cab = Buffer.alloc(44);
@@ -37,8 +39,30 @@ function durWav(archivo) {
   throw new Error('WAV sin datos: ' + archivo);
 }
 
+// ElevenLabs deja a veces un «tic» pegado al final de la toma: tras un silencio, los primeros milisegundos de la frase
+// siguiente (previous_text / next_text). Se silencia sin cambiar la duración. Solo si toca el borde, dura menos de 0,09 s y
+// lleva delante al menos 0,05 s de silencio: una «t» o una «k» final no toca el borde. (Visto el 25-dic-2026 en 1 de cada 5 tomas.)
+function quitarTic(archivo) {
+  const b = fs.readFileSync(archivo);
+  if (b.readUInt16LE(22) !== 1 || b.readUInt16LE(34) !== 16) return false;
+  const sr = b.readUInt32LE(24);
+  let i = 12, ini = -1, tam = 0;
+  while (i < b.length - 8) { const id = b.toString('ascii', i, i + 4); tam = b.readUInt32LE(i + 4); if (id === 'data') { ini = i + 8; break; } i += 8 + tam + (tam % 2); }
+  if (ini < 0) return false;
+  const n = Math.floor(Math.min(tam, b.length - ini) / 2), v = Math.round(0.005 * sr), T = Math.floor(n / v);
+  const pico = (k) => { let m = 0; for (let j = n - (k + 1) * v; j < n - k * v; j++) m = Math.max(m, Math.abs(b.readInt16LE(ini + j * 2))); return m / 32768; };   // k = tramos de 5 ms desde el final
+  if (T < 40 || pico(0) < 0.02) return false;
+  let k = 0, q = 0;
+  while (k < T && k < 40) { q = pico(k) < 0.02 ? q + 1 : 0; k++; if (q * 0.005 >= 0.05) break; }
+  const largo = (k - q) * v;
+  if (q * 0.005 < 0.05 || largo / sr > 0.09) return false;
+  for (let j = n - largo - v; j < n; j++) b.writeInt16LE(0, ini + j * 2);
+  fs.writeFileSync(archivo, b); return true;
+}
+
 // Recorta el silencio de los bordes (deja 0,05 s delante y 0,12 s detrás). Idempotente.
 function recortar(archivo) {
+  quitarTic(archivo);
   const b = fs.readFileSync(archivo);
   if (b.readUInt16LE(22) !== 1 || b.readUInt16LE(34) !== 16) return;
   const sr = b.readUInt32LE(24);
@@ -141,7 +165,14 @@ async function sintetizar(frases, voz, cred) {
     const clave = crypto.createHash('sha1').update((eleven
       ? ['elevenlabs', voz.voiceId, voz.modelo || 'eleven_multilingual_v2', JSON.stringify(voz.ajustes || {}), txt]
       : [voz.modelo || '', voz.estilo || '', voz.nombre, voz.ritmo || 1, txt]).join('|')).digest('hex').slice(0, 16);
-    const archivo = path.join(CACHE, `${clave}.wav`);
+    let archivo = path.join(CACHE, `${clave}.wav`);
+    // Las voces de ElevenLabs se pagan: si la misma frase ya está grabada con otras comillas, se usa esa toma. (Desde el
+    // 25-dic-2026 hay voces grabadas por adelantado, antes de montar el Reel: taller/herramientas/graba-encargos.cjs.)
+    const alias = eleven ? path.join(CACHE, 'alias-' + crypto.createHash('sha1').update([voz.voiceId, voz.modelo || '', JSON.stringify(voz.ajustes || {}), igual(txt)].join('|')).digest('hex').slice(0, 16) + '.txt') : null;
+    if (alias && !fs.existsSync(archivo) && fs.existsSync(alias)) {
+      const otra = path.join(CACHE, fs.readFileSync(alias, 'utf8').trim() + '.wav');
+      if (fs.existsSync(otra)) archivo = otra;
+    }
     if (!fs.existsSync(archivo) && eleven && cred) {
       elevenlabs(txt, voz, idx > 0 ? limpiar(frases[idx - 1]) : '', idx < frases.length - 1 ? limpiar(frases[idx + 1]) : '', archivo);
       recortar(archivo);
@@ -182,6 +213,7 @@ async function sintetizar(frases, voz, cred) {
       }
     }
     if (fs.existsSync(archivo)) {
+      if (alias && !fs.existsSync(alias)) fs.writeFileSync(alias, path.basename(archivo, '.wav'));
       // Ritmo: pausas internas acortadas (voz.pausaMax) y un punto más de velocidad sin
       // cambiar el tono (voz.tempo, atempo). Se guarda aparte en la caché.
       let final = archivo;
@@ -206,4 +238,4 @@ async function sintetizar(frases, voz, cred) {
   return out;
 }
 
-module.exports = { sintetizar, limpiar, SR };
+module.exports = { sintetizar, limpiar, quitarTic, SR };

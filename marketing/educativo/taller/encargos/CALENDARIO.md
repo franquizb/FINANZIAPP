@@ -1,4 +1,4 @@
-# Calendario 25-dic a 8-ene (actualizado el 25-dic, 07:50 UTC)
+# Calendario 25-dic a 17-ene (actualizado el 25-dic, 13:50 UTC)
 
 Horas UTC: ES 11:15 · EN 16:00, con --al-azar. ✅ = en la cola o publicado. 🎬 = terminado y revisado, falta programarlo.
 La cola de Instagram admite como mucho 6 días y 19 horas por delante: cada mañana se puede programar lo del día +6.
@@ -18,11 +18,21 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter 🎬 revisado (programar el 28-dic) |
 | lun 4 | es-rey-baltasar 🎬 revisado (programar el 29-dic) | **en-secretary-9m** 🎬 revisado, historia real (programar el 29-dic) |
 | mar 5 | es-alquiler-dos-anos 🎬 revisado (programar el 30-dic) | **en-bank-error** 🎬 revisado, historia real (programar el 30-dic) |
-| mié 6 | es-no-tires-nino: ensayado y aprobado; faltan los números de ese día (antes de las 13:00 UTC; despertador puesto a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | por decidir |
-| jue 7 | es-una-persona 🎬 revisado (programar el 1-ene) | por decidir |
+| mié 6 | es-no-tires-nino: ensayado y aprobado; faltan los números de ese día (antes de las 13:00 UTC; despertador puesto a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | en-oily-pennies (encargo 30) |
+| jue 7 | es-una-persona 🎬 revisado (programar el 1-ene) | en-minus-sign (31) |
+| vie 8 | es-silla-vacia (40) | en-rigged-contest (32) |
+| sáb 9 | es-manana-te-los-doy (41) | en-grandpas-footstool (33) |
+| dom 10 | es-gordo-menos-uno (42) | en-first-class-for-life (34) |
+| lun 11 | es-ascensor-bajo (43) | en-bridge-for-sale (35) |
+| mar 12 | es-aeropuerto-10000 (44) | en-ugly-painting (36) |
+| mié 13 | es-500-pesetas (45) | en-three-pennies (37): mirar el 5-ene si hay guía del Tesoro o la Reserva Federal |
+| jue 14 | es-330-nominas (46; mejor el 28, día de nóminas) | en-soda-town (38) |
+| vie 15 | es-pan-7-euros (47): mirar la víspera el decreto de Castilla y León | en-yard-sale-bowl (39) |
+| sáb 16 | es-ecce-homo (48) | por decidir |
+| dom 17 | es-fianza-agujero (49; mejor el 30 o 31): mirar la víspera el interés legal, 3,25 % | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- En marcha desde las 12:57 UTC del 25-dic: dos GUIONISTAS (`encargos/GUIONISTA.md`), ab3a9db067948068a (EE. UU., encargos 30 a 39) y aee5b295c0eddca3c (España, encargos 40 a 49). Después: revisar los veinte, grabar todas las voces de una vez y montar de dos en dos.
+- Los dos guionistas han terminado: ab3a9db067948068a (EE. UU., encargos 30 a 39) y aee5b295c0eddca3c (España, 40 a 49). Los veinte están revisados, con las citas comprobadas por programa (`audita-citas.py`), y **sus voces, grabadas el 25-dic** (`voces-encargos.json`). Quien monte uno NO puede cambiar ni una coma de la voz. Falta montarlos, de dos en dos.
 - Terminados: C, D, F, G, H, I, J, K afcc7a23e0f722f53, L a74058bb6d67db8da, N aae41370242afa902.
 - M a60b86f4cdaaa6f5a también ha terminado (oro, secretaria y banco): es quien mejor hace las historias reales.
 

@@ -1,5 +1,6 @@
 // Copia de seguridad de las voces de ElevenLabs de los Reels sin publicar: se pagaron con créditos y no se pueden repetir gratis.
 //   node voces.cjs guarda <slug> …   cache-voz → taller/voces (FLAC, sin pérdida, y los tiempos por palabra)
+//   node voces.cjs guarda-encargos <voces-encargos.json>   las voces grabadas antes de montar el Reel
 //   node voces.cjs restaura          taller/voces → cache-voz, en otra máquina (no pisa lo que ya exista)
 // Nunca graba nada. Cuando un Reel ya está publicado, sus voces se pueden quitar de aquí.
 process.env.SIN_GASTAR = '1';
@@ -23,6 +24,12 @@ const flac = (a, b, ...o) => execFileSync('ffmpeg', ['-nostdin', '-y', '-logleve
       console.log(`@@${s}: ${L[s].length} tomas guardadas${falta ? `, ${falta} sin voz definitiva` : ''}`);
     }
     fs.writeFileSync(LISTA, JSON.stringify(L, null, 1) + '\n');
+  } else if (que === 'guarda-encargos') {   // las grabadas por adelantado: lee voces-encargos.json (la carpeta temporal) y lo guarda aquí también
+    const E = JSON.parse(fs.readFileSync(slugs[0], 'utf8')); let n = 0;
+    for (const k of Object.keys(E)) for (const x of E[k].frases) {
+      const base = path.basename(x.f), clave = base.slice(0, 16), d = path.join(DIR, clave + '.flac'); flac(path.join(CACHE, clave + '.wav'), d, '-c:a', 'flac', '-compression_level', '12'); x.f = base; n++;
+    }
+    fs.writeFileSync(path.join(DIR, 'encargos.json'), JSON.stringify(E, null, 1) + '\n'); console.log(`@@${n} tomas de ${Object.keys(E).length} encargos guardadas`);
   } else if (que === 'restaura') {
     fs.mkdirSync(CACHE, { recursive: true }); let n = 0;
     for (const f of fs.readdirSync(DIR)) {

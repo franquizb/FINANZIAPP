@@ -369,15 +369,6 @@
           "nota": "Programado en Instagram y Facebook · 28.8 s"
         },
         {
-          "fecha": "2026-12-26",
-          "hora": "11:11",
-          "tipo": "Reel",
-          "tema": "La hipoteca de antes de 2013: adelanta antes del 31 y ahorra en la renta",
-          "estado": "listo",
-          "slug": "es-hipoteca-2013",
-          "nota": "Programado en Instagram y Facebook · 37.9 s"
-        },
-        {
           "fecha": "2026-12-25",
           "hora": "11:16",
           "tipo": "Reel",
@@ -385,6 +376,15 @@
           "estado": "listo",
           "slug": "es-sobre-abuela",
           "nota": "Programado en Instagram y Facebook · 40.89 s"
+        },
+        {
+          "fecha": "2026-12-26",
+          "hora": "11:11",
+          "tipo": "Reel",
+          "tema": "La hipoteca de antes de 2013: adelanta antes del 31 y ahorra en la renta",
+          "estado": "listo",
+          "slug": "es-hipoteca-2013",
+          "nota": "Programado en Instagram y Facebook · 37.9 s"
         },
         {
           "fecha": "2026-12-27",
@@ -764,15 +764,6 @@
           "nota": "Programado en Instagram y Facebook · 30.8 s"
         },
         {
-          "fecha": "2026-12-25",
-          "hora": "14:27",
-          "tipo": "Reel",
-          "tema": "Working on Christmas? Your boss may owe you zero extra. Check these 4 places",
-          "estado": "listo",
-          "slug": "en-working-christmas",
-          "nota": "Programado en Instagram y Facebook · 30.06 s"
-        },
-        {
           "fecha": "2026-12-26",
           "hora": "16:01",
           "tipo": "Reel",
@@ -791,15 +782,6 @@
           "nota": "Programado en Instagram y Facebook · 31.33 s"
         },
         {
-          "fecha": "2026-12-27",
-          "hora": "16:17",
-          "tipo": "Reel",
-          "tema": "Your FSA money may expire on December 31: what to do today",
-          "estado": "listo",
-          "slug": "en-fsa-deadline",
-          "nota": "Programado en Instagram y Facebook · 30.63 s"
-        },
-        {
           "fecha": "2026-12-29",
           "hora": "16:33",
           "tipo": "Reel",
@@ -807,6 +789,15 @@
           "estado": "listo",
           "slug": "en-car-red-bow",
           "nota": "Programado en Instagram y Facebook · 30.17 s"
+        },
+        {
+          "fecha": "2026-12-27",
+          "hora": "16:17",
+          "tipo": "Reel",
+          "tema": "Your FSA money may expire on December 31: what to do today",
+          "estado": "listo",
+          "slug": "en-fsa-deadline",
+          "nota": "Programado en Instagram y Facebook · 30.63 s"
         },
         {
           "fecha": "2026-12-30",
@@ -825,6 +816,15 @@
           "estado": "listo",
           "slug": "en-min-wage-jan",
           "nota": "Programado en Instagram y Facebook · 34.77 s"
+        },
+        {
+          "fecha": "2026-12-25",
+          "hora": "14:27",
+          "tipo": "Reel",
+          "tema": "Working on Christmas? Your boss may owe you zero extra. Check these 4 places",
+          "estado": "listo",
+          "slug": "en-working-christmas",
+          "nota": "Programado en Instagram y Facebook · 30.06 s"
         }
       ],
       "pendientes": [
