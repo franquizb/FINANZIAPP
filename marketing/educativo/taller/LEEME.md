@@ -8,6 +8,9 @@ Copia de seguridad de la carpeta temporal de la sesión, que se borra con el con
 - `BRIEF.md`: el manual del productor. Se le da a leer entero a cada agente.
 - `herramientas/`: los guiones de apoyo.
 - `efectos/`: los programas que fabrican los efectos de sonido de cada Reel (`cache-voz/sfx-*.wav`), por si hay que volver a montarlo en otra máquina.
+- `voces/`: las voces de ElevenLabs de los Reels sin publicar, sin pérdida. Se pagaron con créditos; en otra máquina, `voces.cjs restaura` las devuelve a `cache-voz/` antes de montar nada.
+- `nino6/`: todo lo del Reel del sorteo del Niño para el 6 de enero. En otra máquina, cópialo a `$SP/nino6/` y sigue `DIA-6.md`.
+- **Freno de gasto:** con `SIN_GASTAR=1` delante de cualquier orden no se graba ninguna voz.
 
 ## Montar la carpeta temporal en una sesión nueva
 
@@ -36,6 +39,8 @@ python3 -m venv $SP/venv-whisper && $SP/venv-whisper/bin/pip install faster-whis
 | Control de calidad de un vídeo | `bash $SP/mi-qc.sh <slug> es` |
 | Transcribir | `$SP/venv-whisper/bin/python $SP/transcribir.py <archivo> es small` |
 | Oír las tomas limpias y compararlas con el guion (1 minuto) | `node $SP/tomas.cjs <slug> es \| grep '^@@' \| cut -c3- > t.json` y `$SP/venv-whisper/bin/python $SP/oir-tomas.py t.json es` |
+| Contar los créditos de voz que lleva cada Reel (no graba) | `node $SP/creditos.cjs [slug …]`: es el mínimo gastado, no ve las tomas repetidas |
+| Guardar o recuperar las voces ya pagadas | `node taller/herramientas/voces.cjs guarda <slug> …` o `restaura` |
 | Buscar carteles que parpadean en un vídeo final (5 segundos por vídeo) | `$SP/venv-whisper/bin/python $SP/parpadeo.py out-reels/<slug>/es/reel.mp4` y, para verlos, `python3 -I $SP/parpadeo-hoja.py hoja.jpg <slug>@<segundo>` |
 | Rehacer solo el sonido de un vídeo ya montado (13 segundos) | `node $SP/solo-audio.cjs <slug> es`; `tapa.py` dice dónde los efectos tapan la voz |
 | Saber cuánto bajar cada efecto para que no tape la voz | `python3 -I $SP/ajusta-efectos.py out-reels/<slug>/es/.mezcla.json` da un factor por efecto |

@@ -654,6 +654,15 @@
     "fotograma_ms": 2230,
     "encuadre_y": 660
   },
+  "en-ss-letter": {
+    "titulo": "Mom's $75 raise isn't $75",
+    "destacado": "isn't $75",
+    "color": "rojo",
+    "serie": "pildora",
+    "etiqueta": "Social Security",
+    "fotograma_ms": 2100,
+    "encuadre_y": 660
+  },
   "es-ayuda-hijo": {
     "titulo": "¿Tienes hijos? Hasta 115 € al mes",
     "destacado": "Hasta 115 €",
@@ -748,6 +757,16 @@
     "encuadre_y": 440,
     "zoom": 1
   },
+  "en-secretary-9m": {
+    "titulo": "The secretary who died with $9 million",
+    "destacado": "$9 million",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 950,
+    "encuadre_y": 690,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -756,6 +775,16 @@
     "etiqueta": "6 de enero",
     "fotograma_ms": 100,
     "encuadre_y": 480,
+    "zoom": 1
+  },
+  "es-una-persona": {
+    "titulo": "Te tiene que atender una persona",
+    "destacado": "una persona",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Ley nueva",
+    "fotograma_ms": 36150,
+    "encuadre_y": 690,
     "zoom": 1
   },
   "es-rey-baltasar": {

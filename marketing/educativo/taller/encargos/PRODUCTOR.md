@@ -16,7 +16,8 @@ Lo que tienen en común:
 
 **Cómo trabajar**
 - Los guiones vienen casi cerrados y con los hechos comprobados en la fuente oficial. Pule el ritmo para que suene natural; no cambies ninguna cifra, plazo ni condición. Haz las lecturas que pide cada encargo antes de grabar. Si un dato no cuadra, párate y dímelo con SendMessage a "main".
-- Voz de ElevenLabs (`VOZ_ELEVEN`): apunta a 550 caracteres por Reel, con **700 como tope** contando repeticiones: quedan unos 5.500 créditos para todo enero. No regeneres una toma buena por un detalle que se arregle en el montaje.
+- Voz de ElevenLabs (`VOZ_ELEVEN`): **desde el 25-dic no se graba NADA sin permiso del supervisor.** Quedan unos 800 créditos por estimación y están reservados para el sorteo del Niño (día 6). Trabaja con `--sin-voz` y pide permiso cuando el guion esté cerrado y las escenas vistas.
+- Para mirar o medir sin riesgo de gastar, pon `SIN_GASTAR=1` delante de la orden. Poner `HTTPS_PROXY` a una dirección muerta NO sirve: curl mira antes `https_proxy`. Así se perdieron 197 créditos el 25-dic.
 - Antes de pedir fotogramas, `node $SP/lint3d.cjs <slug> <es|en>` (desde ED): pasa todas las escenas en 4 segundos, sin navegador, y avisa de excepciones y NaN; con `--cajas=t1,t2` dice dónde cae cada objeto en pantalla.
 - Dos cerrojos: tiras de fotogramas y portadas con `flock $SP/tira.lock …`; montaje final con `flock $SP/render.lock node reel-rapido.cjs <slug> <es|en> --partes=3`. Mientras esperas, escribe el texto, el guion o la siguiente escena.
 - Reutiliza los mundos compartidos de `reels-voz/_*3d.js` (lee la cabecera de cada uno), pero no edites ninguno ni los archivos de otros productores: lo nuevo va en `reels-voz/_<tema>3d.js`.
@@ -27,6 +28,7 @@ Lo que tienen en común:
 - **Carteles que parpadean.** El motor funde la entrada de la capa 2D de cada escena, también con corte2d 'seco'. Si alargas un cartel, una tabla o un rótulo de una escena a la siguiente, se vuelve transparente 0,3 s justo cuando la gente hace la captura. Se arregla con `el.style.opacity = 1` al principio del `anim` de la escena que recibe. Compruébalo en el mp4 final: `$SP/venv-whisper/bin/python $SP/parpadeo.py <reel.mp4>` (5 s) da los segundos sospechosos y `python3 -I $SP/parpadeo-hoja.py <salida.jpg> slug@segundo …` te los enseña.
 - **La clase «a» está reservada:** el motor hace aparecer poco a poco todo lo que lleve `class="a"`. No la uses para dar color a una palabra; ponle otro nombre.
 - **Fechas en los rótulos:** «antes del 31» deja fuera el 31. Lee el titular grande junto a la etiqueta de arriba y comprueba que no se contradicen.
+- **Subtítulos sobre papel blanco:** el subtítulo es claro. Si detrás hay un formulario, una carta o una pared clara, se pierde, sobre todo las palabras atenuadas que aún no se han dicho. Oscurece esa zona o baja el papel, y míralo en un fotograma grande.
 - **Órdenes que piden permiso:** nada de `rm` con comodines ni `rm -r`. Se quedan esperando a que alguien conteste y paran a todo el mundo (el 23-dic nos costó día y medio). Usa carpetas nuevas en vez de limpiar las viejas.
 - Para rehacer solo el sonido de un Reel ya montado (13 s en vez de 5 min): `flock $SP/tira.lock node $SP/pat/solo-audio.cjs <slug> <es|en>`, con la misma duración. `$SP/pat/tapa.py` dice en qué segundos los efectos tapan la voz.
 

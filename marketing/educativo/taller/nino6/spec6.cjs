@@ -1,0 +1,8 @@
+// Saca SOLO la especificación de la mezcla (voz y efectos, con sus instantes) sin pintar fotogramas ni tocar out-reels/. Para pat/tapa.py.
+// Uso: SPEC_COPIA=<json> DESTINO=<carpeta> [MOT6=1] [SORTEO_PRUEBA=ejemplo] node spec6.cjs <slug> es --sin-voz     (MOT6=1: reparto de tiempos de motor6.cjs)
+const fs = require('fs'), path = require('path'), Module = require('module'), ED = '/home/user/finanziapp/marketing/educativo'; if (!process.env.DESTINO || !process.env.SPEC_COPIA) throw new Error('faltan DESTINO y SPEC_COPIA');
+let s = fs.readFileSync(path.join(ED, 'reel-rapido.cjs'), 'utf8'); const A = '  const NF = Math.round(L.total * FPS)', B = '  for (const s of [...segs, lista]) fs.rmSync(s, { force: true });', C = '// se compila como si estuviera'; for (const x of [A, B, C]) if (!s.includes(x)) throw new Error('no encuentro ' + x);
+s = s.slice(0, s.indexOf(A)) + s.slice(s.indexOf(B) + B.length); let p = '';
+if (process.env.MOT6) { const m6 = fs.readFileSync(path.join(__dirname, 'motor6.cjs'), 'utf8'), i = m6.indexOf('const parche = `') + 16, j = m6.indexOf('if (process.env.DESTINO)'); p = eval('`' + m6.slice(i, j) + '`'); }
+p += `cambia("path.join(__dirname, 'out-reels', reel.slug, lang)", "path.join(process.env.DESTINO, lang)");\ncambia("execFileSync('python3', [path.join(__dirname, 'mezcla.py'), spec]);", "fs.copyFileSync(spec, process.env.SPEC_COPIA); for (const f of [tmp, musica, spec]) fs.rmSync(f, { force: true }); console.log('spec:', process.env.SPEC_COPIA, L.total); process.exit(0);");\n`;
+s = s.replace(C, () => p + C); const m = new Module(path.join(ED, 'reel-rapido.cjs'), null); m.filename = path.join(ED, 'reel-rapido.cjs'); m.paths = Module._nodeModulePaths(ED); m._compile(s, m.filename);

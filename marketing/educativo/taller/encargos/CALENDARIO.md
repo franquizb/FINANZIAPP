@@ -13,18 +13,20 @@ Créditos de ElevenLabs: ≈5.500 (estimación, ≈560 por Reel) el 25-dic, ante
 | mar 29 | es-firma-decimo ✅ 11:48 (versión corregida, sin parpadeo) | en-car-red-bow ✅ 16:33 |
 | mié 30 | es-gasolina-31 ✅ 11:52 (solo vale ese día) | en-charity-1000 ✅ 16:14 |
 | jue 31 | es-uvas-dinero ✅ 11:16 (solo vale ese día) | en-min-wage-jan ✅ 16:12 |
-| vie 1 | es-ayuda-hijo 🎬 (programar el 26-dic) | en-new-year-baby (K, encargo 19) |
+| vie 1 | es-ayuda-hijo 🎬 (programar el 26-dic) | en-new-year-baby (K, encargo 19): revisado; falta que el subtítulo se lea sobre el formulario (16,4–21,5 s) |
 | sáb 2 | es-patinete-enero 🎬 (programar el 27-dic) | **en-gold-dog** (M, encargo 26, historia real) |
 | dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter (K, encargo 23) |
-| lun 4 | es-rey-baltasar (L, encargo 18) | **en-secretary-9m** (M, encargo 27, historia real) |
+| lun 4 | es-rey-baltasar 🎬 revisado (programar el 29-dic) | **en-secretary-9m** (M, encargo 27, historia real) |
 | mar 5 | es-alquiler-dos-anos (L, encargo 22) | **en-bank-error** (encargo 28, por lanzar cuando quede hueco) |
-| mié 6 | es-no-tires-nino (N, encargo 12; números ese día, publicar antes de las 13:00 UTC; instrucciones en SP/nino6/DIA-6.md) | libre (si quedan créditos: en-savers-match, encargo 24) |
+| mié 6 | es-no-tires-nino: ensayado y aprobado; faltan los números de ese día (antes de las 13:00 UTC; despertador puesto a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | libre (si quedan créditos: en-savers-match, encargo 24) |
 | jue 7 | es-una-persona (N, encargo 25) | libre (si quedan créditos: en-bonus-22, encargo 17) |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
 - En marcha desde el 25-dic a las 07:30 UTC: K afcc7a23e0f722f53 · L a74058bb6d67db8da · N aae41370242afa902 · M a60b86f4cdaaa6f5a.
 - Terminados: C, D, F, G, H, I, J.
-- Por lanzar: encargo 28 (al primero que acabe).
+- Por lanzar: encargo 28, sin voz (al primero que acabe). La voz (420 caracteres como mucho) se graba cuando el dueño diga cuántos créditos quedan o, si no, el 6-ene después del Niño.
+
+**Créditos de ElevenLabs (25-dic, 09:10 UTC):** grabación CONGELADA. Se partía de ≈5.500 estimados; enero lleva 4.655 (contados con `datos/creditos.cjs`). Quedan ≈800, sin confirmar: la clave no deja consultarlo. Reservados 250-500 para los números del Niño.
 
 **Qué enseñan las cifras (25-dic, 07:23 UTC)**
 - es-decimo-compartido 51.863 · es-no-tires-decimo 8.739 (246 envíos) · es-trabajar-navidad 1.247 en 20 horas (6 envíos) · es-paquete-entregado 1.239 · es-gordo-hacienda 138.
@@ -35,6 +37,7 @@ Antes de publicar, volver a mirar:
 - 29 y 30-dic: BOE, por si cambia el decreto de carburantes (es-gasolina-31).
 - 31-dic: que siga en vigor la cifra de 10.045 € (es-ayuda-hijo) y si se anuncian importes de 2027.
 - 1-ene: nota de la DGT, por si amplían el plazo (es-patinete-enero).
+- 5 y 6-ene: reglas del Niño en la prensa (20, 40, 100 y 350 €; se cobra hasta el 6 de abril).
 Antes del 9-10 de enero: avisar al dueño para que cancele ElevenLabs.
 Ideas descartadas: apuestas y el límite del 90 % (EE. UU.): el Congreso puede cambiarlo en días, y anima a hablar de juego. Medicaid y las 80 horas: depende del estado y asusta a quien no le toca.
 

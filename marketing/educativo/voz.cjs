@@ -123,7 +123,10 @@ function elevenlabs(texto, voz, prev, next, archivo) {
 // frases: textos del guion. voz: { nombre, idioma, modelo?, estilo?, ritmo?, tempo?, pausaMax? }
 // o, con ElevenLabs, { proveedor: 'elevenlabs', voiceId, modelo?, ajustes?, tempo?, pausaMax? }.
 // cred: { fbt, sa } o null (sin credencial no se sintetiza nada). Devuelve [{ archivo, dur, real }].
+// Con SIN_GASTAR=1 en el entorno no se graba nada, pase lo que pase: lo que falte sale en silencio (real: false).
+// Úsalo siempre que solo quieras mirar o medir. (Poner HTTPS_PROXY a una dirección muerta NO sirve: curl lee antes https_proxy.)
 async function sintetizar(frases, voz, cred) {
+  if (process.env.SIN_GASTAR) cred = null;
   fs.mkdirSync(CACHE, { recursive: true });
   const eleven = voz.proveedor === 'elevenlabs';
   let cliente = null;
