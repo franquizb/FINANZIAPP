@@ -38,9 +38,12 @@ if pico > 1e-4:
 
 # Envolvente de la música: 0,22 bajo la voz, 0,75 en silencio, con transiciones de ~0,35 s.
 ganancia = np.where(activa > 0, 0.22, 0.75)
+# Media móvil con sumas acumuladas: mismo resultado que np.convolve, pero al momento. np.convolve hacía
+# un millón y medio de productos con 4 hilos cada uno y, con varios montajes a la vez, tardaba minutos.
 k = int(0.35 * SR)
-ventana = np.ones(k) / k
-ganancia = np.convolve(np.pad(ganancia, (k, k), mode='edge'), ventana, mode='same')[k:-k]
+suma = np.concatenate([[0.0], np.cumsum(np.pad(ganancia, (k, k), mode='edge'))])
+h = k + (k - 1) // 2 + 1
+ganancia = (suma[h:h + n] - suma[h - k:h - k + n]) / k
 
 # Efectos de sonido: encima de todo, sin bajar la música.
 efectos = np.zeros(n)
