@@ -20,7 +20,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | mar 5 | es-alquiler-dos-anos 🎬 (programar el 30-dic) | **en-oily-pennies** 🎬 historia real (programar el 30-dic, o antes si el oro funciona) |
 | mié 6 | es-no-tires-nino: faltan los números de ese día (antes de las 13:00 UTC; despertador a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | en-minus-sign (31, lo monta M) |
 | jue 7 | es-una-persona 🎬 (programar el 1-ene; mirar antes en el BOE que no se haya aplazado el 28-dic) | en-rigged-contest (32) |
-| vie 8 | es-silla-vacia (40, lo monta L) | en-grandpas-footstool (33; vale cualquier día de enero) |
+| vie 8 | es-silla-vacia 🎬 revisado, historia real (programar el 1-ene) | en-grandpas-footstool (33; vale cualquier día de enero) |
 | sáb 9 | es-manana-te-los-doy (41, lo monta L) | en-first-class-for-life (34) |
 | dom 10 | es-gordo-menos-uno (42; pierde fuerza después del 15) | en-bridge-for-sale (35) |
 | lun 11 | es-ascensor-bajo (43) | en-ugly-painting (36) |
