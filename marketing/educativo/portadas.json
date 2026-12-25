@@ -764,7 +764,7 @@
     "serie": "pildora",
     "etiqueta": "True story",
     "fotograma_ms": 950,
-    "encuadre_y": 690,
+    "encuadre_y": 755,
     "zoom": 1
   },
   "es-no-tires-nino": {
@@ -795,6 +795,16 @@
     "etiqueta": "Caso real",
     "fotograma_ms": 2350,
     "encuadre_y": 470,
+    "zoom": 1
+  },
+  "es-alquiler-dos-anos": {
+    "titulo": "Quédate hasta 2 años más",
+    "destacado": "2 años más",
+    "color": "turq",
+    "serie": "pildora",
+    "etiqueta": "Alquiler",
+    "fotograma_ms": 60,
+    "encuadre_y": 440,
     "zoom": 1
   }
 }
