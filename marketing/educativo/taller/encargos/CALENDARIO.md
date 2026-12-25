@@ -9,7 +9,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | vie 25 | es-sobre-abuela ✅ publicado | en-working-christmas ✅ publicado |
 | sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ 16:01 · **en-gold-dog** ✅ 00:12 del 27 (19:12 de Nueva York), segundo del día |
 | dom 27 | es-jersey-feo ✅ 11:28 | en-fsa-deadline ✅ 16:17 |
-| lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) · **es-manana-te-los-doy** a las 19:30 UTC, segundo del día (L cambia las fechas del chat; programar en cuanto esté) | en-overtime-tt ✅ 16:16 |
+| lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) · **es-manana-te-los-doy** ✅ hacia las 19:30 UTC, segundo del día | en-overtime-tt ✅ 16:16 |
 | mar 29 | es-firma-decimo ✅ 11:48 | en-car-red-bow ✅ 16:33 |
 | mié 30 | es-gasolina-31 ✅ 11:52 (solo vale ese día) | en-charity-1000 ✅ 16:14 |
 | jue 31 | es-uvas-dinero ✅ 11:16 (solo vale ese día) | en-min-wage-jan ✅ 16:12 |
@@ -32,7 +32,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | dom 17 | es-fianza-agujero (49; mejor el 30 o 31; mirar la víspera el interés legal, 3,25 %) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- **En marcha:** M a60b86f4cdaaa6f5a (31). L a74058bb6d67db8da ha terminado 40 y 41 y cambia las fechas del 41.
+- **En marcha:** nadie. M a60b86f4cdaaa6f5a y L a74058bb6d67db8da han terminado los cuatro primeros (30, 31, 40 y 41).
 - **Mañana 26-dic, en la revisión de las 07:21:** lanzar a L con 42 y 43 y a M con 32 y 33. Dos productores a la vez, no más: con cuatro se llega al límite de uso del dueño.
 - **Segunda sesión del día, a prueba:** EE. UU., en-gold-dog el 26 a las 19:12 de Nueva York; España, es-manana-te-los-doy el 28 a las 20:30 de Madrid. Si funcionan mejor que las de mediodía, seguir así mientras haya vídeos.
 - Los dos guionistas han terminado: ab3a9db067948068a (EE. UU., encargos 30 a 39) y aee5b295c0eddca3c (España, 40 a 49). Los veinte están revisados, con las citas comprobadas por programa (`audita-citas.py`), y **sus voces, grabadas el 25-dic** (`voces-encargos.json`). Quien monte uno NO puede cambiar ni una coma de la voz. Falta montarlos, de dos en dos.

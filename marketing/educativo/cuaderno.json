@@ -396,15 +396,6 @@
           "nota": "Programado en Instagram y Facebook · 31.42 s"
         },
         {
-          "fecha": "2026-12-28",
-          "hora": "11:14",
-          "tipo": "Reel",
-          "tema": "Tres cosas de dinero que parecen inocentadas y son verdad",
-          "estado": "listo",
-          "slug": "es-inocentadas",
-          "nota": "Programado en Instagram y Facebook · 31.23 s"
-        },
-        {
           "fecha": "2026-12-29",
           "hora": "11:48",
           "tipo": "Reel",
@@ -439,6 +430,24 @@
           "estado": "listo",
           "slug": "es-ayuda-hijo",
           "nota": "Programado en Instagram y Facebook · 44.44 s"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hora": "11:14",
+          "tipo": "Reel",
+          "tema": "Tres cosas de dinero que parecen inocentadas y son verdad",
+          "estado": "listo",
+          "slug": "es-inocentadas",
+          "nota": "Programado en Instagram y Facebook · 31.23 s"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hora": "19:48",
+          "tipo": "Reel",
+          "tema": "«Sí, sí, mañana te los doy»: el mensaje que no debes borrar",
+          "estado": "listo",
+          "slug": "es-manana-te-los-doy",
+          "nota": "Programado en Instagram y Facebook · 33.9 s"
         }
       ],
       "pendientes": [
