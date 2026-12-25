@@ -1,4 +1,4 @@
-# Calendario 25-dic a 17-ene (actualizado el 25-dic, 13:50 UTC)
+# Calendario 25-dic a 17-ene (actualizado el 25-dic, 17:20 UTC)
 
 Horas UTC: ES 11:15 · EN 16:00, con --al-azar. ✅ = en la cola o publicado. 🎬 = terminado y revisado, falta programarlo.
 La cola de Instagram admite como mucho 6 días y 19 horas por delante: cada mañana se puede programar lo del día +6.
@@ -6,32 +6,33 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 
 | Día | España | EE. UU. |
 |---|---|---|
-| vie 25 | es-sobre-abuela ✅ 11:16 | en-working-christmas ✅ 14:27 |
-| sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ 16:01 |
+| vie 25 | es-sobre-abuela ✅ publicado | en-working-christmas ✅ publicado |
+| sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ 16:01 · **en-gold-dog** ✅ 00:12 del 27 (19:12 de Nueva York), segundo del día |
 | dom 27 | es-jersey-feo ✅ 11:28 | en-fsa-deadline ✅ 16:17 |
 | lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) | en-overtime-tt ✅ 16:16 |
-| mar 29 | es-firma-decimo ✅ 11:48 (versión corregida, sin parpadeo) | en-car-red-bow ✅ 16:33 |
+| mar 29 | es-firma-decimo ✅ 11:48 | en-car-red-bow ✅ 16:33 |
 | mié 30 | es-gasolina-31 ✅ 11:52 (solo vale ese día) | en-charity-1000 ✅ 16:14 |
 | jue 31 | es-uvas-dinero ✅ 11:16 (solo vale ese día) | en-min-wage-jan ✅ 16:12 |
-| vie 1 | es-ayuda-hijo 🎬 (programar el 26-dic) | en-new-year-baby 🎬 revisado (programar el 26-dic) |
-| sáb 2 | es-patinete-enero 🎬 (programar el 27-dic) | **en-gold-dog** 🎬 revisado, historia real (programar el 27-dic) |
-| dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter 🎬 revisado (programar el 28-dic) |
-| lun 4 | es-rey-baltasar 🎬 revisado (programar el 29-dic) | **en-secretary-9m** 🎬 revisado, historia real (programar el 29-dic) |
-| mar 5 | es-alquiler-dos-anos 🎬 revisado (programar el 30-dic) | **en-bank-error** 🎬 revisado, historia real (programar el 30-dic) |
-| mié 6 | es-no-tires-nino: ensayado y aprobado; faltan los números de ese día (antes de las 13:00 UTC; despertador puesto a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | en-oily-pennies (encargo 30) |
-| jue 7 | es-una-persona 🎬 revisado (programar el 1-ene) | en-minus-sign (31) |
-| vie 8 | es-silla-vacia (40) | en-rigged-contest (32) |
-| sáb 9 | es-manana-te-los-doy (41) | en-grandpas-footstool (33) |
-| dom 10 | es-gordo-menos-uno (42) | en-first-class-for-life (34) |
-| lun 11 | es-ascensor-bajo (43) | en-bridge-for-sale (35) |
-| mar 12 | es-aeropuerto-10000 (44) | en-ugly-painting (36) |
-| mié 13 | es-500-pesetas (45) | en-three-pennies (37): mirar el 5-ene si hay guía del Tesoro o la Reserva Federal |
-| jue 14 | es-330-nominas (46; mejor el 28, día de nóminas) | en-soda-town (38) |
-| vie 15 | es-pan-7-euros (47): mirar la víspera el decreto de Castilla y León | en-yard-sale-bowl (39) |
+| vie 1 ene | es-ayuda-hijo ✅ 11:13 | en-new-year-baby 🎬 (programar el 26-dic) |
+| sáb 2 | es-patinete-enero 🎬 (programar el 27-dic) | **en-secretary-9m** 🎬 historia real (programar el 27-dic) |
+| dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter 🎬 (programar el 28-dic) |
+| lun 4 | es-rey-baltasar 🎬 (programar el 29-dic) | **en-bank-error** 🎬 historia real (programar el 29-dic) |
+| mar 5 | es-alquiler-dos-anos 🎬 (programar el 30-dic) | en-oily-pennies (30, lo monta M) |
+| mié 6 | es-no-tires-nino: faltan los números de ese día (antes de las 13:00 UTC; despertador a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | en-minus-sign (31, lo monta M) |
+| jue 7 | es-una-persona 🎬 (programar el 1-ene; mirar antes en el BOE que no se haya aplazado el 28-dic) | en-rigged-contest (32) |
+| vie 8 | es-silla-vacia (40, lo monta L) | en-grandpas-footstool (33; vale cualquier día de enero) |
+| sáb 9 | es-manana-te-los-doy (41, lo monta L) | en-first-class-for-life (34) |
+| dom 10 | es-gordo-menos-uno (42; pierde fuerza después del 15) | en-bridge-for-sale (35) |
+| lun 11 | es-ascensor-bajo (43) | en-ugly-painting (36) |
+| mar 12 | es-aeropuerto-10000 (44; hasta el 20) | en-three-pennies (37; mirar el 5-ene si hay guía del Tesoro o la Reserva Federal) |
+| mié 13 | es-500-pesetas (45, comodín) | en-soda-town (38) |
+| jue 14 | es-330-nominas (46; mejor el 28, día de nóminas) | en-yard-sale-bowl (39) |
+| vie 15 | es-pan-7-euros (47; mirar la víspera el decreto de Castilla y León) | por decidir |
 | sáb 16 | es-ecce-homo (48) | por decidir |
-| dom 17 | es-fianza-agujero (49; mejor el 30 o 31): mirar la víspera el interés legal, 3,25 % | por decidir |
+| dom 17 | es-fianza-agujero (49; mejor el 30 o 31; mirar la víspera el interés legal, 3,25 %) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
+- **En marcha desde las 17:12 UTC del 25-dic:** M a60b86f4cdaaa6f5a (30 y 31) · L a74058bb6d67db8da (40 y 41).
 - Los dos guionistas han terminado: ab3a9db067948068a (EE. UU., encargos 30 a 39) y aee5b295c0eddca3c (España, 40 a 49). Los veinte están revisados, con las citas comprobadas por programa (`audita-citas.py`), y **sus voces, grabadas el 25-dic** (`voces-encargos.json`). Quien monte uno NO puede cambiar ni una coma de la voz. Falta montarlos, de dos en dos.
 - Terminados: C, D, F, G, H, I, J, K afcc7a23e0f722f53, L a74058bb6d67db8da, N aae41370242afa902.
 - M a60b86f4cdaaa6f5a también ha terminado (oro, secretaria y banco): es quien mejor hace las historias reales.
@@ -39,6 +40,8 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 **Créditos de ElevenLabs (25-dic, 13:00 UTC):** gastados 11.171 de los 30.000 del mes; quedan unos 18.800, que dan para unas 47.000 letras (unos 80 Reels). Grabación ABIERTA. Lo que no se grabe antes de que el dueño cancele (9-10 de enero) se pierde: hay que grabar por adelantado las voces de enero y febrero.
 
 **Qué enseñan las cifras (25-dic, 07:23 UTC)**
+- **EE. UU., 25-dic 17:10:** en-working-christmas (consejo) 123, como siempre; en-lottery-ticket-tip (historia real) 1.209. Por eso las historias reales se adelantan: en-gold-dog sale el 26 a las 19:12 de Nueva York. Si pasa de 1.000, repetir la segunda sesión del día con más historias.
+- es-sobre-abuela, 1.477 en seis horas (28 «me gusta», 1 envío).
 - es-decimo-compartido 51.863 · es-no-tires-decimo 8.739 (246 envíos) · es-trabajar-navidad 1.247 en 20 horas (6 envíos) · es-paquete-entregado 1.239 · es-gordo-hacienda 138.
 - en-lottery-ticket-tip **1.209** (la cuenta no pasaba de unas 130-300) · en-package-delivered 107, con un 62 % que pasa de largo.
 - **es-sobre-abuela (25-dic, 12:50 UTC): 1.247 en hora y media**, solo un 28,8 % pasa de largo (el mejor arranque hasta hoy) y 24 «me gusta». Un sobre que todos tienen en la mano ese mismo día.

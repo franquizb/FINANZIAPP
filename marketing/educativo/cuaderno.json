@@ -430,6 +430,15 @@
           "estado": "listo",
           "slug": "es-uvas-dinero",
           "nota": "Programado en Instagram y Facebook · 39.27 s"
+        },
+        {
+          "fecha": "2027-01-01",
+          "hora": "11:13",
+          "tipo": "Reel",
+          "tema": "La ayuda por hijo que no piden 7 de cada 10 familias",
+          "estado": "listo",
+          "slug": "es-ayuda-hijo",
+          "nota": "Programado en Instagram y Facebook · 44.44 s"
         }
       ],
       "pendientes": [
@@ -825,6 +834,15 @@
           "estado": "listo",
           "slug": "en-working-christmas",
           "nota": "Programado en Instagram y Facebook · 30.06 s"
+        },
+        {
+          "fecha": "2026-12-27",
+          "hora": "00:12",
+          "tipo": "Reel",
+          "tema": "They found $10 million walking the dog",
+          "estado": "listo",
+          "slug": "en-gold-dog",
+          "nota": "Programado en Instagram y Facebook · 37.24 s"
         }
       ],
       "pendientes": [
