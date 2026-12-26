@@ -24,7 +24,7 @@ Secundarios: la CUENTA, un tique larguísimo que intenta tapar una línea con el
 
 ## Voz definitiva (489 caracteres con espacios, 101 palabras, unos 33 s)
 0. «Fue a juicio por siete euros de pan. Y ganó.»
-1. «Siete amigos comen fuera, y en la cuenta salen siete euros de pan. Ni lo pidieron, ni lo tocaron, ni estaba en la carta.»
+1. «Siete personas comen fuera, y en la cuenta salen siete euros de pan. Ni lo pidieron, ni lo tocaron, ni estaba en la carta.»
 2. «Lo que no sabía el restaurante es que uno de los siete era abogado.»
 3. «Así que apunta: el pan se cobra si avisan del precio. Y si no lo has pedido, no te lo pueden colar. En Castilla y León, ni aunque te lo comas.»
 4. «¿Y el agua del grifo? Gratis. Por ley y en toda España.»

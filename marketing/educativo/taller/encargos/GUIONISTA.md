@@ -21,6 +21,7 @@ Completa: «Se lo mandaría a ___ porque ___». Tiene que salir una persona conc
 - Historia real: dos fuentes independientes, abiertas y leídas por ti. Guarda copia en `SP/fuentes/enero2/`. Si solo hay una, o si las fuentes se contradicen en lo importante, descártala.
 - Normas: siempre en la fuente oficial (BOE, IRS, DOL, código del estado…), con la frase copiada y la fecha en que la leíste. Comprueba que está en vigor en enero de 2027.
 - Muchas historias virales son falsas o están adornadas. Busca el desmentido antes de darla por buena.
+- **Cada palabra de la voz, en las fuentes.** Decimos «caso real»: si la noticia dice «siete comensales», la voz no puede decir «siete amigos» (hubo que regrabarlo el 26-dic). Repasa palabra por palabra: parentescos, edades, quién avisó a quién, qué se dijo.
 - Todas las cuentas, escritas (90.000 centavos = 900 $).
 - Webs que dan 403 a `curl`: usa el buscador o una copia y dilo.
 
@@ -42,7 +43,7 @@ Completa: «Se lo mandaría a ___ porque ___». Tiene que salir una persona conc
 - Fotograma 0: se entiende sin sonido y ya está pasando algo. La cifra o la frase clave, en grande, antes de 0,5 s.
 - Seis escenas, cada una con su chiste visual. Una pantalla para hacer captura solo si de verdad sirve para algo.
 - El último fotograma empalma con el primero.
-- Ya usados como protagonistas, no repitas: bolso, perro, móvil, sofá, bolsa de basura, caramelo, centralita, buzón, caja fuerte, bebé, uvas, patinete, bolígrafo, jersey, surtidor, décimo, sobre, billete, cubo de donativos, chapa con el nombre, coche con lazo, calculadora.
+- Ya usados como protagonistas, no repitas: bolso, perro, móvil, sofá, bolsa de basura, caramelo, centralita, buzón, caja fuerte, bebé, uvas, patinete, bolígrafo, jersey, surtidor, décimo, sobre, billete, cubo de donativos, chapa con el nombre, coche con lazo, calculadora, centavo, signo menos, sobre de concurso, reposapiés, pase dorado, puente, marco de cuadro, hucha, silla vacía, móvil del jefe, timbre, ascensor, torre de control, peseta con rulos, cesta del pan, tubo de pasta de dientes, tres centavos, lata de refresco, cuenco.
 
 ## Cada encargo, en su archivo, con estas partes
 Título · slug, cuenta y rótulo de arriba · prueba del envío · protagonista y chiste que crece · gancho segundo a segundo (0 a 3 s) · voz definitiva numerada, con el total de caracteres (cuéntalos con un programa) · escenas · datos con frase copiada, web y fecha · cuentas · qué va solo en el texto · qué NO se puede decir · fecha en que conviene publicarlo, si la tiene.

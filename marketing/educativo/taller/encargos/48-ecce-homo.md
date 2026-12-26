@@ -28,7 +28,7 @@ Secundarios: el gato de colores, que ya se queda así y está encantado; las ent
 1. «Borja, Zaragoza. Una vecina de ochenta y un años quiere arreglar un Cristo desconchado. Se ríe medio planeta… y luego va a verlo. A tres euros la entrada.»
 2. «¿Y el dinero? Ayuda a mayores que no llegan a pagar la residencia.»
 3. «Y eso que casi la mitad le tocaba a ella: si creas una imagen, tienes derechos, aunque la pared sea de otro. Y una parte la dejó para ellos.»
-4. «Y en esa residencia pasó sus últimos años.»
+4. «Y esa residencia fue su última casa.»
 5. «Mándaselo al manitas de tu casa. Al de “esto lo arreglo yo”.»
 
 Tono: empieza con retranca y se va poniendo tierno. La frase 4 va sola, despacio, con medio segundo de aire antes y después. En la 5 vuelve la sonrisa.

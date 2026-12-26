@@ -847,6 +847,16 @@
     "encuadre_y": 660,
     "zoom": 1
   },
+  "en-three-pennies": {
+    "titulo": "3 pennies sold for $800,000. Your jar?",
+    "destacado": "$800,000",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 3150,
+    "encuadre_y": 480,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -956,5 +966,15 @@
     "fotograma_ms": 4500,
     "encuadre_y": 440,
     "zoom": 1
+  },
+  "es-pan-7-euros": {
+    "titulo": "A juicio por 7 € de pan. Y ganó",
+    "destacado": "Y ganó",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Caso real",
+    "fotograma_ms": 34600,
+    "encuadre_y": 460,
+    "zoom": 1.16
   }
 }
