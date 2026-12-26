@@ -827,6 +827,16 @@
     "encuadre_y": 655,
     "zoom": 1
   },
+  "en-bridge-for-sale": {
+    "titulo": "This guy sold the Brooklyn Bridge for $50,000",
+    "destacado": "$50,000",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 2450,
+    "encuadre_y": 560,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -916,5 +926,15 @@
     "fotograma_ms": 500,
     "encuadre_y": 516,
     "zoom": 1.45
+  },
+  "es-500-pesetas": {
+    "titulo": "Te encuentras 500 €. ¿Te los quedas?",
+    "destacado": "500 €",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "La ley aún cuenta en pesetas",
+    "fotograma_ms": 2700,
+    "encuadre_y": 540,
+    "zoom": 1
   }
 }

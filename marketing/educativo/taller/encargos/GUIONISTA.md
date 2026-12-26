@@ -54,3 +54,5 @@ Guarda cada encargo en cuanto esté: el límite de uso puede cortarte en cualqui
 - Delante de cualquier orden que toque el estudio de vídeo, `SIN_GASTAR=1`. No grabes voz, no montes, no publiques, no hagas commit.
 - Ninguna orden que pida permiso (`rm` con comodines, `rm -r`): se queda esperando y para a todo el mundo.
 - Al terminar, SendMessage a "main" con 15 líneas como mucho: la lista ordenada de más a menos envíos esperados, con slug, frase del envío, caracteres de voz y tus dudas. Di qué temas has descartado y por qué.
+
+**Arranques que la voz se come (26-dic).** Una frase que empieza por «What the…» suena «With the…» (cinco de cinco oyentes a ciegas, y tres tomas no lo arreglaron). Empieza por una palabra con cuerpo: «Here's what the news missed», no «What the news missed». En español, cuidado con «Y ojo…» o «O sea…» detrás de un silencio largo.

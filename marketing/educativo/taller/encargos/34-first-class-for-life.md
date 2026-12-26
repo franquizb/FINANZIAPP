@@ -29,7 +29,7 @@ No es un anuncio de aviones: el pase es un perro fiel con alas.
 1. "So he flew. Ten thousand flights. Sometimes just to get a sandwich."
 2. "It cost the airline over a million a year. So one day, at the gate, they hand him a letter. It's over."
 3. "They said he booked seats nobody used. A judge sided with the airline. Lifetime means whatever the fine print says."
-4. "What the news missed: after his son died, he'd call the airline at midnight, just to have someone to talk to. Before hanging up, he'd book a flight."
+4. "Here's what the news missed: after his son died, he'd call the airline at midnight, just to have someone to talk to. Before hanging up, he'd book a flight."
 5. "Send this to whoever you'd call at midnight."
 
 ## Escenas
