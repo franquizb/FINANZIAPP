@@ -807,6 +807,16 @@
     "encuadre_y": 935,
     "zoom": 1
   },
+  "en-grandpas-footstool": {
+    "titulo": "Grandpa's footstool was hiding $43,170",
+    "destacado": "$43,170",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 2400,
+    "encuadre_y": 565,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -875,6 +885,16 @@
     "etiqueta": "Caso real",
     "fotograma_ms": 1755,
     "encuadre_y": 470,
+    "zoom": 1
+  },
+  "es-ascensor-bajo": {
+    "titulo": "¿El bajo paga el ascensor? Sí, sí y sí",
+    "destacado": "Sí, sí y sí",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Lo dice el Supremo",
+    "fotograma_ms": 100,
+    "encuadre_y": 430,
     "zoom": 1
   }
 }
