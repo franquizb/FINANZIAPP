@@ -32,7 +32,8 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | dom 17 | es-fianza-agujero 🎬 revisado (mejor el 30 o 31-ene, cuando se acaban los contratos; mirar antes el interés legal, 3,25 %. En febrero habría que cambiar el calendario de la pared) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- **En marcha desde las 17:50 UTC del 26-dic:** los dos guionistas con la tercera tanda (`encargos/SEMILLAS-3.md`): ab3a9db067948068a, EE. UU., encargos 50 a 59; aee5b295c0eddca3c, España, 60 a 69. Cuando entreguen: leer los veinte, `audita-citas.py`, grabar las voces con `AIRE=1 graba-encargos.cjs`, guardarlas (`voces.cjs guarda-encargos`) y montarlos de dos en dos con M y L.
+- **Tercera tanda, escrita, revisada y con la voz grabada el 26-dic a las 18:35 UTC** (encargos 50 a 69, 134 frases, oídas a ciegas y sin un solo fallo). Falta montarla, de dos en dos: M las de EE. UU., L las de España. Orden de montaje: 60, 62 y 50, 54 (las que más prometen y no tienen fecha); luego las que la tienen: 69 (12-feb), 53 (12 o 13-feb), 59 (15-feb), 61 (28-feb o 7-mar), 55 (4-mar), 64 (18-mar), 67 (20-mar), 57 (sábado de marzo o abril). Separar 61, 64 y 69 (herencias), 56 y 57 (vecinos), 66 y 46 (dinero por error).
+- **Cuarta tanda:** encargarla hacia el 30-dic con las cifras de la semana delante (`encargos/SEMILLAS-4.md`). Quedan unos 10.200 créditos: caben dos tandas más de veinte.
 - **Montados los 20 de la segunda tanda (30 a 49)** entre el 25 y el 26 de diciembre. M (a60b86f4cdaaa6f5a) y L (a74058bb6d67db8da) están libres.
 - Dos productores a la vez, no más: con cuatro se llega al límite de uso del dueño.
 - **Segunda sesión del día, a prueba:** EE. UU., en-gold-dog el 26 a las 19:12 de Nueva York; España, es-manana-te-los-doy el 28 a las 20:30 de Madrid. Si funcionan mejor que las de mediodía, seguir así mientras haya vídeos.
