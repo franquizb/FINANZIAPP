@@ -797,6 +797,16 @@
     "encuadre_y": 900,
     "zoom": 1
   },
+  "en-rigged-contest": {
+    "titulo": "Who mailed a hospital $1 million?",
+    "destacado": "$1 million",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 1950,
+    "encuadre_y": 935,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -855,6 +865,16 @@
     "etiqueta": "Cenas de Navidad",
     "fotograma_ms": 60,
     "encuadre_y": 440,
+    "zoom": 1
+  },
+  "es-gordo-menos-uno": {
+    "titulo": "Le tocó el Gordo a todo el pueblo, menos a uno",
+    "destacado": "menos a uno",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Caso real",
+    "fotograma_ms": 1767,
+    "encuadre_y": 470,
     "zoom": 1
   }
 }
