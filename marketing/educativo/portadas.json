@@ -817,6 +817,16 @@
     "encuadre_y": 565,
     "zoom": 1
   },
+  "en-first-class-for-life": {
+    "titulo": "He paid $250,000 to fly first class for life",
+    "destacado": "for life",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 13350,
+    "encuadre_y": 655,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -896,5 +906,15 @@
     "fotograma_ms": 100,
     "encuadre_y": 430,
     "zoom": 1
+  },
+  "es-aeropuerto-10000": {
+    "titulo": "Ofrecieron 10.000 € por un aeropuerto",
+    "destacado": "10.000 €",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Caso real",
+    "fotograma_ms": 500,
+    "encuadre_y": 516,
+    "zoom": 1.45
   }
 }
