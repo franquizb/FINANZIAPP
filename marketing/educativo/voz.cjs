@@ -118,7 +118,9 @@ function elevenlabs(texto, voz, prev, next, archivo) {
   const { execFileSync } = require('child_process');
   const mp3 = archivo.replace(/\.wav$/, '.eleven.mp3');
   const cuerpo = JSON.stringify({
-    text: texto, model_id: voz.modelo || 'eleven_multilingual_v2',
+    // Con AIRE=1 se le da un respiro antes de hablar: a veces arranca en el instante cero y se come la primera letra
+    // («What the news…» sonaba «With the news…»). El silencio lo quita luego recortar(). Cuesta 24 caracteres más.
+    text: (process.env.AIRE ? '<break time="0.3s" /> ' : '') + texto, model_id: voz.modelo || 'eleven_multilingual_v2',
     ...(prev ? { previous_text: prev } : {}), ...(next ? { next_text: next } : {}),
     voice_settings: { stability: 0.5, similarity_boost: 0.75, style: 0, use_speaker_boost: true, speed: 1, ...(voz.ajustes || {}) }
   });

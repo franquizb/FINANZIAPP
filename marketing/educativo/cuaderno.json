@@ -782,15 +782,6 @@
           "nota": "Programado en Instagram y Facebook · 30.8 s"
         },
         {
-          "fecha": "2026-12-26",
-          "hora": "16:01",
-          "tipo": "Reel",
-          "tema": "A state may be holding your money: how to check for free",
-          "estado": "listo",
-          "slug": "en-unclaimed-money",
-          "nota": "Programado en Instagram y Facebook · 33.66 s"
-        },
-        {
           "fecha": "2026-12-28",
           "hora": "16:16",
           "tipo": "Reel",
@@ -845,15 +836,6 @@
           "nota": "Programado en Instagram y Facebook · 30.06 s"
         },
         {
-          "fecha": "2026-12-27",
-          "hora": "00:12",
-          "tipo": "Reel",
-          "tema": "They found $10 million walking the dog",
-          "estado": "listo",
-          "slug": "en-gold-dog",
-          "nota": "Programado en Instagram y Facebook · 37.24 s"
-        },
-        {
           "fecha": "2027-01-01",
           "hora": "16:06",
           "tipo": "Reel",
@@ -861,6 +843,24 @@
           "estado": "listo",
           "slug": "en-new-year-baby",
           "nota": "Programado en Instagram y Facebook · 35.42 s"
+        },
+        {
+          "fecha": "2026-12-26",
+          "hora": "16:01",
+          "tipo": "Reel",
+          "tema": "A state may be holding your money: how to check for free",
+          "estado": "listo",
+          "slug": "en-unclaimed-money",
+          "nota": "Programado en Instagram y Facebook · 33.66 s"
+        },
+        {
+          "fecha": "2026-12-27",
+          "hora": "00:12",
+          "tipo": "Reel",
+          "tema": "They found $10 million walking the dog",
+          "estado": "listo",
+          "slug": "en-gold-dog",
+          "nota": "Programado en Instagram y Facebook · 37.24 s"
         }
       ],
       "pendientes": [

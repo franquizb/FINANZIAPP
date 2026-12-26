@@ -6,7 +6,7 @@
 #   "musica": null → sin música (la voz y los efectos solos; los huecos quedan en silencio digital).
 #   "fin" (opcional): el efecto se corta en seco en ese segundo (rampa de 4 ms para que no haga clic).
 #   "baja" (opcional): {"desde": s, "db": -3}: el efecto baja db dB a partir de ese segundo (rampa de 0,25 s).
-import json, sys, wave
+import json, os, sys, wave
 import numpy as np
 
 spec = json.load(open(sys.argv[1]))
@@ -63,7 +63,15 @@ musica = np.zeros(n)
 if spec.get('musica'):
     m = leer(spec['musica'])
     musica[:min(n, len(m))] = m[:n]
-mezcla = voz + musica * ganancia + efectos
+fondo = musica * ganancia + efectos
+# Despeje (26-dic-2026): mientras se habla, música y efectos se apartan solo en las frecuencias de la voz (despeje.py). Antes, los
+# efectos (y la música hecha a medida, que entra como un efecto) tapaban hasta la mitad de las palabras. DESPEJE=0 lo quita.
+aparta = os.environ.get('DESPEJE', '9,16')   # la voz, 9 dB por encima; el fondo baja como mucho 16
+if aparta != '0' and pico > 1e-4:
+    sys.dont_write_bytecode = True
+    from despeje import despeja
+    fondo, _ = despeja(voz, fondo, SR, *[float(q) for q in aparta.split(',')])
+mezcla = voz + fondo
 mezcla /= max(1.0, np.max(np.abs(mezcla)) / 0.95)
 pcm = (mezcla * 32767).astype(np.int16)
 with wave.open(spec['salida'], 'wb') as w:
