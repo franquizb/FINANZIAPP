@@ -23,7 +23,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | vie 8 | es-silla-vacia 🎬 revisado, historia real (programar el 1-ene) | **en-grandpas-footstool** 🎬 historia real (programar el 2-ene, o antes si el oro funciona) |
 | sáb 9 | es-500-pesetas 🎬 revisado, historia real y comodín (programar el 3-ene, o cualquier noche) | **en-first-class-for-life** 🎬 historia real (programar el 3-ene, o antes si el oro funciona) |
 | dom 10 | es-gordo-menos-uno 🎬 revisado, historia real (mejor el 30-dic a las 19:30 UTC, como segundo del día, si la noche del 28 funciona) | **en-bridge-for-sale** 🎬 historia real (programar el 4-ene) |
-| lun 11 | es-ascensor-bajo 🎬 revisado (programar el 4-ene; candidato a segunda sesión) | en-ugly-painting (36) |
+| lun 11 | es-ascensor-bajo 🎬 revisado (programar el 4-ene; candidato a segunda sesión) | **en-ugly-painting** 🎬 historia real (programar el 5-ene) |
 | mar 12 | es-aeropuerto-10000 🎬 revisado, historia real (programar el 5-ene; vale hasta el 20) | en-three-pennies (37; mirar el 5-ene si hay guía del Tesoro o la Reserva Federal) |
 | mié 13 | por decidir | en-soda-town (38) |
 | jue 14 | es-330-nominas 🎬 revisado, historia real (candidato a segundo del día el 30-dic, que también se cobra la nómina, si la noche del 28 funciona; si no, el 28-ene) | en-yard-sale-bowl (39) |
