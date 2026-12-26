@@ -1,7 +1,7 @@
 # Aparta la música y los efectos de la voz SOLO en las frecuencias en que se está hablando, y solo mientras se habla.
 # Los graves (golpes) y los brillos no se tocan. margen: dB que la voz queda por encima; tope: lo máximo que baja el fondo.
 import numpy as np
-def despeja(voz, fondo, SR=44100, margen=9.0, tope=16.0):
+def despeja(voz, fondo, SR=44100, margen=12.0, tope=20.0):
     N, H = 2048, 512; w = np.sqrt(np.hanning(N + 1)[:N]); n = len(voz); p = np.zeros(N)
     V = np.concatenate([p, voz, p]); F = np.concatenate([p, fondo, p]); T = (len(V) - N) // H + 1
     ix = np.arange(N)[None, :] + H * np.arange(T)[:, None]

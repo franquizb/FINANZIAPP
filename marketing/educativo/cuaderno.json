@@ -387,24 +387,6 @@
           "nota": "Programado en Instagram y Facebook · 37.9 s"
         },
         {
-          "fecha": "2026-12-27",
-          "hora": "11:28",
-          "tipo": "Reel",
-          "tema": "Vendes el jersey que te regalaron: ¿se entera Hacienda?",
-          "estado": "listo",
-          "slug": "es-jersey-feo",
-          "nota": "Programado en Instagram y Facebook · 31.42 s"
-        },
-        {
-          "fecha": "2026-12-29",
-          "hora": "11:48",
-          "tipo": "Reel",
-          "tema": "Este boli vale 50.250 €: la firma en el décimo que acabó en condena",
-          "estado": "listo",
-          "slug": "es-firma-decimo",
-          "nota": "Programado en Instagram y Facebook · 36.16 s"
-        },
-        {
           "fecha": "2026-12-30",
           "hora": "11:52",
           "tipo": "Reel",
@@ -432,6 +414,15 @@
           "nota": "Programado en Instagram y Facebook · 44.44 s"
         },
         {
+          "fecha": "2026-12-27",
+          "hora": "11:28",
+          "tipo": "Reel",
+          "tema": "Vendes el jersey que te regalaron: ¿se entera Hacienda?",
+          "estado": "listo",
+          "slug": "es-jersey-feo",
+          "nota": "Programado en Instagram y Facebook · 31.42 s"
+        },
+        {
           "fecha": "2026-12-28",
           "hora": "11:14",
           "tipo": "Reel",
@@ -448,6 +439,15 @@
           "estado": "listo",
           "slug": "es-manana-te-los-doy",
           "nota": "Programado en Instagram y Facebook · 33.9 s"
+        },
+        {
+          "fecha": "2026-12-29",
+          "hora": "11:48",
+          "tipo": "Reel",
+          "tema": "Este boli vale 50.250 €: la firma en el décimo que acabó en condena",
+          "estado": "listo",
+          "slug": "es-firma-decimo",
+          "nota": "Programado en Instagram y Facebook · 36.16 s"
         }
       ],
       "pendientes": [
@@ -782,15 +782,6 @@
           "nota": "Programado en Instagram y Facebook · 30.8 s"
         },
         {
-          "fecha": "2026-12-28",
-          "hora": "16:16",
-          "tipo": "Reel",
-          "tema": "Worked overtime? Look for TT",
-          "estado": "listo",
-          "slug": "en-overtime-tt",
-          "nota": "Programado en Instagram y Facebook · 31.33 s"
-        },
-        {
           "fecha": "2026-12-29",
           "hora": "16:33",
           "tipo": "Reel",
@@ -798,15 +789,6 @@
           "estado": "listo",
           "slug": "en-car-red-bow",
           "nota": "Programado en Instagram y Facebook · 30.17 s"
-        },
-        {
-          "fecha": "2026-12-27",
-          "hora": "16:17",
-          "tipo": "Reel",
-          "tema": "Your FSA money may expire on December 31: what to do today",
-          "estado": "listo",
-          "slug": "en-fsa-deadline",
-          "nota": "Programado en Instagram y Facebook · 30.63 s"
         },
         {
           "fecha": "2026-12-30",
@@ -861,6 +843,24 @@
           "estado": "listo",
           "slug": "en-gold-dog",
           "nota": "Programado en Instagram y Facebook · 37.24 s"
+        },
+        {
+          "fecha": "2026-12-27",
+          "hora": "16:17",
+          "tipo": "Reel",
+          "tema": "Your FSA money may expire on December 31: what to do today",
+          "estado": "listo",
+          "slug": "en-fsa-deadline",
+          "nota": "Programado en Instagram y Facebook · 30.63 s"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hora": "16:16",
+          "tipo": "Reel",
+          "tema": "Worked overtime? Look for TT",
+          "estado": "listo",
+          "slug": "en-overtime-tt",
+          "nota": "Programado en Instagram y Facebook · 31.33 s"
         }
       ],
       "pendientes": [

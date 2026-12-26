@@ -66,7 +66,7 @@ if spec.get('musica'):
 fondo = musica * ganancia + efectos
 # Despeje (26-dic-2026): mientras se habla, música y efectos se apartan solo en las frecuencias de la voz (despeje.py). Antes, los
 # efectos (y la música hecha a medida, que entra como un efecto) tapaban hasta la mitad de las palabras. DESPEJE=0 lo quita.
-aparta = os.environ.get('DESPEJE', '9,16')   # la voz, 9 dB por encima; el fondo baja como mucho 16
+aparta = os.environ.get('DESPEJE', '12,20')   # la voz, 12 dB por encima; el fondo baja como mucho 20
 if aparta != '0' and pico > 1e-4:
     sys.dont_write_bytecode = True
     from despeje import despeja
