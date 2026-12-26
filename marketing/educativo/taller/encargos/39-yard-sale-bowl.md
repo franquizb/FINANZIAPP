@@ -28,7 +28,7 @@ EL CUENCO: pequeño, de porcelana azul y blanca con flores, y más estirado que 
 1. "It was made for an emperor's court in China, six hundred years ago. Only seven are known to exist."
 2. "Can the seller get it back? In Arizona, somebody tried."
 3. "Two paintings, sixty bucks. They went for over a million. The sellers sued. And lost."
-4. "The court said: you set the price without checking. That's on you."
+4. "The court said: you set the price, and never had the art checked. That's on you."
 5. "So before your yard sale, email a photo to a big auction house. They'll look for free."
 6. "Send this to whoever keeps their keys in an old bowl."
 

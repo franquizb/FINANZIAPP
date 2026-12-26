@@ -26,10 +26,10 @@ LA BOTELLA: de refresco, regordeta, de cristal azul, chapa por sombrero y una ba
 
 ## Voz definitiva (558 caracteres, 96 palabras)
 0. "A tiny Florida town. Three hundred seventy-five million dollars. All in one soda stock."
-1. "In nineteen nineteen, the banker tells farmers and widows: buy this soda company. Never sell."
+1. "In nineteen nineteen, this soda goes public. The banker tells farmers and widows: buy it. They do. And they hang on."
 2. "They even put it in their wills: sell anything you want, just not the soda. Dozens of families got rich."
 3. "Now, the part nobody posts. Since nineteen twenty-six, most stocks did worse than Treasury bills. Just four percent made all the gains."
-4. "This town picked one of those. Most people don't."
+4. "This town picked one of those. Most stocks aren't."
 5. "Which soda? Put it in the comments."
 6. "Send this to whoever has everything in one stock."
 
