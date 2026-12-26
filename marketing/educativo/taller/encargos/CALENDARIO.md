@@ -26,7 +26,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | lun 11 | es-ascensor-bajo 🎬 revisado (programar el 4-ene; candidato a segunda sesión) | **en-ugly-painting** 🎬 historia real (programar el 5-ene) |
 | mar 12 | es-aeropuerto-10000 🎬 revisado, historia real (programar el 5-ene; vale hasta el 20) | **en-three-pennies** 🎬 historia real (mirar el 5-ene si hay guía del Tesoro o la Reserva Federal; programar el 6-ene) |
 | mié 13 | por decidir | **en-soda-town** 🎬 historia real (programar el 7-ene) |
-| jue 14 | es-330-nominas 🎬 revisado, historia real (candidato a segundo del día el 30-dic, que también se cobra la nómina, si la noche del 28 funciona; si no, el 28-ene) | en-yard-sale-bowl (39) |
+| jue 14 | es-330-nominas 🎬 revisado, historia real (candidato a segundo del día el 30-dic, que también se cobra la nómina, si la noche del 28 funciona; si no, el 28-ene) | **en-yard-sale-bowl** 🎬 historia real (programar el 8-ene) |
 | vie 15 | es-pan-7-euros 🎬 revisado, historia real (programar el 9-ene; mirar antes el decreto 12/2016 de Castilla y León) | por decidir |
 | sáb 16 | es-ecce-homo 🎬 revisado, historia real que emociona (programar el 10-ene) | por decidir |
 | dom 17 | es-fianza-agujero (49; mejor el 30 o 31; mirar la víspera el interés legal, 3,25 %) | por decidir |

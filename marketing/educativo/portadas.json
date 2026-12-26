@@ -867,6 +867,16 @@
     "encuadre_y": 600,
     "zoom": 1.15
   },
+  "en-yard-sale-bowl": {
+    "titulo": "Sold for $35. Worth $721,800",
+    "destacado": "$721,800",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 1420,
+    "encuadre_y": 835,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -995,6 +1005,16 @@
     "etiqueta": "Caso real",
     "fotograma_ms": 1000,
     "encuadre_y": 600,
+    "zoom": 1
+  },
+  "es-fianza-agujero": {
+    "titulo": "No tapes los agujeros. Fianza: 900 €",
+    "destacado": "900 €",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Regla nueva",
+    "fotograma_ms": 3000,
+    "encuadre_y": 440,
     "zoom": 1
   }
 }
