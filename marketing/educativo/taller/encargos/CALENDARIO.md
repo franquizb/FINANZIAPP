@@ -29,7 +29,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | jue 14 | es-330-nominas 🎬 revisado, historia real (candidato a segundo del día el 30-dic, que también se cobra la nómina, si la noche del 28 funciona; si no, el 28-ene) | **en-yard-sale-bowl** 🎬 historia real (programar el 8-ene) |
 | vie 15 | es-pan-7-euros 🎬 revisado, historia real (programar el 9-ene; mirar antes el decreto 12/2016 de Castilla y León) | por decidir |
 | sáb 16 | es-ecce-homo 🎬 revisado, historia real que emociona (programar el 10-ene) | por decidir |
-| dom 17 | es-fianza-agujero (49; mejor el 30 o 31; mirar la víspera el interés legal, 3,25 %) | por decidir |
+| dom 17 | es-fianza-agujero 🎬 revisado (mejor el 30 o 31-ene, cuando se acaban los contratos; mirar antes el interés legal, 3,25 %. En febrero habría que cambiar el calendario de la pared) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
 - **En marcha desde las 16:01 UTC del 26-dic:** M a60b86f4cdaaa6f5a (37; después, 38 y 39) · L a74058bb6d67db8da (48 y 49). Con eso acaba la tanda de voces grabadas: el 27-dic, encargar otra a los guionistas (20 más, sin fecha, que no caduquen) y grabarla antes del 9 de enero.
