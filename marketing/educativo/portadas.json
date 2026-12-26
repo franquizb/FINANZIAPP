@@ -986,5 +986,15 @@
     "fotograma_ms": 34600,
     "encuadre_y": 460,
     "zoom": 1.16
+  },
+  "es-ecce-homo": {
+    "titulo": "La “peor restauración”: +600.000 €",
+    "destacado": "+600.000 €",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Caso real",
+    "fotograma_ms": 1000,
+    "encuadre_y": 600,
+    "zoom": 1
   }
 }
