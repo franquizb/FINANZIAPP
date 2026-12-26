@@ -25,7 +25,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | dom 10 | es-gordo-menos-uno 🎬 revisado, historia real (mejor el 30-dic a las 19:30 UTC, como segundo del día, si la noche del 28 funciona) | **en-bridge-for-sale** 🎬 historia real (programar el 4-ene) |
 | lun 11 | es-ascensor-bajo 🎬 revisado (programar el 4-ene; candidato a segunda sesión) | **en-ugly-painting** 🎬 historia real (programar el 5-ene) |
 | mar 12 | es-aeropuerto-10000 🎬 revisado, historia real (programar el 5-ene; vale hasta el 20) | **en-three-pennies** 🎬 historia real (mirar el 5-ene si hay guía del Tesoro o la Reserva Federal; programar el 6-ene) |
-| mié 13 | por decidir | en-soda-town (38) |
+| mié 13 | por decidir | **en-soda-town** 🎬 historia real (programar el 7-ene) |
 | jue 14 | es-330-nominas 🎬 revisado, historia real (candidato a segundo del día el 30-dic, que también se cobra la nómina, si la noche del 28 funciona; si no, el 28-ene) | en-yard-sale-bowl (39) |
 | vie 15 | es-pan-7-euros 🎬 revisado, historia real (programar el 9-ene; mirar antes el decreto 12/2016 de Castilla y León) | por decidir |
 | sáb 16 | es-ecce-homo (48) | por decidir |

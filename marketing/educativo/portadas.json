@@ -857,6 +857,16 @@
     "encuadre_y": 480,
     "zoom": 1
   },
+  "en-soda-town": {
+    "titulo": "One soda stock. One tiny town. $375 million",
+    "destacado": "$375 million",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 1880,
+    "encuadre_y": 600,
+    "zoom": 1.15
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
