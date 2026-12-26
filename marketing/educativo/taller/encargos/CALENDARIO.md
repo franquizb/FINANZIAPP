@@ -32,7 +32,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | dom 17 | es-fianza-agujero (49; mejor el 30 o 31; mirar la víspera el interés legal, 3,25 %) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- **En marcha:** nadie. M y L han terminado 32, 33, 42 y 43. A las 12:35 UTC del 26-dic: M con 34 y 35, L con 44 y 45 (despertador puesto).
+- **En marcha desde las 12:36 UTC del 26-dic:** M a60b86f4cdaaa6f5a (34 y 35) · L a74058bb6d67db8da (44 y 45).
 - Dos productores a la vez, no más: con cuatro se llega al límite de uso del dueño.
 - **Segunda sesión del día, a prueba:** EE. UU., en-gold-dog el 26 a las 19:12 de Nueva York; España, es-manana-te-los-doy el 28 a las 20:30 de Madrid. Si funcionan mejor que las de mediodía, seguir así mientras haya vídeos.
 - Los dos guionistas han terminado: ab3a9db067948068a (EE. UU., encargos 30 a 39) y aee5b295c0eddca3c (España, 40 a 49). Los veinte están revisados, con las citas comprobadas por programa (`audita-citas.py`), y **sus voces, grabadas el 25-dic** (`voces-encargos.json`). Quien monte uno NO puede cambiar ni una coma de la voz. Falta montarlos, de dos en dos.
@@ -43,6 +43,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 
 **Qué enseñan las cifras (25-dic, 07:23 UTC)**
 - **EE. UU., 25-dic 17:10:** en-working-christmas (consejo) 123, como siempre; en-lottery-ticket-tip (historia real) 1.209. Por eso las historias reales se adelantan: en-gold-dog sale el 26 a las 19:12 de Nueva York. Si pasa de 1.000, repetir la segunda sesión del día con más historias.
+- **26-dic, 12:35:** es-hipoteca-2013, 224 en 80 minutos (45,5 % pasa de largo, 7,2 s de media): arranque flojo. La abuela llevaba 1.247 a la misma hora. Un tema que solo toca a una parte de la gente se reparte menos.
 - **26-dic, 07:22:** es-sobre-abuela 1.582 en 20 horas (29 «me gusta», 1 envío, 2 guardados): pasa un poco del lote de prueba, pero sin envíos se frena. en-working-christmas 128.
 - es-decimo-compartido 51.863 · es-no-tires-decimo 8.739 (246 envíos) · es-trabajar-navidad 1.247 en 20 horas (6 envíos) · es-paquete-entregado 1.239 · es-gordo-hacienda 138.
 - en-lottery-ticket-tip **1.209** (la cuenta no pasaba de unas 130-300) · en-package-delivered 107, con un 62 % que pasa de largo.
