@@ -387,6 +387,24 @@
           "nota": "Programado en Instagram y Facebook · 37.9 s"
         },
         {
+          "fecha": "2026-12-27",
+          "hora": "11:28",
+          "tipo": "Reel",
+          "tema": "Vendes el jersey que te regalaron: ¿se entera Hacienda?",
+          "estado": "listo",
+          "slug": "es-jersey-feo",
+          "nota": "Programado en Instagram y Facebook · 31.42 s"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hora": "19:48",
+          "tipo": "Reel",
+          "tema": "«Sí, sí, mañana te los doy»: el mensaje que no debes borrar",
+          "estado": "listo",
+          "slug": "es-manana-te-los-doy",
+          "nota": "Programado en Instagram y Facebook · 33.9 s"
+        },
+        {
           "fecha": "2026-12-30",
           "hora": "11:52",
           "tipo": "Reel",
@@ -405,24 +423,6 @@
           "nota": "Programado en Instagram y Facebook · 39.27 s"
         },
         {
-          "fecha": "2027-01-01",
-          "hora": "11:13",
-          "tipo": "Reel",
-          "tema": "La ayuda por hijo que no piden 7 de cada 10 familias",
-          "estado": "listo",
-          "slug": "es-ayuda-hijo",
-          "nota": "Programado en Instagram y Facebook · 44.44 s"
-        },
-        {
-          "fecha": "2026-12-27",
-          "hora": "11:28",
-          "tipo": "Reel",
-          "tema": "Vendes el jersey que te regalaron: ¿se entera Hacienda?",
-          "estado": "listo",
-          "slug": "es-jersey-feo",
-          "nota": "Programado en Instagram y Facebook · 31.42 s"
-        },
-        {
           "fecha": "2026-12-28",
           "hora": "11:14",
           "tipo": "Reel",
@@ -432,15 +432,6 @@
           "nota": "Programado en Instagram y Facebook · 31.23 s"
         },
         {
-          "fecha": "2026-12-28",
-          "hora": "19:48",
-          "tipo": "Reel",
-          "tema": "«Sí, sí, mañana te los doy»: el mensaje que no debes borrar",
-          "estado": "listo",
-          "slug": "es-manana-te-los-doy",
-          "nota": "Programado en Instagram y Facebook · 33.9 s"
-        },
-        {
           "fecha": "2026-12-29",
           "hora": "11:48",
           "tipo": "Reel",
@@ -448,6 +439,15 @@
           "estado": "listo",
           "slug": "es-firma-decimo",
           "nota": "Programado en Instagram y Facebook · 36.16 s"
+        },
+        {
+          "fecha": "2027-01-01",
+          "hora": "11:13",
+          "tipo": "Reel",
+          "tema": "La ayuda por hijo que no piden 7 de cada 10 familias",
+          "estado": "listo",
+          "slug": "es-ayuda-hijo",
+          "nota": "Programado en Instagram y Facebook · 44.44 s"
         }
       ],
       "pendientes": [
@@ -782,33 +782,6 @@
           "nota": "Programado en Instagram y Facebook · 30.8 s"
         },
         {
-          "fecha": "2026-12-29",
-          "hora": "16:33",
-          "tipo": "Reel",
-          "tema": "The car with the giant red bow",
-          "estado": "listo",
-          "slug": "en-car-red-bow",
-          "nota": "Programado en Instagram y Facebook · 30.17 s"
-        },
-        {
-          "fecha": "2026-12-30",
-          "hora": "16:14",
-          "tipo": "Reel",
-          "tema": "Gave to charity in 2026? You can deduct up to $1,000 without itemizing",
-          "estado": "listo",
-          "slug": "en-charity-1000",
-          "nota": "Programado en Instagram y Facebook · 30.96 s"
-        },
-        {
-          "fecha": "2026-12-31",
-          "hora": "16:12",
-          "tipo": "Reel",
-          "tema": "Minimum wage goes up in 16 states on January 1, 2027: the full list",
-          "estado": "listo",
-          "slug": "en-min-wage-jan",
-          "nota": "Programado en Instagram y Facebook · 34.77 s"
-        },
-        {
           "fecha": "2026-12-25",
           "hora": "14:27",
           "tipo": "Reel",
@@ -816,15 +789,6 @@
           "estado": "listo",
           "slug": "en-working-christmas",
           "nota": "Programado en Instagram y Facebook · 30.06 s"
-        },
-        {
-          "fecha": "2027-01-01",
-          "hora": "16:06",
-          "tipo": "Reel",
-          "tema": "The New Year’s baby can get $1,000. If someone asks.",
-          "estado": "listo",
-          "slug": "en-new-year-baby",
-          "nota": "Programado en Instagram y Facebook · 35.42 s"
         },
         {
           "fecha": "2026-12-26",
@@ -861,6 +825,42 @@
           "estado": "listo",
           "slug": "en-overtime-tt",
           "nota": "Programado en Instagram y Facebook · 31.33 s"
+        },
+        {
+          "fecha": "2026-12-29",
+          "hora": "16:33",
+          "tipo": "Reel",
+          "tema": "The car with the giant red bow",
+          "estado": "listo",
+          "slug": "en-car-red-bow",
+          "nota": "Programado en Instagram y Facebook · 30.17 s"
+        },
+        {
+          "fecha": "2026-12-31",
+          "hora": "16:12",
+          "tipo": "Reel",
+          "tema": "Minimum wage goes up in 16 states on January 1, 2027: the full list",
+          "estado": "listo",
+          "slug": "en-min-wage-jan",
+          "nota": "Programado en Instagram y Facebook · 34.77 s"
+        },
+        {
+          "fecha": "2027-01-01",
+          "hora": "16:06",
+          "tipo": "Reel",
+          "tema": "The New Year’s baby can get $1,000. If someone asks.",
+          "estado": "listo",
+          "slug": "en-new-year-baby",
+          "nota": "Programado en Instagram y Facebook · 35.42 s"
+        },
+        {
+          "fecha": "2026-12-30",
+          "hora": "16:14",
+          "tipo": "Reel",
+          "tema": "Gave to charity in 2026? You can deduct up to $1,000 without itemizing",
+          "estado": "listo",
+          "slug": "en-charity-1000",
+          "nota": "Programado en Instagram y Facebook · 30.96 s"
         }
       ],
       "pendientes": [
