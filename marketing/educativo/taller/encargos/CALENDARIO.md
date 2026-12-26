@@ -32,7 +32,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | dom 17 | es-fianza-agujero (49; mejor el 30 o 31; mirar la víspera el interés legal, 3,25 %) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- **En marcha desde las 07:23 UTC del 26-dic:** M a60b86f4cdaaa6f5a (32 y 33) · L a74058bb6d67db8da (42 y 43).
+- **En marcha:** nadie. M y L han terminado 32, 33, 42 y 43. A las 12:35 UTC del 26-dic: M con 34 y 35, L con 44 y 45 (despertador puesto).
 - Dos productores a la vez, no más: con cuatro se llega al límite de uso del dueño.
 - **Segunda sesión del día, a prueba:** EE. UU., en-gold-dog el 26 a las 19:12 de Nueva York; España, es-manana-te-los-doy el 28 a las 20:30 de Madrid. Si funcionan mejor que las de mediodía, seguir así mientras haya vídeos.
 - Los dos guionistas han terminado: ab3a9db067948068a (EE. UU., encargos 30 a 39) y aee5b295c0eddca3c (España, 40 a 49). Los veinte están revisados, con las citas comprobadas por programa (`audita-citas.py`), y **sus voces, grabadas el 25-dic** (`voces-encargos.json`). Quien monte uno NO puede cambiar ni una coma de la voz. Falta montarlos, de dos en dos.
