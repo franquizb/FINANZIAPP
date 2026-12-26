@@ -32,7 +32,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | dom 17 | es-fianza-agujero (49; mejor el 30 o 31; mirar la víspera el interés legal, 3,25 %) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- **En marcha desde las 12:36 UTC del 26-dic:** M a60b86f4cdaaa6f5a (34 y 35) · L a74058bb6d67db8da (44 y 45).
+- **En marcha desde las 14:25 UTC del 26-dic:** M a60b86f4cdaaa6f5a (36 y 37) · L a74058bb6d67db8da (46 y 47). Después: M 38 y 39, L 48 y 49, y con eso acaba la tanda de voces grabadas; toca encargar otra a los guionistas.
 - Dos productores a la vez, no más: con cuatro se llega al límite de uso del dueño.
 - **Segunda sesión del día, a prueba:** EE. UU., en-gold-dog el 26 a las 19:12 de Nueva York; España, es-manana-te-los-doy el 28 a las 20:30 de Madrid. Si funcionan mejor que las de mediodía, seguir así mientras haya vídeos.
 - Los dos guionistas han terminado: ab3a9db067948068a (EE. UU., encargos 30 a 39) y aee5b295c0eddca3c (España, 40 a 49). Los veinte están revisados, con las citas comprobadas por programa (`audita-citas.py`), y **sus voces, grabadas el 25-dic** (`voces-encargos.json`). Quien monte uno NO puede cambiar ni una coma de la voz. Falta montarlos, de dos en dos.
@@ -43,6 +43,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 
 **Qué enseñan las cifras (25-dic, 07:23 UTC)**
 - **EE. UU., 25-dic 17:10:** en-working-christmas (consejo) 123, como siempre; en-lottery-ticket-tip (historia real) 1.209. Por eso las historias reales se adelantan: en-gold-dog sale el 26 a las 19:12 de Nueva York. Si pasa de 1.000, repetir la segunda sesión del día con más historias.
+- **26-dic, 14:20, la voz tapada:** medida por primera vez la claridad de la voz en los 21 Reels publicados con voz (`tapada.py`). Del 8 al 14 de diciembre, 0,95-1,00 en los tres primeros segundos; desde el 22, con los efectos y la música a medida, 0,6-0,8. Donde el arranque se entiende peor, pasa de largo más gente: correlación de orden −0,80 en EE. UU. (9 Reels) y −0,41 en España (12). Son pocos y se mezclan con el tema, pero va en la misma dirección. Desde hoy el mezclador aparta el fondo de la voz; rehecho el sonido de los 33 Reels terminados y cambiados en la cola los 15 programados. A comparar: el «pasa de largo» de los que salgan desde hoy a las 16:00.
 - **26-dic, 12:35:** es-hipoteca-2013, 224 en 80 minutos (45,5 % pasa de largo, 7,2 s de media): arranque flojo. La abuela llevaba 1.247 a la misma hora. Un tema que solo toca a una parte de la gente se reparte menos.
 - **26-dic, 07:22:** es-sobre-abuela 1.582 en 20 horas (29 «me gusta», 1 envío, 2 guardados): pasa un poco del lote de prueba, pero sin envíos se frena. en-working-christmas 128.
 - es-decimo-compartido 51.863 · es-no-tires-decimo 8.739 (246 envíos) · es-trabajar-navidad 1.247 en 20 horas (6 envíos) · es-paquete-entregado 1.239 · es-gordo-hacienda 138.
