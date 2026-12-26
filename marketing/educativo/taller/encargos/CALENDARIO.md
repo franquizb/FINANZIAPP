@@ -22,7 +22,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | jue 7 | es-una-persona 🎬 (programar el 1-ene; mirar antes en el BOE que no se haya aplazado el 28-dic) | **en-rigged-contest** 🎬 historia real (programar el 1-ene, o antes si el oro funciona) |
 | vie 8 | es-silla-vacia 🎬 revisado, historia real (programar el 1-ene) | en-grandpas-footstool (33; vale cualquier día de enero) |
 | sáb 9 | es-500-pesetas (45, comodín) | en-first-class-for-life (34) |
-| dom 10 | es-gordo-menos-uno (42; pierde fuerza después del 15) | en-bridge-for-sale (35) |
+| dom 10 | es-gordo-menos-uno 🎬 revisado, historia real (mejor el 30-dic a las 19:30 UTC, como segundo del día, si la noche del 28 funciona) | en-bridge-for-sale (35) |
 | lun 11 | es-ascensor-bajo (43) | en-ugly-painting (36) |
 | mar 12 | es-aeropuerto-10000 (44; hasta el 20) | en-three-pennies (37; mirar el 5-ene si hay guía del Tesoro o la Reserva Federal) |
 | mié 13 | por decidir | en-soda-town (38) |
