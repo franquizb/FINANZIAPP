@@ -4,7 +4,7 @@
 set -u; SP=/tmp/claude-0/s/026694574786/scratchpad; R=/home/user/finanziapp; ED=$R/marketing/educativo; T=$ED/taller; S=$1; L=$2; X=$3; W=$4; P=$5; TIT=$6; VIEJO=$7; NUEVO=$8; DIA=$9; cd $ED; V=out-reels/$S/$L/reel.mp4
 lufs(){ ffmpeg -nostats -hide_banner -i $V -af ebur128 -f null - 2>&1 | sed -n '/Summary/,$p' | awk '/ I:/{print $2; exit}'; }
 A=$(lufs); if python3 -c "import sys;sys.exit(0 if abs(float('$A')+14)>0.4 else 1)"; then bash $SP/normalizar.sh $V >/dev/null; echo "volumen $A → $(lufs) LUFS"; else echo "volumen $A LUFS"; fi
-G=$(grep -rlE "sfx-$P-|['\"]$P-" $SP --include=*.py 2>/dev/null | grep -v "venv\|/p[0-9]\|/d[0-9]" | head -1); [ -n "$G" ] && cp "$G" $T/efectos/$P.py && echo "generador de sonidos: $G"
+G=$(grep -rlE "sfx-$P-|['\"]$P-" $SP --include=*.py 2>/dev/null | grep -v "venv\|/p[0-9]\|/d[0-9]" | sort -t/ -k9 -r | awk '/sfx/{print;f=1;exit} {u=u?u:$0} END{if(!f&&u)print u}'); [ -n "$G" ] && cp "$G" $T/efectos/$P.py && echo "generador de sonidos: $G"
 node --check reels-voz/$X.js && node --check reels-voz/$W.js && python3 -m json.tool portadas.json >/dev/null || { echo "✗ algo no pasa la comprobación"; exit 1; }
 python3 - "$VIEJO" "$NUEVO" <<'P' || exit 1
 import sys
