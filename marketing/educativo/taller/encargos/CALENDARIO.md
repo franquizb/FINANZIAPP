@@ -26,13 +26,13 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | lun 11 | es-ascensor-bajo 🎬 revisado (programar el 4-ene; candidato a segunda sesión) | en-three-pennies 🎬 (mirar el 5-ene si hay guía del Tesoro; programar el 5-ene) |
 | mar 12 | es-aeropuerto-10000 🎬 revisado, historia real (programar el 5-ene; vale hasta el 20) | de la tercera tanda (50, 54, 51 o 52) |
 | mié 13 | es-alquiler-dos-anos 🎬 (programar el 7-ene) | de la tercera tanda (50, 54, 51 o 52) |
-| jue 14 | es-330-nominas 🎬 revisado, historia real (el 30-dic a las 17:38 UTC, que también se cobra la nómina, si el segundo del 28 funciona; si no, el 28-ene) | de la tercera tanda (50, 54, 51 o 52) |
+| jue 14 | es-una-persona 🎬 (programar el 8-ene; mirar antes en el BOE que no se haya aplazado lo del 28-dic) · es-330-nominas 🎬 si no ha salido el 30-dic | de la tercera tanda (50, 54, 51 o 52) |
 | vie 15 | es-pan-7-euros 🎬 revisado, historia real (programar el 9-ene; mirar antes el decreto 12/2016 de Castilla y León) | por decidir |
 | sáb 16 | es-ecce-homo 🎬 revisado, historia real que emociona (programar el 10-ene) | por decidir |
 | dom 17 | es-fianza-agujero 🎬 revisado (mejor el 30 o 31-ene, cuando se acaban los contratos; mirar antes el interés legal, 3,25 %. En febrero habría que cambiar el calendario de la pared) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
-- **En marcha desde las 07:35 UTC del 27-dic:** M a60b86f4cdaaa6f5a (50 y 54) · L a74058bb6d67db8da (60 y 62).
+- **En marcha (27-dic, 09:30 UTC):** M a60b86f4cdaaa6f5a con el 54. L a74058bb6d67db8da ha terminado 60 y 62 y está libre. Sin prisa: hay vídeo hecho hasta mediados de enero; dos o tres al día bastan. Siguientes: L 63 y 68; M 51 y 52.
 - **Tercera tanda, escrita, revisada y con la voz grabada el 26-dic a las 18:35 UTC** (encargos 50 a 69, 134 frases, oídas a ciegas y sin un solo fallo). Falta montarla, de dos en dos: M las de EE. UU., L las de España. Orden de montaje: 60, 62 y 50, 54 (las que más prometen y no tienen fecha); luego las que la tienen: 69 (12-feb), 53 (12 o 13-feb), 59 (15-feb), 61 (28-feb o 7-mar), 55 (4-mar), 64 (18-mar), 67 (20-mar), 57 (sábado de marzo o abril). Separar 61, 64 y 69 (herencias), 56 y 57 (vecinos), 66 y 46 (dinero por error).
 - **Cuarta tanda:** encargarla hacia el 30-dic con las cifras de la semana delante (`encargos/SEMILLAS-4.md`). Quedan unos 10.200 créditos: caben dos tandas más de veinte.
 - **Montados los 20 de la segunda tanda (30 a 49)** entre el 25 y el 26 de diciembre. M (a60b86f4cdaaa6f5a) y L (a74058bb6d67db8da) están libres.
