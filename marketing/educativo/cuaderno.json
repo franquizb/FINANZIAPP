@@ -863,15 +863,6 @@
           "nota": "Programado en Instagram y Facebook · 31.61 s"
         },
         {
-          "fecha": "2026-12-28",
-          "hora": "16:16",
-          "tipo": "Reel",
-          "tema": "Her electric bill: $284,460,000,000",
-          "estado": "listo",
-          "slug": "en-284-billion-bill",
-          "nota": "Programado en Instagram y Facebook · 38.53 s"
-        },
-        {
           "fecha": "2026-12-30",
           "hora": "16:14",
           "tipo": "Reel",
@@ -879,6 +870,15 @@
           "estado": "listo",
           "slug": "en-bank-error",
           "nota": "Programado en Instagram y Facebook · 27.31 s"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hora": "16:16",
+          "tipo": "Reel",
+          "tema": "Her electric bill: $284,460,000,000",
+          "estado": "listo",
+          "slug": "en-284-billion-bill",
+          "nota": "Programado en Instagram y Facebook · 38.53 s"
         }
       ],
       "pendientes": [

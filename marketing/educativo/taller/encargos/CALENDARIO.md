@@ -27,7 +27,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | mar 12 | es-aeropuerto-10000 🎬 revisado, historia real (programar el 5-ene; vale hasta el 20) | de la tercera tanda (50, 54, 51 o 52) |
 | mié 13 | es-alquiler-dos-anos 🎬 (programar el 7-ene) | de la tercera tanda (50, 54, 51 o 52) |
 | jue 14 | es-una-persona 🎬 (programar el 8-ene; mirar antes en el BOE que no se haya aplazado lo del 28-dic) · es-330-nominas 🎬 si no ha salido el 30-dic | de la tercera tanda (50, 54, 51 o 52) |
-| vie 15 | es-pan-7-euros 🎬 revisado, historia real (programar el 9-ene; mirar antes el decreto 12/2016 de Castilla y León) | por decidir |
+| vie 15 | es-pan-7-euros 🎬 revisado, historia real (programar el 9-ene; mirar antes el decreto 12/2016 de Castilla y León) | en-ss-letter 🎬 (consejo; las cartas de la Seguridad Social llegan en enero) o una de la tercera tanda |
 | sáb 16 | es-ecce-homo 🎬 revisado, historia real que emociona (programar el 10-ene) | por decidir |
 | dom 17 | es-fianza-agujero 🎬 revisado (mejor el 30 o 31-ene, cuando se acaban los contratos; mirar antes el interés legal, 3,25 %. En febrero habría que cambiar el calendario de la pared) | por decidir |
 
