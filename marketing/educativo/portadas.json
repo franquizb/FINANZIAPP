@@ -887,6 +887,16 @@
     "encuadre_y": 450,
     "zoom": 1
   },
+  "en-banana-man": {
+    "titulo": "He sold the $6.2 million banana",
+    "destacado": "$6.2 million",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "True story",
+    "fotograma_ms": 960,
+    "encuadre_y": 440,
+    "zoom": 1
+  },
   "es-no-tires-nino": {
     "titulo": "No tires tu décimo del Niño",
     "destacado": "No tires",
@@ -1036,5 +1046,15 @@
     "fotograma_ms": 15700,
     "encuadre_y": 440,
     "zoom": 1.16
+  },
+  "es-grupo-del-trabajo": {
+    "titulo": "Volver a meterla en el grupo: 70.000 € de multa",
+    "destacado": "70.000 € de multa",
+    "color": "ambar",
+    "serie": "pildora",
+    "etiqueta": "Grupo del trabajo",
+    "fotograma_ms": 37500,
+    "encuadre_y": 420,
+    "zoom": 1
   }
 }

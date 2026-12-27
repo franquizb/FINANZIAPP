@@ -19,7 +19,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | lun 4 | es-rey-baltasar 🎬 (programar el 29-dic) | **en-rigged-contest** 🎬 historia real (programar el 29-dic) |
 | mar 5 | es-nino-uno-de-tres 🎬 (programar el 30-dic: víspera del sorteo) | **en-first-class-for-life** 🎬 historia real (programar el 30-dic) |
 | mié 6 | es-no-tires-nino: faltan los números de ese día (antes de las 13:00 UTC; despertador a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | **en-minus-sign** 🎬 historia real (programar el 31-dic, o antes si el oro funciona) |
-| jue 7 | es-una-persona 🎬 (programar el 1-ene; mirar antes en el BOE que no se haya aplazado el 28-dic) | **en-bridge-for-sale** 🎬 historia real (programar el 1-ene) |
+| jue 7 | **es-grupo-del-trabajo** 🎬 historia real (programar el 1-ene: vuelta al trabajo) | **en-bridge-for-sale** 🎬 historia real (programar el 1-ene) |
 | vie 8 | es-silla-vacia 🎬 revisado, historia real (programar el 1-ene) | **en-ugly-painting** 🎬 historia real (programar el 2-ene) |
 | sáb 9 | es-500-pesetas 🎬 revisado, historia real y comodín (programar el 3-ene, o cualquier noche) | **en-yard-sale-bowl** 🎬 historia real (programar el 3-ene) |
 | dom 10 | es-gordo-menos-uno 🎬 revisado, historia real (mejor el 29-dic a las 17:38 UTC, como segundo del día, si el del 28 funciona) | **en-soda-town** 🎬 historia real (programar el 4-ene) |
