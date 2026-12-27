@@ -231,5 +231,5 @@ const pildoras = { 'en-yard-sale-bowl': pildora3d({ slug: 'en-yard-sale-bowl', c
   T: { en: { titulo: 'Sold for $35. Worth $721,800', guion: GUION } },
   fijo: () => '<div class="hud i fmt">TRUE STORY</div><div class="hud d"><i></i><span id="reloj">00:00</span></div>',
   cssExtra: CSS, scriptExtra: 'const SIN_TABLERO = 1, PI3 = Math.PI;\n' + PAQ.SCRIPT + '\n' + FAM.SCRIPT + '\n' + VIV.SCRIPT + '\n' + GEM.SCRIPT + '\n' + CAR.SCRIPT + '\n' + BOW.SCRIPT + '\n' + COMUN + '\nconst ' + [['E0', E0], ['E1', E1], ['E2', E2], ['E3', E3], ['E4', E4], ["E5", E5], ["E6", E6]].map(([n, f]) => `${n} = ${f.toString()}`).join(',\n') + ';',
-  escenas: ESCENAS, tres: TRES, golpes, cola: 1.98, corte2d: 'seco', sonidos: { escena: null }, inicio: 0.52, pausas: { 0: { dur: 0.52 }, 2: { dur: 3.05 }, 6: { dur: 4.3 } }, texto: { en: TEXTO } }) };
+  escenas: ESCENAS, tres: TRES, golpes, cola: 1.98, corte2d: 'seco', sonidos: { escena: null }, musica: false, inicio: 0.52, pausas: { 0: { dur: 0.52 }, 2: { dur: 3.05 }, 6: { dur: 4.3 } }, texto: { en: TEXTO } }) };
 module.exports = { pildoras, GUION, PALABRAS };

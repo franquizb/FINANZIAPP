@@ -233,5 +233,5 @@ const pildoras = { 'en-bridge-for-sale': pildora3d({ slug: 'en-bridge-for-sale',
   T: { en: { titulo: 'He sold the Brooklyn Bridge', guion: GUION } },
   fijo: () => '<div class="hud i fmt">TRUE STORY</div><div class="hud d"><i></i><span id="reloj">00:00</span></div>',
   cssExtra: CSS, scriptExtra: 'const SIN_TABLERO = 1, PI3 = Math.PI;\n' + PAQ.SCRIPT + '\n' + FAM.SCRIPT + '\n' + VIV.SCRIPT + '\n' + GEM.SCRIPT + '\n' + CAR.SCRIPT + '\n' + BRI.SCRIPT + '\n' + COMUN + '\nconst ' + [['E0', E0], ['E1', E1], ['E2', E2], ['E3', E3], ['E4', E4], ["E5", E5]].map(([n, f]) => `${n} = ${f.toString()}`).join(',\n') + ';',
-  escenas: ESCENAS, tres: TRES, golpes, cola: 2.3, corte2d: 'seco', sonidos: { escena: null }, pausas: { 2: { dur: 1.1 }, 3: { dur: 1.85 }, 4: { dur: 1.1 } }, texto: { en: TEXTO } }) };
+  escenas: ESCENAS, tres: TRES, golpes, cola: 2.3, corte2d: 'seco', sonidos: { escena: null }, musica: false, pausas: { 2: { dur: 1.1 }, 3: { dur: 1.85 }, 4: { dur: 1.1 } }, texto: { en: TEXTO } }) };
 module.exports = { pildoras, GUION, PALABRAS };

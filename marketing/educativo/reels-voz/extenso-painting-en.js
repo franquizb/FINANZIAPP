@@ -241,5 +241,5 @@ const pildoras = { 'en-ugly-painting': pildora3d({ slug: 'en-ugly-painting', cue
   T: { en: { titulo: 'Two million dollars behind an ugly painting', guion: GUION } },
   fijo: () => '<div class="hud i fmt">TRUE STORY</div><div class="hud d"><i></i><span id="reloj">00:00</span></div>',
   cssExtra: CSS, scriptExtra: 'const SIN_TABLERO = 1, PI3 = Math.PI;\n' + PAQ.SCRIPT + '\n' + FAM.SCRIPT + '\n' + VIV.SCRIPT + '\n' + GEM.SCRIPT + '\n' + CAR.SCRIPT + '\n' + MAR.SCRIPT + '\n' + COMUN + '\nconst ' + [['E0', E0], ['E1', E1], ['E2', E2], ['E3', E3], ['E4', E4], ["E5", E5], ["E6", E6], ["E7", E7]].map(([n, f]) => `${n} = ${f.toString()}`).join(',\n') + ';',
-  escenas: ESCENAS, tres: TRES, golpes, cola: 2.25, corte2d: 'seco', sonidos: { escena: null }, pausas: { 3: { dur: 1.3 }, 5: { dur: 0.9 }, 6: { dur: 2.1 } }, texto: { en: TEXTO } }) };
+  escenas: ESCENAS, tres: TRES, golpes, cola: 2.25, corte2d: 'seco', sonidos: { escena: null }, musica: false, pausas: { 3: { dur: 1.3 }, 5: { dur: 0.9 }, 6: { dur: 2.1 } }, texto: { en: TEXTO } }) };
 module.exports = { pildoras, GUION, PALABRAS };
