@@ -15,7 +15,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | jue 31 | es-uvas-dinero ✅ 11:16 (solo vale ese día) | en-min-wage-jan ✅ 16:12 |
 | vie 1 ene | es-ayuda-hijo ✅ 11:13 | en-new-year-baby ✅ 16:06 |
 | sáb 2 | es-patinete-enero ✅ 11:49 | **en-secretary-9m** ✅ 16:02 |
-| dom 3 | es-firma-decimo 🎬 (programar el 28-dic: tres días antes del Niño, que es cuando se comparten) | en-ss-letter 🎬 (programar el 28-dic) |
+| dom 3 | es-firma-decimo 🎬 (programar el 28-dic: tres días antes del Niño, que es cuando se comparten) | **en-banana-man** 🎬 historia real que emociona (programar el 28-dic) |
 | lun 4 | es-rey-baltasar 🎬 (programar el 29-dic) | **en-rigged-contest** 🎬 historia real (programar el 29-dic) |
 | mar 5 | es-nino-uno-de-tres 🎬 (programar el 30-dic: víspera del sorteo) | **en-first-class-for-life** 🎬 historia real (programar el 30-dic) |
 | mié 6 | es-no-tires-nino: faltan los números de ese día (antes de las 13:00 UTC; despertador a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | **en-minus-sign** 🎬 historia real (programar el 31-dic, o antes si el oro funciona) |

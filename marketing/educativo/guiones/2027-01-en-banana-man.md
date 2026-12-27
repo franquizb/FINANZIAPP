@@ -11,7 +11,7 @@ Voz: ElevenLabs «Jon» (`VOZ_ELEVEN`). Las ocho tomas ya estaban grabadas (enca
 - **La frase que crece y se da la vuelta: «I'M ART.»** En la pared, su cartela. En la caja, entre sus hermanos: «I'M ART.» — «YOU'RE LUNCH.» Cuando ve al hombre bajo la lluvia: «I'm… art?» Y cuando el foco se le va a él y cruza la calle, lo señala con la puntita: **«THAT'S ART.»**
 - **El silencio.** Después de «he cried» no habla nadie ni suena música durante cinco segundos. Una gota cae en la piel de un plátano y le baja por la mejilla: no se sabe si es lluvia. El foco se apaga en la sala, se enciende en la calle, cruza despacio el paso de cebra, sube por las cajas y se para en unas manos con mitones. Quien pasaba con prisa cierra el paraguas y se queda quieto, como en un museo.
 - **Los que se paran** son una obrera de la calle, una camarera, una enfermera y alguien con abrigo rojo: gente que también hace turnos largos. La enfermera es la misma que, al final, mira el vídeo a las cuatro de la madrugada.
-- **El hilo del sonido:** «I'm art» son dos notas (sol-do). Al principio, un minueto de clave muy tieso, que se corta con el bocado y vuelve a empezar como si nada. Al volver la voz («So strangers chipped in»), el mismo tema, al piano y de verdad.
+- **El hilo del sonido:** «I'm art» son dos notas (sol-do). Al principio, un minueto de clave muy tieso, que se corta con el bocado y vuelve a empezar como si nada. Al volver la voz («So strangers chipped in»), el mismo tema, al piano y de verdad. El Reel va sin el colchón de música del motor (`musica: false`): si no, los huecos de la voz se llenan de acordes y el silencio deja de serlo.
 
 ## Fuentes (leídas el 26 y el 27-dic-2026; copias en `fuentes/enero3/54-platano-*`)
 
