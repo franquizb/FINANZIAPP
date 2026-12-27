@@ -423,15 +423,6 @@
           "nota": "Programado en Instagram y Facebook · 31.23 s"
         },
         {
-          "fecha": "2026-12-29",
-          "hora": "11:48",
-          "tipo": "Reel",
-          "tema": "Este boli vale 50.250 €: la firma en el décimo que acabó en condena",
-          "estado": "listo",
-          "slug": "es-firma-decimo",
-          "nota": "Programado en Instagram y Facebook · 36.16 s"
-        },
-        {
           "fecha": "2027-01-01",
           "hora": "11:13",
           "tipo": "Reel",
@@ -457,6 +448,15 @@
           "estado": "listo",
           "slug": "es-manana-te-los-doy",
           "nota": "Programado en Instagram y Facebook · 33.9 s"
+        },
+        {
+          "fecha": "2026-12-29",
+          "hora": "11:48",
+          "tipo": "Reel",
+          "tema": "Despedido por una croqueta. Casi 40.000 €",
+          "estado": "listo",
+          "slug": "es-croqueta",
+          "nota": "Programado en Instagram y Facebook · 35.35 s"
         }
       ],
       "pendientes": [
@@ -836,15 +836,6 @@
           "nota": "Programado en Instagram y Facebook · 35.42 s"
         },
         {
-          "fecha": "2026-12-30",
-          "hora": "16:14",
-          "tipo": "Reel",
-          "tema": "Gave to charity in 2026? You can deduct up to $1,000 without itemizing",
-          "estado": "listo",
-          "slug": "en-charity-1000",
-          "nota": "Programado en Instagram y Facebook · 30.96 s"
-        },
-        {
           "fecha": "2026-12-27",
           "hora": "16:17",
           "tipo": "Reel",
@@ -854,24 +845,6 @@
           "nota": "Programado en Instagram y Facebook · 35.89 s"
         },
         {
-          "fecha": "2026-12-28",
-          "hora": "16:16",
-          "tipo": "Reel",
-          "tema": "His last paycheck: 91,500 oily pennies",
-          "estado": "listo",
-          "slug": "en-oily-pennies",
-          "nota": "Programado en Instagram y Facebook · 31.61 s"
-        },
-        {
-          "fecha": "2026-12-29",
-          "hora": "16:33",
-          "tipo": "Reel",
-          "tema": "The bank’s $120,000 mistake",
-          "estado": "listo",
-          "slug": "en-bank-error",
-          "nota": "Programado en Instagram y Facebook · 27.31 s"
-        },
-        {
           "fecha": "2027-01-02",
           "hora": "16:02",
           "tipo": "Reel",
@@ -879,6 +852,33 @@
           "estado": "listo",
           "slug": "en-secretary-9m",
           "nota": "Programado en Instagram y Facebook · 31.16 s"
+        },
+        {
+          "fecha": "2026-12-29",
+          "hora": "16:33",
+          "tipo": "Reel",
+          "tema": "His last paycheck: 91,500 oily pennies",
+          "estado": "listo",
+          "slug": "en-oily-pennies",
+          "nota": "Programado en Instagram y Facebook · 31.61 s"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hora": "16:16",
+          "tipo": "Reel",
+          "tema": "Her electric bill: $284,460,000,000",
+          "estado": "listo",
+          "slug": "en-284-billion-bill",
+          "nota": "Programado en Instagram y Facebook · 38.53 s"
+        },
+        {
+          "fecha": "2026-12-30",
+          "hora": "16:14",
+          "tipo": "Reel",
+          "tema": "The bank’s $120,000 mistake",
+          "estado": "listo",
+          "slug": "en-bank-error",
+          "nota": "Programado en Instagram y Facebook · 27.31 s"
         }
       ],
       "pendientes": [

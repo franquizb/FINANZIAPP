@@ -15,9 +15,9 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | jue 31 | es-uvas-dinero ✅ 11:16 (solo vale ese día) | en-min-wage-jan ✅ 16:12 |
 | vie 1 ene | es-ayuda-hijo ✅ 11:13 | en-new-year-baby ✅ 16:06 |
 | sáb 2 | es-patinete-enero ✅ 11:49 | **en-secretary-9m** ✅ 16:02 |
-| dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter 🎬 (programar el 28-dic) |
+| dom 3 | es-firma-decimo 🎬 (programar el 28-dic: tres días antes del Niño, que es cuando se comparten) | en-ss-letter 🎬 (programar el 28-dic) |
 | lun 4 | es-rey-baltasar 🎬 (programar el 29-dic) | **en-rigged-contest** 🎬 historia real (programar el 29-dic) |
-| mar 5 | es-alquiler-dos-anos 🎬 (programar el 30-dic) | **en-first-class-for-life** 🎬 historia real (programar el 30-dic) |
+| mar 5 | es-nino-uno-de-tres 🎬 (programar el 30-dic: víspera del sorteo) | **en-first-class-for-life** 🎬 historia real (programar el 30-dic) |
 | mié 6 | es-no-tires-nino: faltan los números de ese día (antes de las 13:00 UTC; despertador a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | **en-minus-sign** 🎬 historia real (programar el 31-dic, o antes si el oro funciona) |
 | jue 7 | es-una-persona 🎬 (programar el 1-ene; mirar antes en el BOE que no se haya aplazado el 28-dic) | **en-bridge-for-sale** 🎬 historia real (programar el 1-ene) |
 | vie 8 | es-silla-vacia 🎬 revisado, historia real (programar el 1-ene) | **en-ugly-painting** 🎬 historia real (programar el 2-ene) |
@@ -25,7 +25,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | dom 10 | es-gordo-menos-uno 🎬 revisado, historia real (mejor el 29-dic a las 17:38 UTC, como segundo del día, si el del 28 funciona) | **en-soda-town** 🎬 historia real (programar el 4-ene) |
 | lun 11 | es-ascensor-bajo 🎬 revisado (programar el 4-ene; candidato a segunda sesión) | en-three-pennies 🎬 (mirar el 5-ene si hay guía del Tesoro; programar el 5-ene) |
 | mar 12 | es-aeropuerto-10000 🎬 revisado, historia real (programar el 5-ene; vale hasta el 20) | de la tercera tanda (50, 54, 51 o 52) |
-| mié 13 | por decidir | de la tercera tanda (50, 54, 51 o 52) |
+| mié 13 | es-alquiler-dos-anos 🎬 (programar el 7-ene) | de la tercera tanda (50, 54, 51 o 52) |
 | jue 14 | es-330-nominas 🎬 revisado, historia real (el 30-dic a las 17:38 UTC, que también se cobra la nómina, si el segundo del 28 funciona; si no, el 28-ene) | de la tercera tanda (50, 54, 51 o 52) |
 | vie 15 | es-pan-7-euros 🎬 revisado, historia real (programar el 9-ene; mirar antes el decreto 12/2016 de Castilla y León) | por decidir |
 | sáb 16 | es-ecce-homo 🎬 revisado, historia real que emociona (programar el 10-ene) | por decidir |
@@ -45,6 +45,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 **Créditos de ElevenLabs (25-dic, 14:00 UTC):** gastados 15.513 de los 30.000 del mes; quedan unos 14.500 (unas 36.000 letras, unos 64 Reels). Lo que no se grabe antes de que el dueño cancele (9-10 de enero) se pierde: hay que escribir y grabar otra tanda (del 15 de enero en adelante) antes de esa fecha.
 
 **Qué enseñan las cifras (25-dic, 07:23 UTC)**
+- **27-dic, 08:30, Facebook: 0 reproducciones en los 24 Reels de las dos páginas, desde noviembre.** La API los da por publicados y públicos, sin avisos de derechos. La aplicación de Meta «FinanziApp» (1132372185849741) no tiene ni categoría ni política de privacidad puestas, así que casi seguro sigue en modo desarrollo: lo que publica solo lo ven sus administradores, y se hace visible para todos, también lo antiguo, al publicarla (documentación de Meta, «App modes»). Lo tiene que hacer el dueño en developers.facebook.com: Configuración → Básica (privacidad https://finanziapp.com/privacidad, condiciones https://finanziapp.com/terminos, eliminación de datos https://finanziapp.com/privacidad, categoría) y «Publicar». Para mirar las cifras: `node datos/facebook.cjs`.
 - **27-dic, 07:30, la historia entera (81 Reels), y dos reglas nuevas:**
   1. **EE. UU., nunca de noche.** Los 9 Reels publicados antes entre las 23:00 y la 01:00 UTC se quedaron en 116-147, también los buenos (24 % y 30 % que pasa de largo). Los cinco que han pasado de 1.000 salieron entre las 16:03 y las 16:38 UTC. El oro, puesto a las 00:19, lleva 5 en siete horas: vídeo intacto, sin avisos de derechos y promocionable, o sea, reparto. No sirve como prueba de «historia real».
   2. **España, el segundo del día puede funcionar por la tarde.** A las 17:37 y 17:40 UTC pasaron dos (1.334 y 1.421); entre las 19:30 y las 22:00, ninguno de seis. El que pasa de largo menos del 31 % ha pasado siempre, también siendo el segundo.
