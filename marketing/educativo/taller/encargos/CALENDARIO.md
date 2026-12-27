@@ -10,8 +10,8 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ publicado (226 en 15 h) · en-gold-dog ✅ publicado a las 00:19 UTC del 27: **5 reproducciones en 7 h**, no se repartió |
 | dom 27 | es-jersey-feo ✅ 11:28 | **en-grandpas-footstool** ✅ 16:17 |
 | lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) · **es-manana-te-los-doy** ✅ 17:38 UTC, segundo del día | **en-284-billion-bill** ✅ 16:16 (tiene luces de Navidad: ahora o nunca) |
-| mar 29 | es-firma-decimo ✅ 11:48 | **en-bank-error** ✅ 16:33 |
-| mié 30 | es-gasolina-31 ✅ 11:52 (solo vale ese día) | en-charity-1000 ✅ 16:14 |
+| mar 29 | **es-croqueta** ✅ 11:48 (croquetas de las sobras) | **en-oily-pennies** ✅ 16:33 |
+| mié 30 | es-gasolina-31 ✅ 11:52 (solo vale ese día) | **en-bank-error** ✅ 16:14 (sale de la cola en-charity-1000: otro consejo; su dato vale para la campaña de impuestos) |
 | jue 31 | es-uvas-dinero ✅ 11:16 (solo vale ese día) | en-min-wage-jan ✅ 16:12 |
 | vie 1 ene | es-ayuda-hijo ✅ 11:13 | en-new-year-baby ✅ 16:06 |
 | sáb 2 | es-patinete-enero ✅ 11:49 | **en-secretary-9m** ✅ 16:02 |
