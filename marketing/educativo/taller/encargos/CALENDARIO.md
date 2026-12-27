@@ -1,4 +1,4 @@
-# Calendario 25-dic a 17-ene (actualizado el 26-dic, 07:25 UTC)
+# Calendario 25-dic a 17-ene (actualizado el 27-dic, 07:35 UTC)
 
 Horas UTC: ES 11:15 · EN 16:00, con --al-azar. ✅ = en la cola o publicado. 🎬 = terminado y revisado, falta programarlo.
 La cola de Instagram admite como mucho 6 días y 19 horas por delante: cada mañana se puede programar lo del día +6.
@@ -7,36 +7,37 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | Día | España | EE. UU. |
 |---|---|---|
 | vie 25 | es-sobre-abuela ✅ publicado | en-working-christmas ✅ publicado |
-| sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ 16:01 · **en-gold-dog** ✅ 00:12 del 27 (19:12 de Nueva York), segundo del día |
-| dom 27 | es-jersey-feo ✅ 11:28 | en-fsa-deadline ✅ 16:17 |
-| lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) · **es-manana-te-los-doy** ✅ hacia las 19:30 UTC, segundo del día | en-overtime-tt ✅ 16:16 |
-| mar 29 | es-firma-decimo ✅ 11:48 | en-car-red-bow ✅ 16:33 |
+| sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ publicado (226 en 15 h) · en-gold-dog ✅ publicado a las 00:19 UTC del 27: **5 reproducciones en 7 h**, no se repartió |
+| dom 27 | es-jersey-feo ✅ 11:28 | **en-grandpas-footstool** ✅ 16:17 |
+| lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) · **es-manana-te-los-doy** ✅ 17:38 UTC, segundo del día | **en-oily-pennies** ✅ 16:16 |
+| mar 29 | es-firma-decimo ✅ 11:48 | **en-bank-error** ✅ 16:33 |
 | mié 30 | es-gasolina-31 ✅ 11:52 (solo vale ese día) | en-charity-1000 ✅ 16:14 |
 | jue 31 | es-uvas-dinero ✅ 11:16 (solo vale ese día) | en-min-wage-jan ✅ 16:12 |
 | vie 1 ene | es-ayuda-hijo ✅ 11:13 | en-new-year-baby ✅ 16:06 |
-| sáb 2 | es-patinete-enero 🎬 (programar el 27-dic) | **en-secretary-9m** 🎬 historia real (programar el 27-dic) |
+| sáb 2 | es-patinete-enero ✅ 11:49 | **en-secretary-9m** ✅ 16:02 |
 | dom 3 | es-nino-uno-de-tres 🎬 (programar el 28-dic) | en-ss-letter 🎬 (programar el 28-dic) |
-| lun 4 | es-rey-baltasar 🎬 (programar el 29-dic) | **en-bank-error** 🎬 historia real (programar el 29-dic) |
-| mar 5 | es-alquiler-dos-anos 🎬 (programar el 30-dic) | **en-oily-pennies** 🎬 historia real (programar el 30-dic, o antes si el oro funciona) |
+| lun 4 | es-rey-baltasar 🎬 (programar el 29-dic) | **en-rigged-contest** 🎬 historia real (programar el 29-dic) |
+| mar 5 | es-alquiler-dos-anos 🎬 (programar el 30-dic) | **en-first-class-for-life** 🎬 historia real (programar el 30-dic) |
 | mié 6 | es-no-tires-nino: faltan los números de ese día (antes de las 13:00 UTC; despertador a las 10:52 UTC; pasos en SP/nino6/DIA-6.md) | **en-minus-sign** 🎬 historia real (programar el 31-dic, o antes si el oro funciona) |
-| jue 7 | es-una-persona 🎬 (programar el 1-ene; mirar antes en el BOE que no se haya aplazado el 28-dic) | **en-rigged-contest** 🎬 historia real (programar el 1-ene, o antes si el oro funciona) |
-| vie 8 | es-silla-vacia 🎬 revisado, historia real (programar el 1-ene) | **en-grandpas-footstool** 🎬 historia real (programar el 2-ene, o antes si el oro funciona) |
-| sáb 9 | es-500-pesetas 🎬 revisado, historia real y comodín (programar el 3-ene, o cualquier noche) | **en-first-class-for-life** 🎬 historia real (programar el 3-ene, o antes si el oro funciona) |
-| dom 10 | es-gordo-menos-uno 🎬 revisado, historia real (mejor el 30-dic a las 19:30 UTC, como segundo del día, si la noche del 28 funciona) | **en-bridge-for-sale** 🎬 historia real (programar el 4-ene) |
-| lun 11 | es-ascensor-bajo 🎬 revisado (programar el 4-ene; candidato a segunda sesión) | **en-ugly-painting** 🎬 historia real (programar el 5-ene) |
-| mar 12 | es-aeropuerto-10000 🎬 revisado, historia real (programar el 5-ene; vale hasta el 20) | **en-three-pennies** 🎬 historia real (mirar el 5-ene si hay guía del Tesoro o la Reserva Federal; programar el 6-ene) |
-| mié 13 | por decidir | **en-soda-town** 🎬 historia real (programar el 7-ene) |
-| jue 14 | es-330-nominas 🎬 revisado, historia real (candidato a segundo del día el 30-dic, que también se cobra la nómina, si la noche del 28 funciona; si no, el 28-ene) | **en-yard-sale-bowl** 🎬 historia real (programar el 8-ene) |
+| jue 7 | es-una-persona 🎬 (programar el 1-ene; mirar antes en el BOE que no se haya aplazado el 28-dic) | **en-bridge-for-sale** 🎬 historia real (programar el 1-ene) |
+| vie 8 | es-silla-vacia 🎬 revisado, historia real (programar el 1-ene) | **en-ugly-painting** 🎬 historia real (programar el 2-ene) |
+| sáb 9 | es-500-pesetas 🎬 revisado, historia real y comodín (programar el 3-ene, o cualquier noche) | **en-yard-sale-bowl** 🎬 historia real (programar el 3-ene) |
+| dom 10 | es-gordo-menos-uno 🎬 revisado, historia real (mejor el 29-dic a las 17:38 UTC, como segundo del día, si el del 28 funciona) | **en-soda-town** 🎬 historia real (programar el 4-ene) |
+| lun 11 | es-ascensor-bajo 🎬 revisado (programar el 4-ene; candidato a segunda sesión) | en-three-pennies 🎬 (mirar el 5-ene si hay guía del Tesoro; programar el 5-ene) |
+| mar 12 | es-aeropuerto-10000 🎬 revisado, historia real (programar el 5-ene; vale hasta el 20) | de la tercera tanda (50, 54, 51 o 52) |
+| mié 13 | por decidir | de la tercera tanda (50, 54, 51 o 52) |
+| jue 14 | es-330-nominas 🎬 revisado, historia real (el 30-dic a las 17:38 UTC, que también se cobra la nómina, si el segundo del 28 funciona; si no, el 28-ene) | de la tercera tanda (50, 54, 51 o 52) |
 | vie 15 | es-pan-7-euros 🎬 revisado, historia real (programar el 9-ene; mirar antes el decreto 12/2016 de Castilla y León) | por decidir |
 | sáb 16 | es-ecce-homo 🎬 revisado, historia real que emociona (programar el 10-ene) | por decidir |
 | dom 17 | es-fianza-agujero 🎬 revisado (mejor el 30 o 31-ene, cuando se acaban los contratos; mirar antes el interés legal, 3,25 %. En febrero habría que cambiar el calendario de la pared) | por decidir |
 
 **Productores** (se retoman con SendMessage; nunca más de cuatro a la vez). Instrucciones comunes: `encargos/PRODUCTOR.md`.
+- **En marcha desde las 07:35 UTC del 27-dic:** M a60b86f4cdaaa6f5a (50 y 54) · L a74058bb6d67db8da (60 y 62).
 - **Tercera tanda, escrita, revisada y con la voz grabada el 26-dic a las 18:35 UTC** (encargos 50 a 69, 134 frases, oídas a ciegas y sin un solo fallo). Falta montarla, de dos en dos: M las de EE. UU., L las de España. Orden de montaje: 60, 62 y 50, 54 (las que más prometen y no tienen fecha); luego las que la tienen: 69 (12-feb), 53 (12 o 13-feb), 59 (15-feb), 61 (28-feb o 7-mar), 55 (4-mar), 64 (18-mar), 67 (20-mar), 57 (sábado de marzo o abril). Separar 61, 64 y 69 (herencias), 56 y 57 (vecinos), 66 y 46 (dinero por error).
 - **Cuarta tanda:** encargarla hacia el 30-dic con las cifras de la semana delante (`encargos/SEMILLAS-4.md`). Quedan unos 10.200 créditos: caben dos tandas más de veinte.
 - **Montados los 20 de la segunda tanda (30 a 49)** entre el 25 y el 26 de diciembre. M (a60b86f4cdaaa6f5a) y L (a74058bb6d67db8da) están libres.
 - Dos productores a la vez, no más: con cuatro se llega al límite de uso del dueño.
-- **Segunda sesión del día, a prueba:** EE. UU., en-gold-dog el 26 a las 19:12 de Nueva York; España, es-manana-te-los-doy el 28 a las 20:30 de Madrid. Si funcionan mejor que las de mediodía, seguir así mientras haya vídeos.
+- **Segunda sesión del día:** en EE. UU., ninguna (nunca ha funcionado, y de noche, menos). En España, a prueba a las 17:38 UTC (18:38 de Madrid): el 28-dic, es-manana-te-los-doy. Si pasa de 1.000, el 29 es-gordo-menos-uno y el 30 es-330-nominas, a la misma hora.
 - Los dos guionistas han terminado: ab3a9db067948068a (EE. UU., encargos 30 a 39) y aee5b295c0eddca3c (España, 40 a 49). Los veinte están revisados, con las citas comprobadas por programa (`audita-citas.py`), y **sus voces, grabadas el 25-dic** (`voces-encargos.json`). Quien monte uno NO puede cambiar ni una coma de la voz. Falta montarlos, de dos en dos.
 - Terminados: C, D, F, G, H, I, J, K afcc7a23e0f722f53, L a74058bb6d67db8da, N aae41370242afa902.
 - M a60b86f4cdaaa6f5a también ha terminado (oro, secretaria y banco): es quien mejor hace las historias reales.
@@ -44,6 +45,11 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 **Créditos de ElevenLabs (25-dic, 14:00 UTC):** gastados 15.513 de los 30.000 del mes; quedan unos 14.500 (unas 36.000 letras, unos 64 Reels). Lo que no se grabe antes de que el dueño cancele (9-10 de enero) se pierde: hay que escribir y grabar otra tanda (del 15 de enero en adelante) antes de esa fecha.
 
 **Qué enseñan las cifras (25-dic, 07:23 UTC)**
+- **27-dic, 07:30, la historia entera (81 Reels), y dos reglas nuevas:**
+  1. **EE. UU., nunca de noche.** Los 10 Reels publicados entre las 23:00 y la 01:00 UTC se quedaron en 116-154, también los buenos (24 % y 30 % que pasa de largo). Los seis que han pasado de 1.000 salieron entre las 16:03 y las 16:38 UTC. El oro, puesto a las 00:19, lleva 5 en siete horas: vídeo intacto, sin avisos de derechos y promocionable, o sea, reparto. No sirve como prueba de «historia real».
+  2. **España, el segundo del día puede funcionar por la tarde.** A las 17:37 y 17:40 UTC pasaron dos (1.334 y 1.421); entre las 19:30 y las 22:00, ninguno de seis. El que pasa de largo menos del 31 % ha pasado siempre, también siendo el segundo.
+  - Hay dos escalones: unas 130 reproducciones y unas 1.200-1.900. En EE. UU. pasaron en noviembre las comparaciones con cifra de algo cotidiano (zapatillas, coche, hipoteca, cena de Acción de Gracias) y en diciembre la historia real; ninguno de los 8 consejos de diciembre.
+  - Por eso, fuera de la cola en EE. UU. tres consejos: en-fsa-deadline (caduca el 31-dic, no se publica), en-overtime-tt y en-car-red-bow (para la campaña de impuestos, de finales de enero a marzo). En su sitio, historias reales a las 16:00 UTC.
 - **26-dic, 17:25, primer Reel con el sonido nuevo:** en-unclaimed-money, 156 en 85 minutos; pasa de largo el 29,9 % (los tres anteriores, 38, 62 y 38 %) y ven 12,5 s de media. Es un consejo, no una historia, así que la mejora puede venir del sonido o del gancho del 1 de cada 7: confirmar con los siguientes.
 - **EE. UU., 25-dic 17:10:** en-working-christmas (consejo) 123, como siempre; en-lottery-ticket-tip (historia real) 1.209. Por eso las historias reales se adelantan: en-gold-dog sale el 26 a las 19:12 de Nueva York. Si pasa de 1.000, repetir la segunda sesión del día con más historias.
 - **26-dic, 14:20, la voz tapada:** medida por primera vez la claridad de la voz en los 21 Reels publicados con voz (`tapada.py`). Del 8 al 14 de diciembre, 0,95-1,00 en los tres primeros segundos; desde el 22, con los efectos y la música a medida, 0,6-0,8. Donde el arranque se entiende peor, pasa de largo más gente: correlación de orden −0,80 en EE. UU. (9 Reels) y −0,41 en España (12). Son pocos y se mezclan con el tema, pero va en la misma dirección. Desde hoy el mezclador aparta el fondo de la voz; rehecho el sonido de los 33 Reels terminados y cambiados en la cola los 15 programados. A comparar: el «pasa de largo» de los que salgan desde hoy a las 16:00.

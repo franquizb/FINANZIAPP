@@ -396,15 +396,6 @@
           "nota": "Programado en Instagram y Facebook · 31.42 s"
         },
         {
-          "fecha": "2026-12-28",
-          "hora": "19:48",
-          "tipo": "Reel",
-          "tema": "«Sí, sí, mañana te los doy»: el mensaje que no debes borrar",
-          "estado": "listo",
-          "slug": "es-manana-te-los-doy",
-          "nota": "Programado en Instagram y Facebook · 33.9 s"
-        },
-        {
           "fecha": "2026-12-30",
           "hora": "11:52",
           "tipo": "Reel",
@@ -448,6 +439,24 @@
           "estado": "listo",
           "slug": "es-ayuda-hijo",
           "nota": "Programado en Instagram y Facebook · 44.44 s"
+        },
+        {
+          "fecha": "2027-01-02",
+          "hora": "11:49",
+          "tipo": "Reel",
+          "tema": "Tu patinete, al desguace el 22 de enero aunque tenga seguro: busca la placa",
+          "estado": "listo",
+          "slug": "es-patinete-enero",
+          "nota": "Programado en Instagram y Facebook · 37.41 s"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hora": "17:38",
+          "tipo": "Reel",
+          "tema": "«Sí, sí, mañana te los doy»: el mensaje que no debes borrar",
+          "estado": "listo",
+          "slug": "es-manana-te-los-doy",
+          "nota": "Programado en Instagram y Facebook · 33.9 s"
         }
       ],
       "pendientes": [
@@ -809,33 +818,6 @@
           "nota": "Programado en Instagram y Facebook · 37.24 s"
         },
         {
-          "fecha": "2026-12-27",
-          "hora": "16:17",
-          "tipo": "Reel",
-          "tema": "Your FSA money may expire on December 31: what to do today",
-          "estado": "listo",
-          "slug": "en-fsa-deadline",
-          "nota": "Programado en Instagram y Facebook · 30.63 s"
-        },
-        {
-          "fecha": "2026-12-28",
-          "hora": "16:16",
-          "tipo": "Reel",
-          "tema": "Worked overtime? Look for TT",
-          "estado": "listo",
-          "slug": "en-overtime-tt",
-          "nota": "Programado en Instagram y Facebook · 31.33 s"
-        },
-        {
-          "fecha": "2026-12-29",
-          "hora": "16:33",
-          "tipo": "Reel",
-          "tema": "The car with the giant red bow",
-          "estado": "listo",
-          "slug": "en-car-red-bow",
-          "nota": "Programado en Instagram y Facebook · 30.17 s"
-        },
-        {
           "fecha": "2026-12-31",
           "hora": "16:12",
           "tipo": "Reel",
@@ -861,6 +843,42 @@
           "estado": "listo",
           "slug": "en-charity-1000",
           "nota": "Programado en Instagram y Facebook · 30.96 s"
+        },
+        {
+          "fecha": "2026-12-27",
+          "hora": "16:17",
+          "tipo": "Reel",
+          "tema": "$43,170 in Grandpa’s footstool",
+          "estado": "listo",
+          "slug": "en-grandpas-footstool",
+          "nota": "Programado en Instagram y Facebook · 35.89 s"
+        },
+        {
+          "fecha": "2026-12-28",
+          "hora": "16:16",
+          "tipo": "Reel",
+          "tema": "His last paycheck: 91,500 oily pennies",
+          "estado": "listo",
+          "slug": "en-oily-pennies",
+          "nota": "Programado en Instagram y Facebook · 31.61 s"
+        },
+        {
+          "fecha": "2026-12-29",
+          "hora": "16:33",
+          "tipo": "Reel",
+          "tema": "The bank’s $120,000 mistake",
+          "estado": "listo",
+          "slug": "en-bank-error",
+          "nota": "Programado en Instagram y Facebook · 27.31 s"
+        },
+        {
+          "fecha": "2027-01-02",
+          "hora": "16:02",
+          "tipo": "Reel",
+          "tema": "The secretary who died with $9 million",
+          "estado": "listo",
+          "slug": "en-secretary-9m",
+          "nota": "Programado en Instagram y Facebook · 31.16 s"
         }
       ],
       "pendientes": [
