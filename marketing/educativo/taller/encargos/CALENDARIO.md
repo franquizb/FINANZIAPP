@@ -9,7 +9,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 | vie 25 | es-sobre-abuela ✅ publicado | en-working-christmas ✅ publicado |
 | sáb 26 | es-hipoteca-2013 ✅ 11:11 | en-unclaimed-money ✅ publicado (226 en 15 h) · en-gold-dog ✅ publicado a las 00:19 UTC del 27: **5 reproducciones en 7 h**, no se repartió |
 | dom 27 | es-jersey-feo ✅ 11:28 | **en-grandpas-footstool** ✅ 16:17 |
-| lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) · **es-manana-te-los-doy** ✅ 17:38 UTC, segundo del día | **en-oily-pennies** ✅ 16:16 |
+| lun 28 | es-inocentadas ✅ 11:14 (solo vale ese día) · **es-manana-te-los-doy** ✅ 17:38 UTC, segundo del día | **en-284-billion-bill** ✅ 16:16 (tiene luces de Navidad: ahora o nunca) |
 | mar 29 | es-firma-decimo ✅ 11:48 | **en-bank-error** ✅ 16:33 |
 | mié 30 | es-gasolina-31 ✅ 11:52 (solo vale ese día) | en-charity-1000 ✅ 16:14 |
 | jue 31 | es-uvas-dinero ✅ 11:16 (solo vale ese día) | en-min-wage-jan ✅ 16:12 |
@@ -46,7 +46,7 @@ Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las e
 
 **Qué enseñan las cifras (25-dic, 07:23 UTC)**
 - **27-dic, 07:30, la historia entera (81 Reels), y dos reglas nuevas:**
-  1. **EE. UU., nunca de noche.** Los 10 Reels publicados entre las 23:00 y la 01:00 UTC se quedaron en 116-154, también los buenos (24 % y 30 % que pasa de largo). Los seis que han pasado de 1.000 salieron entre las 16:03 y las 16:38 UTC. El oro, puesto a las 00:19, lleva 5 en siete horas: vídeo intacto, sin avisos de derechos y promocionable, o sea, reparto. No sirve como prueba de «historia real».
+  1. **EE. UU., nunca de noche.** Los 9 Reels publicados antes entre las 23:00 y la 01:00 UTC se quedaron en 116-147, también los buenos (24 % y 30 % que pasa de largo). Los cinco que han pasado de 1.000 salieron entre las 16:03 y las 16:38 UTC. El oro, puesto a las 00:19, lleva 5 en siete horas: vídeo intacto, sin avisos de derechos y promocionable, o sea, reparto. No sirve como prueba de «historia real».
   2. **España, el segundo del día puede funcionar por la tarde.** A las 17:37 y 17:40 UTC pasaron dos (1.334 y 1.421); entre las 19:30 y las 22:00, ninguno de seis. El que pasa de largo menos del 31 % ha pasado siempre, también siendo el segundo.
   - Hay dos escalones: unas 130 reproducciones y unas 1.200-1.900. En EE. UU. pasaron en noviembre las comparaciones con cifra de algo cotidiano (zapatillas, coche, hipoteca, cena de Acción de Gracias) y en diciembre la historia real; ninguno de los 8 consejos de diciembre.
   - Por eso, fuera de la cola en EE. UU. tres consejos: en-fsa-deadline (caduca el 31-dic, no se publica), en-overtime-tt y en-car-red-bow (para la campaña de impuestos, de finales de enero a marzo). En su sitio, historias reales a las 16:00 UTC.
