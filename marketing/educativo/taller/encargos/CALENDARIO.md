@@ -1,8 +1,18 @@
-# Calendario 25-dic a 17-ene (actualizado el 27-dic, 07:35 UTC)
+# Calendario 25-dic a 17-ene (actualizado el 29-dic, 07:15 UTC)
 
 Horas UTC: ES 11:15 · EN 16:00, con --al-azar. ✅ = en la cola o publicado. 🎬 = terminado y revisado, falta programarlo.
 La cola de Instagram admite como mucho 6 días y 19 horas por delante: cada mañana se puede programar lo del día +6.
 Créditos de ElevenLabs: **0,4 por letra, no 1** (comprobado el 25-dic con las estadísticas de uso). Un Reel de 560 letras cuesta unos 225. `bash $SP/saldo.sh` dice lo gastado de verdad.
+
+**29-dic, 07:15 UTC · EL DUEÑO HA PEDIDO LOS VÍDEOS PARA SUBIRLOS ÉL** («Haz los máximos vídeos posibles y pónmelos aquí a descargar preparados para subir»).
+- Entregados en el chat, con su texto y su portada (`bash $SP/prepara-subida.sh <ES|EN> <nn> <slug>` → `$SP/para-subir/`): ES-01 gordo-menos-uno · 02 330-nominas · 03 rey-baltasar · 04 nino-uno-de-tres · 05 grupo-del-trabajo · 06 silla-vacia · 07 500-pesetas · 08 ascensor-bajo · 09 aeropuerto-10000 · 10 alquiler-dos-anos · 11 una-persona · 12 pan-7-euros · 13 ecce-homo · 14 fianza-agujero · EN-01 banana-man · 02 rigged-contest · 03 first-class-for-life · 04 minus-sign · 05 bridge-for-sale · 06 ugly-painting · 07 yard-sale-bowl · 08 soda-town · 09 three-pennies · 10 gold-dog · 11 fsa-deadline · 12 overtime-tt · 13 car-red-bow · 14 charity-1000.
+- **REGLA: lo entregado para subir a mano NO se programa en la cola** hasta que el dueño diga quién sube (pregunta hecha el 29-dic). Si dice «programa tú», seguir este calendario; si dice «subo yo», quitar de la cola lo pendiente (`quitar-de-la-cola.cjs`) y entregárselo también.
+- Los siguientes números libres: ES-15 y EN-15. Cada Reel nuevo se entrega igual (vídeo completo + texto + portada), además de cerrarlo con `cierra.sh`.
+- **Error mío en la cola:** el 28-dic programé en-ss-letter para el 3-ene (15:56 UTC); ese día tocaba en-banana-man. Si la cola sigue, cambiarlo antes del 3-ene.
+- **La revisión diaria está EN PAUSA** (el dueño dijo «Pausa todos los eventos» el 27-dic; no reactivarla sin que lo pida). El despertador del Niño (6-ene, 10:52 UTC) sigue activo.
+- Comprobado hoy: la Ley 10/2025 (hablar con una persona) obliga desde el 28-dic, sin aplazamiento (eldiario.es, 26-dic) → es-una-persona vale ya, cuanto antes. La gasolina: la rebaja pasa de 20 a 15 céntimos el 1-ene y el gasóleo sigue igual (Hacienda, 21-dic) → es-gasolina-31 vale. La ley del redondeo (Common Cents Act, firmada el 20-nov) no tiene guía nueva del Tesoro → en-three-pennies vale; volver a mirar el 5-ene. El interés legal sigue en el 3,25 % por la prórroga; mirar el 29-ene (es-fianza-agujero).
+- **Cifras del 29-dic, 06:50:** es-manana-te-los-doy (17:45 UTC, segundo del día) 1.273 y **16 envíos** en 13 h: la segunda sesión de España funciona. es-inocentadas 161. es-jersey-feo 1.263. EE. UU.: en-grandpas-footstool 133 (solo pasa de largo el 24,8 %) y en-284-billion-bill 29 en 14 h: la cuenta de EE. UU. no sale del primer escalón desde el 23-dic.
+- **En marcha:** L con 63 y 68 (luego 65-66, 61-67, 64-69); M con 51 y 52 (luego 56-58, 53-59, 57-55); guionista de España con la cuarta tanda (80-89). Cuando acabe, encargar la de EE. UU. (70-79): cinco historias de SEMILLAS-4 y cinco «cifra chocante de algo cotidiano» de enero a marzo.
 
 | Día | España | EE. UU. |
 |---|---|---|
